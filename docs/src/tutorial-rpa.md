@@ -19,6 +19,10 @@ As stressed by [Choi2005d](@cite), Section 2.1, uniform random phases do not for
 
 [tut_rpa-2](@example)
 
+[The dotted line gives equal weight to each of 24 phase sectors. Both random ensembles spread around the circle. The two opposite phases tested next cancel exactly while occupying just two sectors.](@drawing:phase_sectors)
+
+Compare the [sector fractions](@data:phase_sectors) on the two vertical scales.
+
 The phase test remains fully consistent with circular uniformity (`p_kuiper > 0.05`), yet the normalised second moment jumps well above `2`, `c4` exceeds `1`, and the Lilliefors test rejects the Gaussian exponential law sharply.
 
 ## Catch bimodal phase locking that fools the Rayleigh test
@@ -44,5 +48,9 @@ Download the [modal intensity survival curves](@data:tut_rpa_pdf) and the [wavel
 Structure functions and mode PDFs average over time and cannot say when an extreme packet arrived. Compare a steady pure cosine against the same cosine carrying a localised Gaussian packet centred at `t = 300` using [`wavelet_intermittency`](@ref), following [Farge1992](@cite), Eq. (59).
 
 [tut_rpa-5](@example)
+
+[The band extends one wavelet scale on either side of the centre. Local power reaches 13.6 times its mean at time 300, just as the carrier crosses zero. The dotted line marks the mean.](@animation:packet_scan)
+
+Compare the [packet and scale](@data:packet) with the local power above. The band shows the scale of the measurement, while the calculation uses the full record.
 
 The steady tone gives wavelet flatness `1.0`, whereas the localised packet raises flatness above `4` and places the maximum local intermittency measure right at `t = 300`. In practice, always pair [`mode_amplitude_pdf`](@ref) with [`phase_uniformity`](@ref) (reading Kuiper `p_kuiper` alongside Rayleigh `p_rayleigh`), verify concavity before interpreting a multifractal width, and inspect `peak_times` from [`wavelet_intermittency`](@ref) to confirm that extreme peaks are physical bursts rather than boundary jumps.

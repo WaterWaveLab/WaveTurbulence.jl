@@ -16,7 +16,7 @@ make docs check
 
 Open `docs/build/manual.pdf` or `docs/build/index.html`. A plain Markdown copy accompanies each web page. The directory `docs/build/manual-source` contains the complete Typst source. Run `typst compile --root . manual/manual.typ manual.pdf` there to typeset it again.
 
-The stored measurements suffice for a build. To regenerate the example data and redraw all figures run `make figures` with Python 3.10 or later, NumPy and Matplotlib 3.7 or later. The plotting style travels with the sources. The examples use fixed seeds. For matching random draws use Julia 1.13.5, since random streams can change between Julia versions.
+The stored measurements suffice for a build. To regenerate the example data and redraw all figures run `make figures` with Python 3.10 or later, NumPy, Matplotlib 3.7 or later, Pillow 9.1 or later and gifsicle. The plotting style travels with the sources. The [tutorial measurements](plots/tutorial_records.jl) extend the example records with the data for the animations. The [plotting program](plots/tutorial_visuals.py) draws both the online animations and the printed frames from those same records. The examples use fixed seeds. For matching random draws use Julia 1.13.5, since random streams can change between Julia versions.
 
 ## Run the tutorials
 

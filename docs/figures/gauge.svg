@@ -448,23 +448,23 @@
    </g>
    <g id="gauge-line2d_32">
     <defs>
-     <path id="gauge-m64b8158871" d="M -2.5 2.5  L 2.5 2.5  L 2.5 -2.5  L -2.5 -2.5  z " stroke-width="0.9" stroke-linejoin="miter" />
+     <path id="gauge-mfc0b2940b5" d="M 0 -2.5  L -2.5 2.5  L 2.5 2.5  z " stroke-width="0.9" stroke-linejoin="miter" />
     </defs>
     <g clip-path="url(#gauge-pb0918a9ad1)">
-     <use xlink:href="#gauge-m64b8158871" x="73.345143" y="118.004553" fill="#ffffff" stroke="#17365d" stroke-width="0.9" stroke-linejoin="miter" />
-     <use xlink:href="#gauge-m64b8158871" x="126.738401" y="118.004553" fill="#ffffff" stroke="#17365d" stroke-width="0.9" stroke-linejoin="miter" />
-     <use xlink:href="#gauge-m64b8158871" x="233.524916" y="118.004553" fill="#ffffff" stroke="#17365d" stroke-width="0.9" stroke-linejoin="miter" />
-     <use xlink:href="#gauge-m64b8158871" x="358.109184" y="118.004553" fill="#ffffff" stroke="#17365d" stroke-width="0.9" stroke-linejoin="miter" />
+     <use xlink:href="#gauge-mfc0b2940b5" x="73.345143" y="118.004553" fill="#ffffff" stroke="#b66a19" stroke-width="0.9" stroke-linejoin="miter" />
+     <use xlink:href="#gauge-mfc0b2940b5" x="126.738401" y="118.004553" fill="#ffffff" stroke="#b66a19" stroke-width="0.9" stroke-linejoin="miter" />
+     <use xlink:href="#gauge-mfc0b2940b5" x="233.524916" y="118.004553" fill="#ffffff" stroke="#b66a19" stroke-width="0.9" stroke-linejoin="miter" />
+     <use xlink:href="#gauge-mfc0b2940b5" x="358.109184" y="118.004553" fill="#ffffff" stroke="#b66a19" stroke-width="0.9" stroke-linejoin="miter" />
     </g>
    </g>
    <g id="gauge-line2d_33">
     <defs>
-     <path id="gauge-mc9ff4e972b" d="M -0 3.535534  L 3.535534 0  L 0 -3.535534  L -3.535534 -0  z " stroke-width="0.9" stroke-linejoin="miter" />
+     <path id="gauge-mb6f5f8b7ee" d="M -0 3.535534  L 3.535534 0  L 0 -3.535534  L -3.535534 -0  z " stroke-width="0.9" stroke-linejoin="miter" />
     </defs>
     <g clip-path="url(#gauge-pb0918a9ad1)">
-     <use xlink:href="#gauge-mc9ff4e972b" x="73.345143" y="140.904128" fill="#8e2a3f" stroke="#8e2a3f" stroke-width="0.9" stroke-linejoin="miter" />
-     <use xlink:href="#gauge-mc9ff4e972b" x="233.524916" y="140.904128" fill="#8e2a3f" stroke="#8e2a3f" stroke-width="0.9" stroke-linejoin="miter" />
-     <use xlink:href="#gauge-mc9ff4e972b" x="358.109184" y="140.904128" fill="#8e2a3f" stroke="#8e2a3f" stroke-width="0.9" stroke-linejoin="miter" />
+     <use xlink:href="#gauge-mb6f5f8b7ee" x="73.345143" y="140.904128" fill="#ffffff" stroke="#007f86" stroke-width="0.9" stroke-linejoin="miter" />
+     <use xlink:href="#gauge-mb6f5f8b7ee" x="233.524916" y="140.904128" fill="#ffffff" stroke="#007f86" stroke-width="0.9" stroke-linejoin="miter" />
+     <use xlink:href="#gauge-mb6f5f8b7ee" x="358.109184" y="140.904128" fill="#ffffff" stroke="#007f86" stroke-width="0.9" stroke-linejoin="miter" />
     </g>
    </g>
    <g id="gauge-patch_6">

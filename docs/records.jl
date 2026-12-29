@@ -203,3 +203,5 @@ let ks = TutNonstationary.nst_k, S = TutNonstationary.nst_S,
     write_table("tut_nonstationary_env", "time,elevation,envelope",
                 ((tg[i], grp[i], env[i]) for i in eachindex(tg) if tg[i] <= 40.0))
 end
+
+include("plots/tutorial_records.jl")

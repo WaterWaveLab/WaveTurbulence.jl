@@ -11,6 +11,10 @@ A power spectrum cannot distinguish three waves with locked phases `φ₃ = φ�
 
 [tut_coupling-1](@example)
 
+[Squares show the free triad. For the locked triad, the parent phases sum to 0.5 radians less than the phase of mode 12. For the quartet, the phase sum of modes 3 and 4 exceeds that of modes 2 and 5 by 0.35 radians. Both offsets are taken modulo a full turn.](@drawing:phase_offsets)
+
+Compare the [individual phase offsets](@data:phase_offsets) before averaging over the ensemble.
+
 The phase-locked triad attains squared bicoherence `1.0` with biphase `−0.5` radians, far above the ninety-five per cent threshold `3/48 = 0.0625`, whereas the independent-phase record stays below the significance floor despite carrying the exact same power spectrum.
 
 ## Measure four-wave coherence and split bound harmonics from free waves
@@ -19,7 +23,11 @@ In deep-water gravity wave turbulence, quadratic three-wave resonances are absen
 
 [tut_coupling-2](@example)
 
-The locked quartet yields unit squared tricoherence and exact triphase `0.35` radians while the uncoupled quartet gives zero, and [`bound_free_split`](@ref) accounts for one hundred per cent of the resolved variance as disjoint free, bound, and residual shares.
+[The percentage locates the centre of each moving window. The upper window scans 64 time samples and the lower one scans a spatial period. Dashed lines isolate mode 12 above and modes 3 and 4 below.](@animation:locked_scan)
+
+The [mode sums](@data:locked_modes) isolate the triad and quartet. The scan repeats each periodically, omitting the unrelated spatial modes 1 and 6.
+
+The locked quartet yields unit squared tricoherence and exact triphase `0.35` radians while the uncoupled quartet has squared tricoherence below `0.25`. The function [`bound_free_split`](@ref) accounts for one hundred per cent of the resolved variance as disjoint free, bound, and residual shares.
 
 ## Catch a trivial quartet permutation and an unwindowed ridge jump
 
@@ -27,7 +35,7 @@ Two traps distort higher-order coupling diagnostics. First, passing a trivial pe
 
 [tut_coupling-3](@example)
 
-The trivial permutation returns `1.0` on a linear sea while the distinct quartet stays low, and the unwindowed ridge at `k = 4` jumps onto the bound harmonic `0.83` radians per second above the linear curve.
+The trivial permutation returns `1.0` on a linear sea while the distinct quartet stays low, and the unwindowed ridge at `k = 4` picks up the bound harmonic. The measured shift is `0.809` radians per second above the linear curve.
 
 ## Recover the free ridge and measure spectral broadening
 
@@ -35,9 +43,9 @@ Restrict [`dispersion_ridge`](@ref) and [`spectral_broadening`](@ref) to a local
 
 [tut_coupling-4](@example)
 
-[Phase-locked triad coherence exceeds the ninety-five per cent floor on the left, while the space–time spectrum on the right separates the free deep-water curve from its bound second-harmonic branch.](@drawing:tut_coupling)
+[Only the triad at indices 5, 7 and 12 has power in all three modes. Its squared bicoherence is 1 for locked phases and 0.003 for independent phases. The square root of relative density reveals the weaker bound harmonics at wavenumbers 4 and 6.](@drawing:tut_coupling)
 
-Download the [bicoherence comparison](@data:tut_coupling_bi) and the [space–time dispersion slice](@data:tut_coupling_disp). The windowed log-parabolic ridge recovers `ω_lin(2) = √2 ≈ 1.414` accurately and supplies finite nonlinear timescales from both broadening definitions. See [coupling-coherence](@manual) and [coupling-dispersion](@manual).
+Download the [bicoherence comparison](@data:tut_coupling_bi) and the [space–time dispersion slice](@data:tut_coupling_disp). The other rows of the bicoherence table normalise roundoff at unexcited modes. The windowed log-parabolic ridge recovers `ω_lin(2) = √2 ≈ 1.414` accurately and supplies finite nonlinear timescales from both broadening definitions. See [coupling-coherence](@manual) and [coupling-dispersion](@manual).
 
 ## Classify the physical timescale hierarchy of a wave tank
 

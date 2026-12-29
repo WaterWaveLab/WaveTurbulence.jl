@@ -1,5 +1,5 @@
 <!-- Dr. Denys Dutykh (WaterWaveLab, https://waterwavelab.org) -->
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 439.67952 208.47976" role="img" aria-label="Analytical Kolmogorov-Zakharov, Phillips and thermal slopes separate cleanly on the left, while the aligned 45-degree beam contrasts with the isotropic four-axis distribution on the right." stroke-linejoin="round" stroke-linecap="butt">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 439.67952 208.47976" role="img" aria-label="Analytical Kolmogorov-Zakharov, Phillips and thermal slopes separate cleanly on the left, while the aligned 45-degree beam contrasts with the four-axis distribution on the right." stroke-linejoin="round" stroke-linecap="butt">
  <defs>
   </defs>
  <g id="tut_spatial2d-figure_1">
@@ -368,37 +368,37 @@
      </g>
     </g>
     <g id="tut_spatial2d-text_17">
-     <g transform="translate(283.764155 200.941088) scale(0.105 -0.105)" fill="#1c1c1c">
+     <g transform="translate(284.116069 200.941088) scale(0.105 -0.105)" fill="#1c1c1c">
       <defs>
-       <path id="tut_spatial2d-LinLibertineO-50" d="M 1210 3546  C 1210 3731 1306 3955 1766 3955  C 2208 3955 2650 3808 2650 2995  C 2650 2304 2317 2022 1696 2022  C 1536 2022 1280 2035 1210 2054  L 1210 3546  z M 666 3347  L 666 781  C 666 250 557 218 109 198  C 70 160 70 26 109 -13  C 397 -6 710 0 941 0  C 1165 0 1542 -6 1862 -13  C 1901 26 1901 160 1862 198  C 1363 224 1210 250 1210 781  L 1210 1869  C 1350 1824 1504 1805 1728 1805  C 2893 1805 3245 2566 3245 3110  C 3245 3488 2995 4173 1811 4173  C 1562 4173 1190 4128 934 4128  C 698 4128 365 4134 109 4141  C 70 4102 70 3968 109 3930  C 557 3910 666 3878 666 3347  z " transform="scale(0.015625)" />
+       <path id="tut_spatial2d-LinLibertineO-57" d="M 5184 3616  L 4179 832  L 4160 845  L 3283 3546  C 3168 3885 3398 3910 3616 3930  C 3654 3968 3654 4102 3616 4141  C 3354 4134 3072 4128 2816 4128  C 2605 4128 2381 4134 2176 4141  C 2138 4102 2138 3968 2176 3930  C 2515 3910 2656 3706 2714 3546  L 2861 3123  C 2880 3046 2906 2982 2906 2925  C 2906 2854 2893 2803 2848 2701  L 2016 819  L 1990 826  L 1056 3661  C 979 3885 1152 3917 1376 3930  C 1414 3968 1414 4102 1376 4141  C 1165 4134 883 4128 634 4128  C 410 4128 224 4134 38 4141  C 0 4102 0 3968 38 3930  C 326 3910 371 3898 493 3558  L 1696 96  C 1728 -6 1760 -77 1837 -77  C 1920 -77 1952 -13 2003 96  L 2957 2240  C 3008 2368 3034 2400 3066 2400  C 3091 2400 3117 2330 3155 2221  L 3891 96  C 3923 -13 3962 -77 4038 -77  C 4109 -77 4154 -6 4186 90  L 5472 3539  C 5549 3757 5670 3910 6022 3930  C 6061 3968 6061 4102 6022 4141  C 5837 4134 5632 4128 5466 4128  C 5299 4128 5018 4134 4762 4141  C 4723 4102 4723 3968 4762 3930  C 5024 3910 5280 3885 5184 3616  z " transform="scale(0.015625)" />
+       <path id="tut_spatial2d-LinLibertineO-76" d="M 2080 2547  C 2426 2522 2458 2438 2323 2118  L 1811 864  C 1702 608 1670 614 1574 883  L 1107 2118  C 998 2426 966 2502 1312 2547  C 1350 2586 1350 2720 1312 2758  C 1101 2752 877 2746 666 2746  C 454 2746 262 2752 70 2758  C 32 2720 32 2586 70 2547  C 410 2502 454 2400 582 2080  L 1402 58  C 1440 -38 1478 -77 1562 -77  C 1626 -77 1664 -38 1715 70  L 2566 2074  C 2688 2349 2758 2515 3117 2547  C 3155 2586 3155 2720 3117 2758  C 2989 2752 2835 2746 2669 2746  C 2458 2746 2240 2752 2080 2758  C 2042 2720 2042 2586 2080 2547  z " transform="scale(0.015625)" />
        <path id="tut_spatial2d-LinLibertineO-3b8" d="M 2362 2310  L 774 2310  C 781 3136 1011 4250 1549 4250  C 2022 4250 2355 3309 2362 2310  z M 2362 2080  C 2355 1152 2074 154 1581 154  C 1088 154 781 1158 774 2080  L 2362 2080  z M 250 2202  C 250 461 998 -64 1549 -64  C 2061 -64 2886 448 2886 2202  C 2886 3898 2099 4467 1587 4467  C 960 4467 250 3738 250 2202  z " transform="scale(0.015625)" />
       </defs>
-      <use xlink:href="#tut_spatial2d-LinLibertineO-50" />
-      <use xlink:href="#tut_spatial2d-LinLibertineO-72" transform="translate(54.099991 0)" />
-      <use xlink:href="#tut_spatial2d-LinLibertineO-6f" transform="translate(91.299988 0)" />
-      <use xlink:href="#tut_spatial2d-LinLibertineO-70" transform="translate(141.699982 0)" />
-      <use xlink:href="#tut_spatial2d-LinLibertineO-61" transform="translate(193.599976 0)" />
-      <use xlink:href="#tut_spatial2d-LinLibertineO-67" transform="translate(239.299973 0)" />
-      <use xlink:href="#tut_spatial2d-LinLibertineO-61" transform="translate(289.299957 0)" />
-      <use xlink:href="#tut_spatial2d-LinLibertineO-74" transform="translate(334.999954 0)" />
-      <use xlink:href="#tut_spatial2d-LinLibertineO-69" transform="translate(366.599945 0)" />
-      <use xlink:href="#tut_spatial2d-LinLibertineO-6f" transform="translate(393.699936 0)" />
-      <use xlink:href="#tut_spatial2d-LinLibertineO-6e" transform="translate(444.09993 0)" />
-      <use xlink:href="#tut_spatial2d-LinLibertineO-20" transform="translate(498.299927 0)" />
-      <use xlink:href="#tut_spatial2d-LinLibertineO-61" transform="translate(523.299911 0)" />
-      <use xlink:href="#tut_spatial2d-LinLibertineO-6e" transform="translate(568.999908 0)" />
-      <use xlink:href="#tut_spatial2d-LinLibertineO-67" transform="translate(623.199905 0)" />
-      <use xlink:href="#tut_spatial2d-LinLibertineO-6c" transform="translate(673.19989 0)" />
-      <use xlink:href="#tut_spatial2d-LinLibertineO-65" transform="translate(699.599884 0)" />
-      <use xlink:href="#tut_spatial2d-LinLibertineO-20" transform="translate(744.299881 0)" />
-      <use xlink:href="#tut_spatial2d-LinLibertineO-20" transform="translate(769.299866 0)" />
-      <use xlink:href="#tut_spatial2d-LinLibertineO-3b8" transform="translate(794.29985 0)" />
-      <use xlink:href="#tut_spatial2d-LinLibertineO-20" transform="translate(843.199844 0)" />
-      <use xlink:href="#tut_spatial2d-LinLibertineO-28" transform="translate(868.199829 0)" />
-      <use xlink:href="#tut_spatial2d-LinLibertineO-64" transform="translate(897.999817 0)" />
-      <use xlink:href="#tut_spatial2d-LinLibertineO-65" transform="translate(948.599808 0)" />
-      <use xlink:href="#tut_spatial2d-LinLibertineO-67" transform="translate(993.299805 0)" />
-      <use xlink:href="#tut_spatial2d-LinLibertineO-29" transform="translate(1043.299789 0)" />
+      <use xlink:href="#tut_spatial2d-LinLibertineO-57" />
+      <use xlink:href="#tut_spatial2d-LinLibertineO-61" transform="translate(95.099991 0)" />
+      <use xlink:href="#tut_spatial2d-LinLibertineO-76" transform="translate(140.799988 0)" />
+      <use xlink:href="#tut_spatial2d-LinLibertineO-65" transform="translate(190.499985 0)" />
+      <use xlink:href="#tut_spatial2d-LinLibertineO-76" transform="translate(235.199982 0)" />
+      <use xlink:href="#tut_spatial2d-LinLibertineO-65" transform="translate(284.899979 0)" />
+      <use xlink:href="#tut_spatial2d-LinLibertineO-63" transform="translate(329.599976 0)" />
+      <use xlink:href="#tut_spatial2d-LinLibertineO-74" transform="translate(372.399963 0)" />
+      <use xlink:href="#tut_spatial2d-LinLibertineO-6f" transform="translate(403.999954 0)" />
+      <use xlink:href="#tut_spatial2d-LinLibertineO-72" transform="translate(454.399948 0)" />
+      <use xlink:href="#tut_spatial2d-LinLibertineO-20" transform="translate(491.599945 0)" />
+      <use xlink:href="#tut_spatial2d-LinLibertineO-61" transform="translate(516.59993 0)" />
+      <use xlink:href="#tut_spatial2d-LinLibertineO-6e" transform="translate(562.299927 0)" />
+      <use xlink:href="#tut_spatial2d-LinLibertineO-67" transform="translate(616.499924 0)" />
+      <use xlink:href="#tut_spatial2d-LinLibertineO-6c" transform="translate(666.499908 0)" />
+      <use xlink:href="#tut_spatial2d-LinLibertineO-65" transform="translate(692.899902 0)" />
+      <use xlink:href="#tut_spatial2d-LinLibertineO-20" transform="translate(737.599899 0)" />
+      <use xlink:href="#tut_spatial2d-LinLibertineO-20" transform="translate(762.599884 0)" />
+      <use xlink:href="#tut_spatial2d-LinLibertineO-3b8" transform="translate(787.599869 0)" />
+      <use xlink:href="#tut_spatial2d-LinLibertineO-20" transform="translate(836.499863 0)" />
+      <use xlink:href="#tut_spatial2d-LinLibertineO-28" transform="translate(861.499847 0)" />
+      <use xlink:href="#tut_spatial2d-LinLibertineO-64" transform="translate(891.299835 0)" />
+      <use xlink:href="#tut_spatial2d-LinLibertineO-65" transform="translate(941.899826 0)" />
+      <use xlink:href="#tut_spatial2d-LinLibertineO-67" transform="translate(986.599823 0)" />
+      <use xlink:href="#tut_spatial2d-LinLibertineO-29" transform="translate(1036.599808 0)" />
      </g>
     </g>
    </g>
@@ -577,10 +577,10 @@
   </g>
   <g id="tut_spatial2d-legend_1">
    <g id="tut_spatial2d-line2d_24">
-    <path d="M 66.873432 10.925  L 78.273432 10.925  L 89.673432 10.925  " fill="none" stroke-dasharray="1.25,2.0625" stroke-dashoffset="0" stroke="#5c6670" stroke-width="1.25" />
+    <path d="M 77.969135 10.925  L 89.369135 10.925  L 100.769135 10.925  " fill="none" stroke-dasharray="1.25,2.0625" stroke-dashoffset="0" stroke="#5c6670" stroke-width="1.25" />
    </g>
    <g id="tut_spatial2d-text_24">
-    <g transform="translate(95.373432 14.25) scale(0.095 -0.095)" fill="#1c1c1c">
+    <g transform="translate(106.469135 14.25) scale(0.095 -0.095)" fill="#1c1c1c">
      <defs>
       <path id="tut_spatial2d-LinLibertineO-54" d="M 2240 781  L 2240 3226  C 2240 3635 2304 3878 2534 3878  L 2675 3878  C 3155 3878 3456 3712 3565 3219  C 3635 3219 3725 3226 3782 3251  C 3738 3546 3706 3872 3699 4160  C 3699 4166 3686 4179 3680 4179  C 3462 4160 2752 4128 2246 4128  L 1696 4128  C 1203 4128 448 4160 205 4179  C 192 4179 179 4166 179 4160  C 154 3872 90 3539 19 3232  C 83 3206 160 3200 237 3200  C 365 3712 659 3878 1082 3878  L 1395 3878  C 1632 3878 1696 3635 1696 3245  L 1696 781  C 1696 250 1587 218 1075 198  C 1037 160 1037 26 1075 -13  C 1389 -6 1709 0 1971 0  C 2214 0 2541 -6 2861 -13  C 2899 26 2899 160 2861 198  C 2349 218 2240 250 2240 781  z " transform="scale(0.015625)" />
       <path id="tut_spatial2d-LinLibertineO-68" d="M 1069 1824  C 1069 1965 1126 2042 1178 2099  C 1421 2336 1741 2477 1997 2477  C 2125 2477 2259 2387 2336 2246  C 2400 2118 2413 1946 2413 1754  L 2413 781  C 2413 256 2349 230 2016 198  C 1984 160 1984 26 2016 -13  C 2195 -6 2413 0 2669 0  C 2925 0 3136 -6 3347 -13  C 3379 26 3379 160 3347 198  C 2989 230 2918 256 2918 781  L 2918 1734  C 2918 2086 2893 2394 2746 2592  C 2637 2733 2438 2810 2214 2810  C 1894 2810 1517 2726 1126 2291  C 1101 2266 1062 2202 1062 2291  L 1069 3731  C 1069 4147 1094 4403 1094 4403  C 1094 4448 1069 4467 1011 4467  C 851 4403 371 4314 115 4294  C 102 4243 115 4141 154 4102  C 486 4083 563 4115 563 3578  L 563 781  C 563 250 486 224 115 198  C 77 160 77 26 115 -13  C 326 -6 563 0 819 0  C 1062 0 1267 -6 1446 -13  C 1485 26 1485 160 1446 198  C 1126 224 1069 250 1069 781  L 1069 1824  z " transform="scale(0.015625)" />
@@ -602,10 +602,10 @@
     </g>
    </g>
    <g id="tut_spatial2d-line2d_25">
-    <path d="M 66.873432 23.123594  L 78.273432 23.123594  L 89.673432 23.123594  " fill="none" stroke-dasharray="8.64,2.16,1.35,2.16" stroke-dashoffset="0" stroke="#007f86" stroke-width="1.35" />
+    <path d="M 77.969135 23.123594  L 89.369135 23.123594  L 100.769135 23.123594  " fill="none" stroke-dasharray="8.64,2.16,1.35,2.16" stroke-dashoffset="0" stroke="#007f86" stroke-width="1.35" />
    </g>
    <g id="tut_spatial2d-text_25">
-    <g transform="translate(95.373432 26.448594) scale(0.095 -0.095)" fill="#1c1c1c">
+    <g transform="translate(106.469135 26.448594) scale(0.095 -0.095)" fill="#1c1c1c">
      <defs>
       <path id="tut_spatial2d-LinLibertineO-43" d="M 2285 -64  C 2906 -64 3475 230 3910 800  C 3878 858 3834 896 3763 896  C 3309 397 2874 198 2278 198  C 1414 198 819 1171 819 2106  C 819 2656 960 3117 1197 3405  C 1517 3795 1888 3974 2221 3974  C 3104 3974 3456 3450 3622 2899  C 3699 2874 3757 2893 3834 2931  C 3802 3264 3757 3571 3693 3923  C 3366 3955 3078 4211 2291 4211  C 1747 4211 1293 4013 915 3667  C 486 3277 237 2650 237 1984  C 237 870 909 -64 2285 -64  z " transform="scale(0.015625)" />
       <path id="tut_spatial2d-LinLibertineO-4b" d="M 1222 781  L 1222 1971  C 1434 1965 1619 1894 1754 1734  L 2758 467  C 2886 301 2976 128 2989 26  C 2989 6 2995 -13 3021 -13  C 3149 -6 3226 0 3366 0  C 3584 0 3802 -6 4013 -13  C 4051 26 4051 160 4013 198  C 3827 211 3642 230 3450 467  L 2048 2131  C 1997 2189 1965 2240 1965 2291  C 1965 2336 1971 2381 2189 2605  L 3130 3571  C 3424 3885 3680 3910 3936 3930  C 3974 3968 3974 4102 3936 4141  C 3738 4134 3533 4128 3328 4128  C 3091 4128 2842 4134 2605 4141  C 2566 4102 2566 3968 2605 3930  C 2835 3904 3053 3878 2784 3597  L 1728 2470  C 1587 2323 1446 2240 1222 2221  L 1222 3347  C 1222 3878 1331 3910 1779 3930  C 1818 3968 1818 4102 1779 4141  C 1485 4134 1178 4128 947 4128  C 698 4128 410 4134 122 4141  C 83 4102 83 3968 122 3930  C 570 3910 678 3878 678 3347  L 678 781  C 678 250 570 218 122 198  C 83 160 83 26 122 -13  C 410 -6 704 0 954 0  C 1197 0 1491 -6 1779 -13  C 1818 26 1818 160 1779 198  C 1331 218 1222 250 1222 781  z " transform="scale(0.015625)" />
@@ -636,13 +636,12 @@
     </g>
    </g>
    <g id="tut_spatial2d-line2d_26">
-    <path d="M 183.393901 10.925  L 194.793901 10.925  L 206.193901 10.925  " fill="none" stroke="#17365d" stroke-width="1.45" stroke-linecap="square" />
+    <path d="M 194.489604 10.925  L 205.889604 10.925  L 217.289604 10.925  " fill="none" stroke="#17365d" stroke-width="1.45" stroke-linecap="square" />
    </g>
    <g id="tut_spatial2d-text_26">
-    <g transform="translate(211.893901 14.25) scale(0.095 -0.095)" fill="#1c1c1c">
+    <g transform="translate(222.989604 14.25) scale(0.095 -0.095)" fill="#1c1c1c">
      <defs>
       <path id="tut_spatial2d-LinLibertineO-47" d="M 2413 4211  C 1344 4211 237 3373 237 1965  C 237 813 1030 -64 2253 -64  C 3008 -64 3603 96 4038 467  C 3968 525 3936 576 3936 646  L 3936 1389  C 3936 1613 4045 1677 4230 1696  C 4269 1734 4269 1888 4230 1926  C 4077 1920 3917 1914 3661 1914  C 3443 1914 3149 1920 2867 1926  C 2829 1888 2829 1734 2867 1696  C 3213 1664 3392 1645 3392 1389  L 3392 410  C 3174 205 2746 166 2400 166  C 1389 166 851 1248 851 2093  C 851 3213 1574 3981 2323 3981  C 3251 3981 3514 3450 3680 2899  C 3750 2893 3814 2906 3891 2938  C 3872 3206 3846 3462 3744 3923  C 3360 3987 3123 4211 2413 4211  z " transform="scale(0.015625)" />
-      <path id="tut_spatial2d-LinLibertineO-76" d="M 2080 2547  C 2426 2522 2458 2438 2323 2118  L 1811 864  C 1702 608 1670 614 1574 883  L 1107 2118  C 998 2426 966 2502 1312 2547  C 1350 2586 1350 2720 1312 2758  C 1101 2752 877 2746 666 2746  C 454 2746 262 2752 70 2758  C 32 2720 32 2586 70 2547  C 410 2502 454 2400 582 2080  L 1402 58  C 1440 -38 1478 -77 1562 -77  C 1626 -77 1664 -38 1715 70  L 2566 2074  C 2688 2349 2758 2515 3117 2547  C 3155 2586 3155 2720 3117 2758  C 2989 2752 2835 2746 2669 2746  C 2458 2746 2240 2752 2080 2758  C 2042 2720 2042 2586 2080 2547  z " transform="scale(0.015625)" />
       <path id="tut_spatial2d-LinLibertineO-2074" d="M 1152 4077  L 1152 3187  L 525 3187  C 563 3296 896 3770 1152 4077  z M 1152 2816  C 1152 2554 1069 2534 813 2522  C 781 2470 787 2374 813 2336  C 1005 2342 1082 2342 1312 2342  C 1498 2342 1619 2342 1811 2336  C 1837 2381 1837 2470 1811 2522  C 1594 2534 1485 2554 1485 2816  L 1485 2970  L 1805 2970  L 1843 3187  L 1485 3187  L 1485 4339  C 1485 4390 1402 4403 1363 4403  C 1344 4403 1280 4397 1274 4390  C 1178 4333 1101 4262 1043 4198  C 819 3936 544 3597 326 3258  C 307 3219 288 3187 269 3149  C 250 3098 218 2970 390 2970  L 1152 2970  L 1152 2816  z " transform="scale(0.015625)" />
      </defs>
      <use xlink:href="#tut_spatial2d-LinLibertineO-47" />
@@ -663,11 +662,12 @@
     </g>
    </g>
    <g id="tut_spatial2d-line2d_27">
-    <path d="M 183.393901 23.123594  L 194.793901 23.123594  L 206.193901 23.123594  " fill="none" stroke-dasharray="4.995,2.16" stroke-dashoffset="0" stroke="#8e2a3f" stroke-width="1.35" />
+    <path d="M 194.489604 23.123594  L 205.889604 23.123594  L 217.289604 23.123594  " fill="none" stroke-dasharray="4.995,2.16" stroke-dashoffset="0" stroke="#8e2a3f" stroke-width="1.35" />
    </g>
    <g id="tut_spatial2d-text_27">
-    <g transform="translate(211.893901 26.448594) scale(0.095 -0.095)" fill="#1c1c1c">
+    <g transform="translate(222.989604 26.448594) scale(0.095 -0.095)" fill="#1c1c1c">
      <defs>
+      <path id="tut_spatial2d-LinLibertineO-50" d="M 1210 3546  C 1210 3731 1306 3955 1766 3955  C 2208 3955 2650 3808 2650 2995  C 2650 2304 2317 2022 1696 2022  C 1536 2022 1280 2035 1210 2054  L 1210 3546  z M 666 3347  L 666 781  C 666 250 557 218 109 198  C 70 160 70 26 109 -13  C 397 -6 710 0 941 0  C 1165 0 1542 -6 1862 -13  C 1901 26 1901 160 1862 198  C 1363 224 1210 250 1210 781  L 1210 1869  C 1350 1824 1504 1805 1728 1805  C 2893 1805 3245 2566 3245 3110  C 3245 3488 2995 4173 1811 4173  C 1562 4173 1190 4128 934 4128  C 698 4128 365 4134 109 4141  C 70 4102 70 3968 109 3930  C 557 3910 666 3878 666 3347  z " transform="scale(0.015625)" />
       <path id="tut_spatial2d-LinLibertineO-2075" d="M 1299 2957  C 1299 2694 1190 2470 902 2470  C 762 2470 691 2515 634 2573  C 582 2624 531 2669 448 2669  C 384 2669 307 2618 307 2534  C 307 2381 691 2298 909 2298  C 1350 2298 1664 2637 1664 3021  C 1664 3366 1434 3699 934 3699  C 845 3699 685 3667 627 3629  L 704 4147  L 1568 4147  L 1568 4154  L 1600 4371  L 557 4371  L 416 3456  L 454 3437  C 544 3482 678 3526 819 3526  C 1280 3526 1299 3149 1299 2957  z " transform="scale(0.015625)" />
      </defs>
      <use xlink:href="#tut_spatial2d-LinLibertineO-50" />
@@ -686,13 +686,13 @@
     </g>
    </g>
    <g id="tut_spatial2d-line2d_28">
-    <path d="M 284.816791 10.925  L 296.216791 10.925  L 307.616791 10.925  " fill="none" stroke="#17365d" stroke-width="1.35" stroke-linecap="square" />
+    <path d="M 295.912494 10.925  L 307.312494 10.925  L 318.712494 10.925  " fill="none" stroke="#17365d" stroke-width="1.35" stroke-linecap="square" />
     <g>
-     <use xlink:href="#tut_spatial2d-mf7a63116f6" x="296.216791" y="10.925" fill="#ffffff" stroke="#17365d" />
+     <use xlink:href="#tut_spatial2d-mf7a63116f6" x="307.312494" y="10.925" fill="#ffffff" stroke="#17365d" />
     </g>
    </g>
    <g id="tut_spatial2d-text_28">
-    <g transform="translate(313.316791 14.25) scale(0.095 -0.095)" fill="#1c1c1c">
+    <g transform="translate(324.412494 14.25) scale(0.095 -0.095)" fill="#1c1c1c">
      <defs>
       <path id="tut_spatial2d-LinLibertineO-35" d="M 2042 1210  C 2042 602 1722 154 1338 154  C 1094 154 1011 314 915 442  C 832 550 723 646 589 646  C 467 646 346 538 346 410  C 346 147 890 -70 1254 -70  C 2048 -70 2611 518 2611 1325  C 2611 1946 2182 2502 1466 2502  C 1190 2502 954 2445 838 2400  L 966 3469  C 1203 3443 1408 3411 1715 3411  C 1907 3411 2125 3424 2387 3450  L 2490 3885  L 2445 3910  C 2080 3872 1734 3840 1395 3840  C 1158 3840 928 3853 704 3872  L 486 2029  C 826 2157 1069 2182 1299 2182  C 1715 2182 2042 1907 2042 1210  z " transform="scale(0.015625)" />
       <path id="tut_spatial2d-LinLibertineO-b0" d="M 1274 3251  C 1274 3034 1120 2810 858 2810  C 589 2810 435 3027 435 3251  C 435 3482 582 3712 858 3712  C 1146 3712 1274 3462 1274 3251  z M 218 3258  C 218 2906 506 2618 858 2618  C 1210 2618 1491 2906 1491 3258  C 1491 3616 1210 3904 858 3904  C 506 3904 218 3616 218 3258  z " transform="scale(0.015625)" />
@@ -708,34 +708,26 @@
     </g>
    </g>
    <g id="tut_spatial2d-line2d_29">
-    <path d="M 284.816791 23.123594  L 296.216791 23.123594  L 307.616791 23.123594  " fill="none" stroke-dasharray="6.75,2.7" stroke-dashoffset="0" stroke="#8e2a3f" stroke-width="1.35" />
+    <path d="M 295.912494 23.123594  L 307.312494 23.123594  L 318.712494 23.123594  " fill="none" stroke-dasharray="6.75,2.7" stroke-dashoffset="0" stroke="#8e2a3f" stroke-width="1.35" />
     <g>
-     <use xlink:href="#tut_spatial2d-m9b0a04a2fe" x="296.216791" y="23.123594" fill="#ffffff" stroke="#8e2a3f" stroke-linejoin="miter" />
+     <use xlink:href="#tut_spatial2d-m9b0a04a2fe" x="307.312494" y="23.123594" fill="#ffffff" stroke="#8e2a3f" stroke-linejoin="miter" />
     </g>
    </g>
    <g id="tut_spatial2d-text_29">
-    <g transform="translate(313.316791 26.448594) scale(0.095 -0.095)" fill="#1c1c1c">
+    <g transform="translate(324.412494 26.448594) scale(0.095 -0.095)" fill="#1c1c1c">
      <defs>
-      <path id="tut_spatial2d-LinLibertineO-49" d="M 1222 781  L 1222 3347  C 1222 3878 1331 3910 1779 3930  C 1818 3968 1818 4102 1779 4141  C 1498 4134 1190 4128 947 4128  C 730 4128 422 4134 122 4141  C 83 4102 83 3968 122 3930  C 570 3910 678 3878 678 3347  L 678 781  C 678 250 570 218 122 198  C 83 160 83 26 122 -13  C 410 -6 717 0 954 0  C 1178 0 1491 -6 1779 -13  C 1818 26 1818 160 1779 198  C 1331 218 1222 250 1222 781  z " transform="scale(0.015625)" />
-      <path id="tut_spatial2d-LinLibertineO-2d" d="M 1734 1427  C 1818 1427 1907 1606 1907 1683  C 1907 1747 1882 1811 1818 1811  L 416 1811  C 339 1811 256 1664 256 1549  C 256 1485 294 1427 352 1427  L 1734 1427  z " transform="scale(0.015625)" />
+      <path id="tut_spatial2d-LinLibertineO-46" d="M 1811 2067  C 2355 2067 2374 1920 2394 1632  C 2432 1594 2566 1594 2605 1632  C 2598 1792 2592 1971 2592 2195  C 2592 2406 2598 2579 2605 2746  C 2566 2784 2432 2784 2394 2746  C 2374 2394 2355 2310 1811 2310  L 1216 2310  L 1216 3462  C 1216 3808 1293 3872 1574 3872  L 1862 3872  C 2541 3872 2701 3616 2842 3174  C 2918 3174 2989 3187 3040 3206  C 3002 3469 2906 4083 2899 4134  C 2893 4147 2886 4154 2874 4154  C 2758 4128 2733 4128 2573 4128  L 941 4128  C 736 4128 371 4134 115 4141  C 77 4102 77 3968 115 3930  C 563 3910 672 3878 672 3347  L 672 781  C 672 250 563 218 115 198  C 77 160 77 26 115 -13  C 339 -6 659 0 947 0  C 1235 0 1549 -6 1773 -13  C 1811 26 1811 160 1773 198  C 1325 218 1216 250 1216 781  L 1216 2067  L 1811 2067  z " transform="scale(0.015625)" />
       <path id="tut_spatial2d-LinLibertineO-78" d="M 1165 2291  C 1018 2502 1062 2515 1350 2547  C 1389 2586 1389 2720 1350 2758  C 1178 2752 896 2746 704 2746  C 512 2746 320 2752 154 2758  C 115 2720 115 2586 154 2547  C 371 2528 550 2419 730 2157  L 1286 1344  C 1312 1293 1312 1274 1293 1248  L 755 557  C 499 230 358 211 134 198  C 96 160 96 26 134 -13  C 262 -6 403 0 595 0  C 787 0 966 -6 1133 -13  C 1171 26 1171 160 1133 198  C 902 218 845 243 992 454  L 1395 1037  C 1446 1107 1466 1101 1510 1050  L 1882 538  C 2099 230 1997 218 1798 198  C 1760 160 1760 26 1798 -13  C 1990 -6 2202 0 2432 0  C 2675 0 2848 -6 3002 -13  C 3040 26 3040 160 3002 198  C 2707 218 2618 237 2362 602  L 1786 1414  C 1754 1446 1754 1472 1786 1510  L 2323 2195  C 2560 2496 2707 2528 2944 2547  C 2982 2586 2982 2720 2944 2758  C 2816 2752 2669 2746 2477 2746  C 2285 2746 2106 2752 1939 2758  C 1901 2720 1901 2586 1939 2547  C 2170 2522 2246 2496 2093 2285  L 1677 1702  C 1626 1638 1600 1638 1555 1715  L 1165 2291  z " transform="scale(0.015625)" />
      </defs>
-     <use xlink:href="#tut_spatial2d-LinLibertineO-49" />
-     <use xlink:href="#tut_spatial2d-LinLibertineO-73" transform="translate(29.699997 0)" />
-     <use xlink:href="#tut_spatial2d-LinLibertineO-6f" transform="translate(68.699982 0)" />
-     <use xlink:href="#tut_spatial2d-LinLibertineO-74" transform="translate(119.099976 0)" />
-     <use xlink:href="#tut_spatial2d-LinLibertineO-72" transform="translate(150.699966 0)" />
-     <use xlink:href="#tut_spatial2d-LinLibertineO-6f" transform="translate(187.899963 0)" />
-     <use xlink:href="#tut_spatial2d-LinLibertineO-70" transform="translate(238.299957 0)" />
-     <use xlink:href="#tut_spatial2d-LinLibertineO-69" transform="translate(290.199951 0)" />
-     <use xlink:href="#tut_spatial2d-LinLibertineO-63" transform="translate(317.299942 0)" />
-     <use xlink:href="#tut_spatial2d-LinLibertineO-20" transform="translate(360.09993 0)" />
-     <use xlink:href="#tut_spatial2d-LinLibertineO-34" transform="translate(385.099915 0)" />
-     <use xlink:href="#tut_spatial2d-LinLibertineO-2d" transform="translate(431.599899 0)" />
-     <use xlink:href="#tut_spatial2d-LinLibertineO-61" transform="translate(465.399887 0)" />
-     <use xlink:href="#tut_spatial2d-LinLibertineO-78" transform="translate(511.099884 0)" />
-     <use xlink:href="#tut_spatial2d-LinLibertineO-69" transform="translate(560.099869 0)" />
-     <use xlink:href="#tut_spatial2d-LinLibertineO-73" transform="translate(587.19986 0)" />
+     <use xlink:href="#tut_spatial2d-LinLibertineO-46" />
+     <use xlink:href="#tut_spatial2d-LinLibertineO-6f" transform="translate(48.499985 0)" />
+     <use xlink:href="#tut_spatial2d-LinLibertineO-75" transform="translate(98.899979 0)" />
+     <use xlink:href="#tut_spatial2d-LinLibertineO-72" transform="translate(151.999969 0)" />
+     <use xlink:href="#tut_spatial2d-LinLibertineO-20" transform="translate(189.199966 0)" />
+     <use xlink:href="#tut_spatial2d-LinLibertineO-61" transform="translate(214.199951 0)" />
+     <use xlink:href="#tut_spatial2d-LinLibertineO-78" transform="translate(259.899948 0)" />
+     <use xlink:href="#tut_spatial2d-LinLibertineO-65" transform="translate(308.899933 0)" />
+     <use xlink:href="#tut_spatial2d-LinLibertineO-73" transform="translate(353.59993 0)" />
     </g>
    </g>
   </g>

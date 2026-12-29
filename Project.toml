@@ -3,7 +3,7 @@
 name = "WaveTurbulence"
 uuid = "91250859-2822-40df-b84d-97bc48161d2b"
 authors = ["Dr. Denys Dutykh <contact@waterwavelab.org>"]
-version = "0.1.0"
+version = "0.1.1"
 license = "AGPL-3.0-only"
 
 [deps]

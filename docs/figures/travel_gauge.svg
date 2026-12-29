@@ -1,0 +1,356 @@
+<!-- Dr. Denys Dutykh (WaterWaveLab, https://waterwavelab.org) -->
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 439.67952 160.23976" role="img" aria-label="At one quarter period the two waves read zero at the origin and have opposite signs between neighbouring nodes." stroke-linejoin="round" stroke-linecap="butt">
+ <defs>
+  </defs>
+ <g id="travel_gauge-figure_1">
+  <g id="travel_gauge-patch_1">
+   <path d="M 0 160.23976  L 439.67952 160.23976  L 439.67952 0  L 0 0  L 0 160.23976  z " fill="none" />
+  </g>
+  <g id="travel_gauge-axes_1">
+   <g id="travel_gauge-patch_2">
+    <path d="M 41.622344 126.059135  L 434.63952 126.059135  L 434.63952 26.714314  L 41.622344 26.714314  L 41.622344 126.059135  z " fill="none" />
+   </g>
+   <g id="travel_gauge-matplotlib.axis_1">
+    <g id="travel_gauge-xtick_1">
+     <g id="travel_gauge-line2d_1">
+      <defs>
+       <path id="travel_gauge-mde984eda27" d="M 0 0  L 0 3  " stroke-width="0.7" />
+      </defs>
+      <g>
+       <use xlink:href="#travel_gauge-mde984eda27" x="47.684444" y="126.059135" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="travel_gauge-text_1">
+      <g transform="translate(45.475694 139.189838) scale(0.095 -0.095)" fill="#1c1c1c">
+       <defs>
+        <path id="travel_gauge-LinLibertineO-30" d="M 1485 3680  C 1594 3680 1696 3642 1773 3571  C 1971 3405 2144 2918 2144 2061  C 2144 1472 2125 1069 2035 742  C 1894 218 1581 160 1466 160  C 870 160 806 1254 806 1811  C 806 3386 1197 3680 1485 3680  z M 1459 -64  C 1952 -64 2701 435 2701 1939  C 2701 2573 2547 3117 2266 3488  C 2093 3706 1830 3904 1485 3904  C 851 3904 250 3149 250 1882  C 250 1197 454 550 806 205  C 992 19 1210 -64 1459 -64  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#travel_gauge-LinLibertineO-30" />
+      </g>
+     </g>
+    </g>
+    <g id="travel_gauge-xtick_2">
+     <g id="travel_gauge-line2d_2">
+      <g>
+       <use xlink:href="#travel_gauge-mde984eda27" x="142.907688" y="126.059135" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="travel_gauge-text_2">
+      <g transform="translate(136.476633 139.189838) scale(0.095 -0.095)" fill="#1c1c1c">
+       <defs>
+        <path id="travel_gauge-LinLibertineO-3c0" d="M 3398 2746  L 1037 2746  C 435 2746 205 2240 154 1856  C 160 1798 237 1779 307 1805  C 422 2170 602 2310 922 2310  L 1037 2310  C 1037 570 794 486 525 422  C 358 378 262 269 262 154  C 262 0 371 -64 512 -64  C 1139 -64 1370 762 1370 2310  L 2163 2310  C 2144 1574 2138 960 2138 589  C 2138 102 2246 -64 2656 -64  C 2957 -64 3290 250 3437 448  C 3418 512 3386 544 3322 550  C 3078 307 2829 288 2746 288  C 2598 288 2541 410 2541 678  C 2541 1562 2541 2080 2560 2310  L 2880 2310  C 3155 2310 3360 2438 3469 2669  L 3398 2746  z " transform="scale(0.015625)" />
+        <path id="travel_gauge-LinLibertineO-2f" d="M 1875 4134  L 1613 4134  L 96 -378  L 358 -378  L 1875 4134  z " transform="scale(0.015625)" />
+        <path id="travel_gauge-LinLibertineO-34" d="M 1734 3245  L 1734 1402  L 512 1402  C 838 1926 1293 2637 1734 3245  z M 2752 1402  L 2221 1402  L 2221 3270  C 2221 3590 2221 3840 2234 3891  L 2221 3904  L 2016 3904  C 1971 3904 1933 3859 1914 3834  C 1510 3334 762 2285 179 1370  C 198 1274 237 1101 429 1101  L 1734 1101  L 1734 512  C 1734 218 1491 218 1216 198  C 1178 160 1178 26 1216 -13  C 1421 -6 1677 0 1971 0  C 2221 0 2464 -6 2669 -13  C 2707 26 2707 160 2669 198  C 2355 224 2221 211 2221 512  L 2221 1101  L 2662 1101  C 2752 1101 2848 1222 2848 1299  C 2848 1363 2822 1402 2752 1402  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#travel_gauge-LinLibertineO-3c0" />
+       <use xlink:href="#travel_gauge-LinLibertineO-2f" transform="translate(56.599991 0)" />
+       <use xlink:href="#travel_gauge-LinLibertineO-34" transform="translate(88.899979 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="travel_gauge-xtick_3">
+     <g id="travel_gauge-line2d_3">
+      <g>
+       <use xlink:href="#travel_gauge-mde984eda27" x="238.130932" y="126.059135" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="travel_gauge-text_3">
+      <g transform="translate(231.699877 139.189838) scale(0.095 -0.095)" fill="#1c1c1c">
+       <defs>
+        <path id="travel_gauge-LinLibertineO-32" d="M 390 2995  C 390 2861 512 2746 646 2746  C 755 2746 947 2854 947 3002  C 947 3053 934 3091 922 3136  C 909 3181 870 3238 870 3290  C 870 3450 1037 3680 1504 3680  C 1734 3680 2061 3520 2061 2906  C 2061 2496 1914 2163 1536 1779  L 1062 1312  C 435 672 333 365 333 -13  C 333 -13 659 0 864 0  L 1984 0  C 2189 0 2483 -13 2483 -13  C 2566 326 2630 806 2637 998  C 2598 1030 2515 1043 2451 1030  C 2342 576 2234 416 2003 416  L 864 416  C 864 723 1306 1158 1338 1190  L 1984 1811  C 2349 2163 2624 2445 2624 2931  C 2624 3622 2061 3904 1542 3904  C 832 3904 390 3379 390 2995  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#travel_gauge-LinLibertineO-3c0" />
+       <use xlink:href="#travel_gauge-LinLibertineO-2f" transform="translate(56.599991 0)" />
+       <use xlink:href="#travel_gauge-LinLibertineO-32" transform="translate(88.899979 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="travel_gauge-xtick_4">
+     <g id="travel_gauge-line2d_4">
+      <g>
+       <use xlink:href="#travel_gauge-mde984eda27" x="333.354176" y="126.059135" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="travel_gauge-text_4">
+      <g transform="translate(324.714371 139.189838) scale(0.095 -0.095)" fill="#1c1c1c">
+       <defs>
+        <path id="travel_gauge-LinLibertineO-33" d="M 1376 3680  C 1651 3680 1907 3514 1907 3098  C 1907 2778 1536 2291 902 2202  L 934 1997  C 1043 2010 1158 2010 1242 2010  C 1606 2010 2080 1907 2080 1184  C 2080 333 1510 160 1286 160  C 960 160 902 307 826 422  C 762 512 678 589 550 589  C 416 589 282 467 282 365  C 282 109 819 -64 1203 -64  C 1965 -64 2643 429 2643 1274  C 2643 1971 2118 2221 1741 2285  L 1734 2298  C 2259 2541 2406 2810 2406 3142  C 2406 3334 2362 3494 2208 3654  C 2067 3795 1843 3904 1510 3904  C 570 3904 301 3290 301 3078  C 301 2989 365 2861 518 2861  C 742 2861 768 3072 768 3194  C 768 3603 1210 3680 1376 3680  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#travel_gauge-LinLibertineO-33" />
+       <use xlink:href="#travel_gauge-LinLibertineO-3c0" transform="translate(46.499985 0)" />
+       <use xlink:href="#travel_gauge-LinLibertineO-2f" transform="translate(103.099976 0)" />
+       <use xlink:href="#travel_gauge-LinLibertineO-34" transform="translate(135.399963 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="travel_gauge-xtick_5">
+     <g id="travel_gauge-line2d_5">
+      <g>
+       <use xlink:href="#travel_gauge-mde984eda27" x="428.57742" y="126.059135" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="travel_gauge-text_5">
+      <g transform="translate(425.889217 139.189838) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#travel_gauge-LinLibertineO-3c0" />
+      </g>
+     </g>
+    </g>
+    <g id="travel_gauge-text_6">
+     <g transform="translate(212.013002 152.742104) scale(0.105 -0.105)" fill="#1c1c1c">
+      <defs>
+       <path id="travel_gauge-LinLibertineO-50" d="M 1210 3546  C 1210 3731 1306 3955 1766 3955  C 2208 3955 2650 3808 2650 2995  C 2650 2304 2317 2022 1696 2022  C 1536 2022 1280 2035 1210 2054  L 1210 3546  z M 666 3347  L 666 781  C 666 250 557 218 109 198  C 70 160 70 26 109 -13  C 397 -6 710 0 941 0  C 1165 0 1542 -6 1862 -13  C 1901 26 1901 160 1862 198  C 1363 224 1210 250 1210 781  L 1210 1869  C 1350 1824 1504 1805 1728 1805  C 2893 1805 3245 2566 3245 3110  C 3245 3488 2995 4173 1811 4173  C 1562 4173 1190 4128 934 4128  C 698 4128 365 4134 109 4141  C 70 4102 70 3968 109 3930  C 557 3910 666 3878 666 3347  z " transform="scale(0.015625)" />
+       <path id="travel_gauge-LinLibertineO-6f" d="M 262 1312  C 262 659 698 -64 1606 -64  C 2016 -64 2323 77 2541 294  C 2829 570 2963 973 2963 1370  C 2963 2035 2598 2810 1619 2810  C 1197 2810 845 2637 614 2362  C 384 2086 262 1715 262 1312  z M 1523 2586  C 2074 2586 2413 2086 2413 1165  C 2413 358 1997 160 1696 160  C 1030 160 813 966 813 1459  C 813 2016 947 2586 1523 2586  z " transform="scale(0.015625)" />
+       <path id="travel_gauge-LinLibertineO-73" d="M 307 883  C 333 570 352 269 352 0  C 416 13 480 19 512 19  C 557 19 595 19 640 6  C 813 -38 986 -64 1222 -64  C 1581 -64 2240 109 2240 742  C 2240 1178 1926 1434 1491 1594  C 1101 1734 851 1837 851 2189  C 851 2451 1082 2598 1299 2598  C 1440 2598 1811 2547 1894 2003  C 1933 1965 2061 1971 2099 2010  C 2118 2240 2131 2477 2138 2688  C 1939 2720 1632 2810 1299 2810  C 826 2810 397 2502 397 2093  C 397 1626 608 1427 1101 1222  C 1632 1005 1754 870 1754 595  C 1754 282 1446 147 1210 147  C 960 147 819 230 755 301  C 614 448 544 730 506 890  C 467 928 346 922 307 883  z " transform="scale(0.015625)" />
+       <path id="travel_gauge-LinLibertineO-69" d="M 576 3834  C 576 3667 730 3501 883 3501  C 1062 3501 1216 3667 1216 3808  C 1216 3962 1082 4141 909 4141  C 755 4141 576 3987 576 3834  z M 1158 781  L 1158 2054  C 1158 2374 1184 2784 1184 2784  C 1184 2810 1152 2829 1101 2829  C 915 2758 666 2701 224 2643  C 211 2605 224 2502 237 2464  C 582 2426 653 2394 653 2029  L 653 781  C 653 250 582 230 192 198  C 154 160 154 26 192 -13  C 403 -6 653 0 909 0  C 1165 0 1408 -6 1619 -13  C 1658 26 1658 160 1619 198  C 1229 224 1158 250 1158 781  z " transform="scale(0.015625)" />
+       <path id="travel_gauge-LinLibertineO-74" d="M 275 2746  C 186 2746 160 2669 160 2618  L 160 2534  C 160 2502 166 2496 192 2496  L 570 2496  L 570 570  C 570 115 768 -64 1062 -64  C 1357 -64 1677 77 1926 358  C 1914 422 1875 461 1811 467  C 1645 339 1453 288 1286 288  C 1114 288 1075 480 1075 877  L 1075 2496  L 1741 2496  C 1805 2496 1894 2522 1894 2579  L 1894 2707  C 1894 2733 1875 2746 1843 2746  L 1075 2746  L 1075 2995  C 1075 3411 1101 3667 1101 3667  C 1101 3706 1082 3718 1050 3718  C 1018 3718 966 3693 909 3661  C 832 3622 768 3597 691 3571  C 614 3552 550 3526 550 3488  C 550 3411 570 3456 570 2746  L 275 2746  z " transform="scale(0.015625)" />
+       <path id="travel_gauge-LinLibertineO-6e" d="M 1178 2291  C 1133 2246 1101 2227 1101 2291  C 1094 2464 1075 2707 1050 2778  C 1030 2803 1024 2829 973 2829  C 794 2758 627 2701 186 2643  C 173 2605 186 2502 198 2464  C 544 2432 614 2400 614 2029  L 614 781  C 614 256 550 230 166 198  C 128 160 128 26 166 -13  C 358 -6 614 0 870 0  C 1126 0 1318 -6 1510 -13  C 1549 26 1549 160 1510 198  C 1184 230 1120 256 1120 781  L 1120 1830  C 1120 1965 1178 2042 1229 2099  C 1472 2336 1760 2477 2010 2477  C 2138 2477 2272 2394 2349 2246  C 2413 2118 2426 1946 2426 1754  L 2426 781  C 2426 256 2362 230 2029 198  C 1997 160 1997 26 2029 -13  C 2221 -6 2426 0 2682 0  C 2938 0 3168 -6 3360 -13  C 3392 26 3392 160 3360 198  C 3002 230 2931 256 2931 781  L 2931 1734  C 2931 2086 2906 2394 2758 2592  C 2650 2733 2451 2810 2227 2810  C 1914 2810 1555 2726 1178 2291  z " transform="scale(0.015625)" />
+       <path id="travel_gauge-LinLibertineO-20" transform="scale(0.015625)" />
+       <path id="travel_gauge-LinLibertineO-28" d="M 282 1613  C 282 1325 307 -154 1638 -1306  C 1702 -1293 1754 -1248 1773 -1197  C 1562 -954 813 -70 813 1613  C 813 3296 1568 4179 1773 4410  C 1747 4474 1709 4518 1638 4525  C 877 3872 282 2803 282 1613  z " transform="scale(0.015625)" />
+       <path id="travel_gauge-LinLibertineO-6d" d="M 1088 2291  C 1075 2477 1062 2707 1037 2778  C 1018 2803 1011 2829 960 2829  C 781 2758 614 2701 173 2643  C 160 2605 173 2502 186 2464  C 531 2432 602 2400 602 2029  L 602 781  C 602 256 518 224 166 198  C 128 160 128 26 166 -13  C 358 -6 602 0 858 0  C 1114 0 1306 -6 1498 -13  C 1536 26 1536 160 1498 198  C 1178 230 1107 256 1107 781  L 1107 1830  C 1107 1965 1165 2042 1216 2099  C 1466 2342 1709 2477 1907 2477  C 2150 2477 2330 2323 2330 1894  L 2330 781  C 2330 256 2278 224 1933 198  C 1901 160 1901 26 1933 -13  C 2093 -6 2330 0 2586 0  C 2842 0 3053 -6 3213 -13  C 3245 26 3245 160 3213 198  C 2893 224 2835 256 2835 781  L 2835 1798  C 2835 1888 2835 1978 2829 2054  C 3136 2394 3424 2477 3674 2477  C 3917 2477 4058 2336 4058 1907  L 4058 781  C 4058 256 3994 224 3661 198  C 3629 160 3629 26 3661 -13  C 3821 -6 4058 0 4314 0  C 4570 0 4794 -6 4973 -13  C 5005 26 5005 160 4973 198  C 4621 224 4563 256 4563 781  L 4563 1792  C 4563 2362 4467 2810 3904 2810  C 3571 2810 3181 2688 2848 2336  C 2829 2317 2790 2285 2778 2336  C 2714 2598 2470 2810 2138 2810  C 1766 2810 1427 2586 1165 2291  C 1133 2253 1088 2214 1088 2291  z " transform="scale(0.015625)" />
+       <path id="travel_gauge-LinLibertineO-29" d="M 1626 1613  C 1626 1901 1600 3379 269 4531  C 205 4518 154 4474 134 4422  C 346 4179 1094 3296 1094 1613  C 1094 -70 339 -954 134 -1184  C 154 -1254 192 -1299 269 -1299  C 1030 -646 1626 422 1626 1613  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#travel_gauge-LinLibertineO-50" />
+      <use xlink:href="#travel_gauge-LinLibertineO-6f" transform="translate(54.099991 0)" />
+      <use xlink:href="#travel_gauge-LinLibertineO-73" transform="translate(104.499985 0)" />
+      <use xlink:href="#travel_gauge-LinLibertineO-69" transform="translate(143.499969 0)" />
+      <use xlink:href="#travel_gauge-LinLibertineO-74" transform="translate(170.59996 0)" />
+      <use xlink:href="#travel_gauge-LinLibertineO-69" transform="translate(202.199951 0)" />
+      <use xlink:href="#travel_gauge-LinLibertineO-6f" transform="translate(229.299942 0)" />
+      <use xlink:href="#travel_gauge-LinLibertineO-6e" transform="translate(279.699936 0)" />
+      <use xlink:href="#travel_gauge-LinLibertineO-20" transform="translate(333.899933 0)" />
+      <use xlink:href="#travel_gauge-LinLibertineO-28" transform="translate(358.899918 0)" />
+      <use xlink:href="#travel_gauge-LinLibertineO-6d" transform="translate(388.699905 0)" />
+      <use xlink:href="#travel_gauge-LinLibertineO-29" transform="translate(467.69989 0)" />
+     </g>
+    </g>
+   </g>
+   <g id="travel_gauge-matplotlib.axis_2">
+    <g id="travel_gauge-ytick_1">
+     <g id="travel_gauge-line2d_6">
+      <defs>
+       <path id="travel_gauge-mb9e8cd3398" d="M 0 0  L -3 0  " stroke-width="0.7" />
+      </defs>
+      <g>
+       <use xlink:href="#travel_gauge-mb9e8cd3398" x="41.622344" y="116.770798" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="travel_gauge-text_7">
+      <g transform="translate(18.972344 120.08615) scale(0.095 -0.095)" fill="#1c1c1c">
+       <defs>
+        <path id="travel_gauge-LinLibertineO-2212" d="M 2963 1446  C 3046 1446 3136 1594 3136 1658  C 3136 1709 3110 1766 3046 1766  L 544 1766  C 467 1766 384 1645 384 1549  C 384 1498 422 1446 480 1446  L 2963 1446  z " transform="scale(0.015625)" />
+        <path id="travel_gauge-LinLibertineO-31" d="M 1843 781  L 1843 3002  C 1843 3386 1850 3776 1862 3859  C 1862 3885 1843 3891 1824 3891  C 1466 3667 1133 3514 570 3251  C 576 3174 608 3117 666 3078  C 954 3200 1101 3238 1222 3238  C 1325 3238 1350 3085 1350 2867  L 1350 781  C 1350 250 1178 218 730 198  C 691 160 691 26 730 -13  C 1043 -6 1267 0 1619 0  C 1920 0 2080 -6 2400 -13  C 2438 26 2438 160 2400 198  C 1952 218 1843 250 1843 781  z " transform="scale(0.015625)" />
+        <path id="travel_gauge-LinLibertineO-2e" d="M 365 275  C 365 90 518 -64 704 -64  C 890 -64 1043 90 1043 275  C 1043 461 890 614 704 614  C 518 614 365 461 365 275  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#travel_gauge-LinLibertineO-2212" />
+       <use xlink:href="#travel_gauge-LinLibertineO-31" transform="translate(54.999985 0)" />
+       <use xlink:href="#travel_gauge-LinLibertineO-2e" transform="translate(101.499969 0)" />
+       <use xlink:href="#travel_gauge-LinLibertineO-30" transform="translate(123.499954 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="travel_gauge-ytick_2">
+     <g id="travel_gauge-line2d_7">
+      <g>
+       <use xlink:href="#travel_gauge-mb9e8cd3398" x="41.622344" y="96.578761" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="travel_gauge-text_8">
+      <g transform="translate(18.972344 99.894113) scale(0.095 -0.095)" fill="#1c1c1c">
+       <defs>
+        <path id="travel_gauge-LinLibertineO-35" d="M 2042 1210  C 2042 602 1722 154 1338 154  C 1094 154 1011 314 915 442  C 832 550 723 646 589 646  C 467 646 346 538 346 410  C 346 147 890 -70 1254 -70  C 2048 -70 2611 518 2611 1325  C 2611 1946 2182 2502 1466 2502  C 1190 2502 954 2445 838 2400  L 966 3469  C 1203 3443 1408 3411 1715 3411  C 1907 3411 2125 3424 2387 3450  L 2490 3885  L 2445 3910  C 2080 3872 1734 3840 1395 3840  C 1158 3840 928 3853 704 3872  L 486 2029  C 826 2157 1069 2182 1299 2182  C 1715 2182 2042 1907 2042 1210  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#travel_gauge-LinLibertineO-2212" transform="translate(0 0.90625)" />
+       <use xlink:href="#travel_gauge-LinLibertineO-30" transform="translate(54.999985 0.90625)" />
+       <use xlink:href="#travel_gauge-LinLibertineO-2e" transform="translate(101.499969 0.90625)" />
+       <use xlink:href="#travel_gauge-LinLibertineO-35" transform="translate(123.499954 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="travel_gauge-ytick_3">
+     <g id="travel_gauge-line2d_8">
+      <g>
+       <use xlink:href="#travel_gauge-mb9e8cd3398" x="41.622344" y="76.386724" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="travel_gauge-text_9">
+      <g transform="translate(24.197344 79.702076) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#travel_gauge-LinLibertineO-30" />
+       <use xlink:href="#travel_gauge-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#travel_gauge-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="travel_gauge-ytick_4">
+     <g id="travel_gauge-line2d_9">
+      <g>
+       <use xlink:href="#travel_gauge-mb9e8cd3398" x="41.622344" y="56.194688" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="travel_gauge-text_10">
+      <g transform="translate(24.197344 59.510039) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#travel_gauge-LinLibertineO-30" transform="translate(0 0.90625)" />
+       <use xlink:href="#travel_gauge-LinLibertineO-2e" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#travel_gauge-LinLibertineO-35" transform="translate(68.499969 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="travel_gauge-ytick_5">
+     <g id="travel_gauge-line2d_10">
+      <g>
+       <use xlink:href="#travel_gauge-mb9e8cd3398" x="41.622344" y="36.002651" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="travel_gauge-text_11">
+      <g transform="translate(24.197344 39.318002) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#travel_gauge-LinLibertineO-31" />
+       <use xlink:href="#travel_gauge-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#travel_gauge-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="travel_gauge-text_12">
+     <g transform="translate(12.473672 99.68524) rotate(-90) scale(0.105 -0.105)" fill="#1c1c1c">
+      <defs>
+       <path id="travel_gauge-LinLibertineO-48" d="M 3955 781  L 3955 3347  C 3955 3878 4064 3910 4512 3930  C 4550 3968 4550 4102 4512 4141  C 4250 4134 3923 4128 3680 4128  C 3437 4128 3136 4134 2854 4141  C 2816 4102 2816 3968 2854 3930  C 3302 3910 3411 3878 3411 3347  L 3411 2323  L 1222 2323  L 1222 3347  C 1222 3878 1331 3910 1779 3930  C 1818 3968 1818 4102 1779 4141  C 1536 4134 1274 4128 947 4128  C 627 4128 365 4134 122 4141  C 83 4102 83 3968 122 3930  C 570 3910 678 3878 678 3347  L 678 781  C 678 250 570 218 122 198  C 83 160 83 26 122 -13  C 403 -6 710 0 954 0  C 1184 0 1498 -6 1779 -13  C 1818 26 1818 160 1779 198  C 1331 218 1222 250 1222 781  L 1222 2054  L 3411 2054  L 3411 781  C 3411 250 3302 218 2854 198  C 2816 160 2816 26 2854 -13  C 3142 -6 3443 0 3686 0  C 3923 0 4230 -6 4512 -13  C 4550 26 4550 160 4512 198  C 4064 218 3955 250 3955 781  z " transform="scale(0.015625)" />
+       <path id="travel_gauge-LinLibertineO-65" d="M 794 1805  C 915 2528 1363 2586 1517 2586  C 1760 2586 2048 2451 2048 1914  C 2048 1856 2022 1824 1952 1824  L 794 1805  z M 2470 595  C 2234 352 2048 250 1677 250  C 1446 250 1178 384 979 710  C 851 922 774 1216 774 1587  L 2477 1574  C 2554 1574 2598 1613 2598 1683  C 2598 2221 2406 2797 1517 2797  C 960 2797 237 2266 237 1293  C 237 934 326 589 538 346  C 755 90 1056 -64 1517 -64  C 2003 -64 2349 160 2605 493  C 2586 557 2547 589 2470 595  z " transform="scale(0.015625)" />
+       <path id="travel_gauge-LinLibertineO-67" d="M 2042 1786  C 2042 1190 1741 1069 1504 1069  C 966 1069 909 1523 909 1933  C 909 2381 1069 2611 1421 2611  C 1824 2611 2042 2317 2042 1786  z M 845 -64  C 915 -83 1018 -96 1101 -96  C 1299 -96 1478 -77 1568 -77  C 1888 -77 2157 -83 2342 -186  C 2592 -326 2669 -416 2669 -582  C 2669 -1043 1990 -1286 1414 -1286  C 1184 -1286 646 -1101 646 -666  C 646 -448 659 -288 845 -64  z M 2842 2477  C 2963 2477 3078 2592 3078 2720  C 3078 2854 2957 2957 2784 2957  C 2618 2957 2310 2848 2144 2630  C 2067 2682 1856 2810 1478 2810  C 909 2810 384 2426 384 1837  C 384 1491 538 1293 717 1120  C 538 966 435 691 435 474  C 435 243 563 64 730 -19  C 384 -224 205 -518 205 -794  C 205 -1350 730 -1523 1222 -1523  C 2086 -1523 3021 -1107 3021 -416  C 3021 -211 2925 -51 2739 102  C 2490 307 2042 314 1805 314  C 1690 314 1530 301 1376 282  C 1280 275 1216 269 1184 269  C 998 269 774 358 774 634  C 774 762 813 896 890 1005  C 1043 915 1222 870 1472 870  C 2035 870 2554 1222 2554 1850  C 2554 2150 2464 2323 2278 2515  C 2323 2579 2451 2669 2534 2669  C 2579 2669 2624 2650 2662 2592  C 2688 2541 2771 2477 2842 2477  z " transform="scale(0.015625)" />
+       <path id="travel_gauge-LinLibertineO-68" d="M 1069 1824  C 1069 1965 1126 2042 1178 2099  C 1421 2336 1741 2477 1997 2477  C 2125 2477 2259 2387 2336 2246  C 2400 2118 2413 1946 2413 1754  L 2413 781  C 2413 256 2349 230 2016 198  C 1984 160 1984 26 2016 -13  C 2195 -6 2413 0 2669 0  C 2925 0 3136 -6 3347 -13  C 3379 26 3379 160 3347 198  C 2989 230 2918 256 2918 781  L 2918 1734  C 2918 2086 2893 2394 2746 2592  C 2637 2733 2438 2810 2214 2810  C 1894 2810 1517 2726 1126 2291  C 1101 2266 1062 2202 1062 2291  L 1069 3731  C 1069 4147 1094 4403 1094 4403  C 1094 4448 1069 4467 1011 4467  C 851 4403 371 4314 115 4294  C 102 4243 115 4141 154 4102  C 486 4083 563 4115 563 3578  L 563 781  C 563 250 486 224 115 198  C 77 160 77 26 115 -13  C 326 -6 563 0 819 0  C 1062 0 1267 -6 1446 -13  C 1485 26 1485 160 1446 198  C 1126 224 1069 250 1069 781  L 1069 1824  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#travel_gauge-LinLibertineO-48" />
+      <use xlink:href="#travel_gauge-LinLibertineO-65" transform="translate(72.999985 0)" />
+      <use xlink:href="#travel_gauge-LinLibertineO-69" transform="translate(117.699982 0)" />
+      <use xlink:href="#travel_gauge-LinLibertineO-67" transform="translate(144.799973 0)" />
+      <use xlink:href="#travel_gauge-LinLibertineO-68" transform="translate(194.799957 0)" />
+      <use xlink:href="#travel_gauge-LinLibertineO-74" transform="translate(248.599945 0)" />
+      <use xlink:href="#travel_gauge-LinLibertineO-20" transform="translate(280.199936 0)" />
+      <use xlink:href="#travel_gauge-LinLibertineO-28" transform="translate(305.199921 0)" />
+      <use xlink:href="#travel_gauge-LinLibertineO-6d" transform="translate(334.999908 0)" />
+      <use xlink:href="#travel_gauge-LinLibertineO-29" transform="translate(413.999893 0)" />
+     </g>
+    </g>
+   </g>
+   <g id="travel_gauge-line2d_11">
+    <path d="M 41.622344 76.386724  L 434.63952 76.386724  " clip-path="url(#travel_gauge-pab9eea6fa5)" fill="none" stroke="#c7cdd4" stroke-width="0.75" stroke-linecap="square" />
+   </g>
+   <g id="travel_gauge-line2d_12">
+    <path d="M 47.684444 76.386724  L 56.611623 64.663847  L 61.075212 59.120308  L 65.538802 53.950535  L 68.514528 50.767339  L 71.490255 47.830872  L 74.465981 45.169413  L 77.441708 42.808594  L 80.417434 40.771151  L 83.39316 39.076705  L 86.368887 37.741575  L 89.344613 36.778619  L 92.320339 36.197111  L 95.296066 36.002651  L 98.271792 36.197111  L 101.247519 36.778619  L 104.223245 37.741575  L 107.198971 39.076705  L 110.174698 40.771151  L 113.150424 42.808594  L 116.12615 45.169413  L 119.101877 47.830872  L 122.077603 50.767339  L 125.05333 53.950535  L 129.516919 59.120308  L 133.980509 64.663847  L 139.931961 72.428393  L 151.834867 88.109602  L 156.298457 93.653141  L 160.762046 98.822914  L 163.737772 102.00611  L 166.713499 104.942577  L 169.689225 107.604035  L 172.664952 109.964854  L 175.640678 112.002298  L 178.616404 113.696743  L 181.592131 115.031873  L 184.567857 115.994829  L 187.543583 116.576338  L 190.51931 116.770798  L 193.495036 116.576338  L 196.470763 115.994829  L 199.446489 115.031873  L 202.422215 113.696743  L 205.397942 112.002298  L 208.373668 109.964854  L 211.349394 107.604035  L 214.325121 104.942577  L 217.300847 102.00611  L 220.276574 98.822914  L 224.740163 93.653141  L 229.203753 88.109602  L 235.155205 80.345056  L 247.058111 64.663847  L 251.521701 59.120308  L 255.98529 53.950535  L 258.961017 50.767339  L 261.936743 47.830872  L 264.912469 45.169413  L 267.888196 42.808594  L 270.863922 40.771151  L 273.839648 39.076705  L 276.815375 37.741575  L 279.791101 36.778619  L 282.766828 36.197111  L 285.742554 36.002651  L 288.71828 36.197111  L 291.694007 36.778619  L 294.669733 37.741575  L 297.645459 39.076705  L 300.621186 40.771151  L 303.596912 42.808594  L 306.572639 45.169413  L 309.548365 47.830872  L 312.524091 50.767339  L 315.499818 53.950535  L 319.963407 59.120308  L 324.426997 64.663847  L 330.37845 72.428393  L 342.281355 88.109602  L 346.744945 93.653141  L 351.208534 98.822914  L 354.184261 102.00611  L 357.159987 104.942577  L 360.135713 107.604035  L 363.11144 109.964854  L 366.087166 112.002298  L 369.062892 113.696743  L 372.038619 115.031873  L 375.014345 115.994829  L 377.990072 116.576338  L 380.965798 116.770798  L 383.941524 116.576338  L 386.917251 115.994829  L 389.892977 115.031873  L 392.868703 113.696743  L 395.84443 112.002298  L 398.820156 109.964854  L 401.795883 107.604035  L 404.771609 104.942577  L 407.747335 102.00611  L 410.723062 98.822914  L 415.186651 93.653141  L 419.650241 88.109602  L 425.601694 80.345056  L 428.57742 76.386724  L 428.57742 76.386724  " clip-path="url(#travel_gauge-pab9eea6fa5)" fill="none" stroke="#17365d" stroke-width="1.3" stroke-linecap="square" />
+   </g>
+   <g id="travel_gauge-line2d_13">
+    <path d="M 47.684444 76.386724  L 56.611623 88.109602  L 61.075212 93.653141  L 65.538802 98.822914  L 68.514528 102.00611  L 71.490255 104.942577  L 74.465981 107.604035  L 77.441708 109.964854  L 80.417434 112.002298  L 83.39316 113.696743  L 86.368887 115.031873  L 89.344613 115.994829  L 92.320339 116.576338  L 95.296066 116.770798  L 98.271792 116.576338  L 101.247519 115.994829  L 104.223245 115.031873  L 107.198971 113.696743  L 110.174698 112.002298  L 113.150424 109.964854  L 116.12615 107.604035  L 119.101877 104.942577  L 122.077603 102.00611  L 125.05333 98.822914  L 129.516919 93.653141  L 133.980509 88.109602  L 139.931961 80.345056  L 151.834867 64.663847  L 156.298457 59.120308  L 160.762046 53.950535  L 163.737772 50.767339  L 166.713499 47.830872  L 169.689225 45.169413  L 172.664952 42.808594  L 175.640678 40.771151  L 178.616404 39.076705  L 181.592131 37.741575  L 184.567857 36.778619  L 187.543583 36.197111  L 190.51931 36.002651  L 193.495036 36.197111  L 196.470763 36.778619  L 199.446489 37.741575  L 202.422215 39.076705  L 205.397942 40.771151  L 208.373668 42.808594  L 211.349394 45.169413  L 214.325121 47.830872  L 217.300847 50.767339  L 220.276574 53.950535  L 224.740163 59.120308  L 229.203753 64.663847  L 235.155205 72.428393  L 247.058111 88.109602  L 251.521701 93.653141  L 255.98529 98.822914  L 258.961017 102.00611  L 261.936743 104.942577  L 264.912469 107.604035  L 267.888196 109.964854  L 270.863922 112.002298  L 273.839648 113.696743  L 276.815375 115.031873  L 279.791101 115.994829  L 282.766828 116.576338  L 285.742554 116.770798  L 288.71828 116.576338  L 291.694007 115.994829  L 294.669733 115.031873  L 297.645459 113.696743  L 300.621186 112.002298  L 303.596912 109.964854  L 306.572639 107.604035  L 309.548365 104.942577  L 312.524091 102.00611  L 315.499818 98.822914  L 319.963407 93.653141  L 324.426997 88.109602  L 330.37845 80.345056  L 342.281355 64.663847  L 346.744945 59.120308  L 351.208534 53.950535  L 354.184261 50.767339  L 357.159987 47.830872  L 360.135713 45.169413  L 363.11144 42.808594  L 366.087166 40.771151  L 369.062892 39.076705  L 372.038619 37.741575  L 375.014345 36.778619  L 377.990072 36.197111  L 380.965798 36.002651  L 383.941524 36.197111  L 386.917251 36.778619  L 389.892977 37.741575  L 392.868703 39.076705  L 395.84443 40.771151  L 398.820156 42.808594  L 401.795883 45.169413  L 404.771609 47.830872  L 407.747335 50.767339  L 410.723062 53.950535  L 415.186651 59.120308  L 419.650241 64.663847  L 425.601694 72.428393  L 428.57742 76.386724  L 428.57742 76.386724  " clip-path="url(#travel_gauge-pab9eea6fa5)" fill="none" stroke-dasharray="6.5,2.6" stroke-dashoffset="0" stroke="#8e2a3f" stroke-width="1.3" />
+   </g>
+   <g id="travel_gauge-patch_3">
+    <path d="M 41.622344 126.059135  L 41.622344 26.714314  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="travel_gauge-patch_4">
+    <path d="M 41.622344 126.059135  L 434.63952 126.059135  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="travel_gauge-line2d_14">
+    <defs>
+     <path id="travel_gauge-m4292768a19" d="M 0 1.75  C 0.464105 1.75 0.909265 1.565609 1.237437 1.237437  C 1.565609 0.909265 1.75 0.464105 1.75 0  C 1.75 -0.464105 1.565609 -0.909265 1.237437 -1.237437  C 0.909265 -1.565609 0.464105 -1.75 0 -1.75  C -0.464105 -1.75 -0.909265 -1.565609 -1.237437 -1.237437  C -1.565609 -0.909265 -1.75 -0.464105 -1.75 0  C -1.75 0.464105 -1.565609 0.909265 -1.237437 1.237437  C -0.909265 1.565609 -0.464105 1.75 0 1.75  z " stroke-width="1.05" />
+    </defs>
+    <g clip-path="url(#travel_gauge-pab9eea6fa5)">
+     <use xlink:href="#travel_gauge-m4292768a19" x="47.684444" y="76.386724" fill="#ffffff" stroke="#17365d" stroke-width="1.05" />
+     <use xlink:href="#travel_gauge-m4292768a19" x="71.490255" y="47.830872" fill="#ffffff" stroke="#17365d" stroke-width="1.05" />
+     <use xlink:href="#travel_gauge-m4292768a19" x="95.296066" y="36.002651" fill="#ffffff" stroke="#17365d" stroke-width="1.05" />
+     <use xlink:href="#travel_gauge-m4292768a19" x="119.101877" y="47.830872" fill="#ffffff" stroke="#17365d" stroke-width="1.05" />
+     <use xlink:href="#travel_gauge-m4292768a19" x="142.907688" y="76.386724" fill="#ffffff" stroke="#17365d" stroke-width="1.05" />
+     <use xlink:href="#travel_gauge-m4292768a19" x="166.713499" y="104.942577" fill="#ffffff" stroke="#17365d" stroke-width="1.05" />
+     <use xlink:href="#travel_gauge-m4292768a19" x="190.51931" y="116.770798" fill="#ffffff" stroke="#17365d" stroke-width="1.05" />
+     <use xlink:href="#travel_gauge-m4292768a19" x="214.325121" y="104.942577" fill="#ffffff" stroke="#17365d" stroke-width="1.05" />
+     <use xlink:href="#travel_gauge-m4292768a19" x="238.130932" y="76.386724" fill="#ffffff" stroke="#17365d" stroke-width="1.05" />
+     <use xlink:href="#travel_gauge-m4292768a19" x="261.936743" y="47.830872" fill="#ffffff" stroke="#17365d" stroke-width="1.05" />
+     <use xlink:href="#travel_gauge-m4292768a19" x="285.742554" y="36.002651" fill="#ffffff" stroke="#17365d" stroke-width="1.05" />
+     <use xlink:href="#travel_gauge-m4292768a19" x="309.548365" y="47.830872" fill="#ffffff" stroke="#17365d" stroke-width="1.05" />
+     <use xlink:href="#travel_gauge-m4292768a19" x="333.354176" y="76.386724" fill="#ffffff" stroke="#17365d" stroke-width="1.05" />
+     <use xlink:href="#travel_gauge-m4292768a19" x="357.159987" y="104.942577" fill="#ffffff" stroke="#17365d" stroke-width="1.05" />
+     <use xlink:href="#travel_gauge-m4292768a19" x="380.965798" y="116.770798" fill="#ffffff" stroke="#17365d" stroke-width="1.05" />
+     <use xlink:href="#travel_gauge-m4292768a19" x="404.771609" y="104.942577" fill="#ffffff" stroke="#17365d" stroke-width="1.05" />
+     <use xlink:href="#travel_gauge-m4292768a19" x="428.57742" y="76.386724" fill="#ffffff" stroke="#17365d" stroke-width="1.05" />
+    </g>
+   </g>
+   <g id="travel_gauge-line2d_15">
+    <defs>
+     <path id="travel_gauge-md3b488ab16" d="M -1.75 1.75  L 1.75 1.75  L 1.75 -1.75  L -1.75 -1.75  z " stroke-width="1.05" stroke-linejoin="miter" />
+    </defs>
+    <g clip-path="url(#travel_gauge-pab9eea6fa5)">
+     <use xlink:href="#travel_gauge-md3b488ab16" x="47.684444" y="76.386724" fill="#ffffff" stroke="#8e2a3f" stroke-width="1.05" stroke-linejoin="miter" />
+     <use xlink:href="#travel_gauge-md3b488ab16" x="71.490255" y="104.942577" fill="#ffffff" stroke="#8e2a3f" stroke-width="1.05" stroke-linejoin="miter" />
+     <use xlink:href="#travel_gauge-md3b488ab16" x="95.296066" y="116.770798" fill="#ffffff" stroke="#8e2a3f" stroke-width="1.05" stroke-linejoin="miter" />
+     <use xlink:href="#travel_gauge-md3b488ab16" x="119.101877" y="104.942577" fill="#ffffff" stroke="#8e2a3f" stroke-width="1.05" stroke-linejoin="miter" />
+     <use xlink:href="#travel_gauge-md3b488ab16" x="142.907688" y="76.386724" fill="#ffffff" stroke="#8e2a3f" stroke-width="1.05" stroke-linejoin="miter" />
+     <use xlink:href="#travel_gauge-md3b488ab16" x="166.713499" y="47.830872" fill="#ffffff" stroke="#8e2a3f" stroke-width="1.05" stroke-linejoin="miter" />
+     <use xlink:href="#travel_gauge-md3b488ab16" x="190.51931" y="36.002651" fill="#ffffff" stroke="#8e2a3f" stroke-width="1.05" stroke-linejoin="miter" />
+     <use xlink:href="#travel_gauge-md3b488ab16" x="214.325121" y="47.830872" fill="#ffffff" stroke="#8e2a3f" stroke-width="1.05" stroke-linejoin="miter" />
+     <use xlink:href="#travel_gauge-md3b488ab16" x="238.130932" y="76.386724" fill="#ffffff" stroke="#8e2a3f" stroke-width="1.05" stroke-linejoin="miter" />
+     <use xlink:href="#travel_gauge-md3b488ab16" x="261.936743" y="104.942577" fill="#ffffff" stroke="#8e2a3f" stroke-width="1.05" stroke-linejoin="miter" />
+     <use xlink:href="#travel_gauge-md3b488ab16" x="285.742554" y="116.770798" fill="#ffffff" stroke="#8e2a3f" stroke-width="1.05" stroke-linejoin="miter" />
+     <use xlink:href="#travel_gauge-md3b488ab16" x="309.548365" y="104.942577" fill="#ffffff" stroke="#8e2a3f" stroke-width="1.05" stroke-linejoin="miter" />
+     <use xlink:href="#travel_gauge-md3b488ab16" x="333.354176" y="76.386724" fill="#ffffff" stroke="#8e2a3f" stroke-width="1.05" stroke-linejoin="miter" />
+     <use xlink:href="#travel_gauge-md3b488ab16" x="357.159987" y="47.830872" fill="#ffffff" stroke="#8e2a3f" stroke-width="1.05" stroke-linejoin="miter" />
+     <use xlink:href="#travel_gauge-md3b488ab16" x="380.965798" y="36.002651" fill="#ffffff" stroke="#8e2a3f" stroke-width="1.05" stroke-linejoin="miter" />
+     <use xlink:href="#travel_gauge-md3b488ab16" x="404.771609" y="47.830872" fill="#ffffff" stroke="#8e2a3f" stroke-width="1.05" stroke-linejoin="miter" />
+     <use xlink:href="#travel_gauge-md3b488ab16" x="428.57742" y="76.386724" fill="#ffffff" stroke="#8e2a3f" stroke-width="1.05" stroke-linejoin="miter" />
+    </g>
+   </g>
+  </g>
+  <g id="travel_gauge-legend_1">
+   <g id="travel_gauge-line2d_16">
+    <path d="M 147.221908 10.925  L 158.621908 10.925  L 170.021908 10.925  " fill="none" stroke="#17365d" stroke-width="1.3" stroke-linecap="square" />
+    <defs>
+     <path id="travel_gauge-m0a9ae4051e" d="M 0 2  C 0.530406 2 1.03916 1.789267 1.414214 1.414214  C 1.789267 1.03916 2 0.530406 2 0  C 2 -0.530406 1.789267 -1.03916 1.414214 -1.414214  C 1.03916 -1.789267 0.530406 -2 0 -2  C -0.530406 -2 -1.03916 -1.789267 -1.414214 -1.414214  C -1.789267 -1.03916 -2 -0.530406 -2 0  C -2 0.530406 -1.789267 1.03916 -1.414214 1.414214  C -1.03916 1.789267 -0.530406 2 0 2  z " stroke-width="0.9" />
+    </defs>
+    <g>
+     <use xlink:href="#travel_gauge-m0a9ae4051e" x="158.621908" y="10.925" fill="#ffffff" stroke="#17365d" stroke-width="0.9" />
+    </g>
+   </g>
+   <g id="travel_gauge-text_13">
+    <g transform="translate(175.721908 14.25) scale(0.095 -0.095)" fill="#1c1c1c">
+     <defs>
+      <path id="travel_gauge-LinLibertineO-45" d="M 1798 2310  L 1216 2310  L 1216 3462  C 1216 3744 1293 3872 1638 3872  L 2118 3872  C 2598 3872 2701 3616 2842 3174  C 2918 3162 2989 3174 3053 3206  C 3021 3469 2925 4083 2912 4134  C 2912 4147 2906 4154 2886 4154  C 2778 4134 2726 4128 2573 4128  L 941 4128  C 742 4128 371 4134 115 4141  C 77 4102 77 3968 115 3930  C 563 3910 672 3878 672 3347  L 672 781  C 672 250 563 218 115 198  C 77 160 77 26 115 -13  C 352 -6 736 0 947 0  L 2323 0  C 2630 0 3142 -13 3142 -13  C 3232 307 3328 730 3379 1056  C 3309 1088 3238 1107 3155 1088  C 3027 627 2803 250 2317 250  L 1574 250  C 1306 250 1216 352 1216 653  L 1216 2067  L 1798 2067  C 2342 2067 2362 1920 2381 1632  C 2419 1594 2554 1594 2592 1632  C 2586 1798 2579 1971 2579 2195  C 2579 2374 2586 2592 2592 2746  C 2554 2784 2419 2784 2381 2746  C 2362 2394 2342 2310 1798 2310  z " transform="scale(0.015625)" />
+      <path id="travel_gauge-LinLibertineO-61" d="M 1875 1491  L 1875 646  C 1875 563 1837 518 1786 480  C 1619 346 1402 198 1222 198  C 902 198 762 454 762 653  C 762 941 896 1235 1370 1357  L 1875 1491  z M 1875 307  C 1914 109 1978 -64 2304 -64  C 2547 -64 2778 45 2912 173  C 2899 250 2874 301 2803 346  C 2752 301 2643 243 2566 243  C 2381 243 2374 493 2374 787  L 2374 1728  C 2374 2637 1875 2810 1408 2810  C 883 2810 352 2464 352 2099  C 352 1946 429 1869 576 1869  C 762 1869 877 2003 877 2086  C 877 2131 870 2176 858 2202  C 851 2221 845 2259 845 2330  C 845 2528 1114 2598 1357 2598  C 1574 2598 1875 2490 1875 1766  C 1875 1722 1856 1696 1837 1690  L 1286 1555  C 672 1402 230 1062 230 627  C 230 102 589 -64 1037 -64  C 1254 -64 1453 -13 1734 205  L 1862 307  L 1875 307  z " transform="scale(0.015625)" />
+      <path id="travel_gauge-LinLibertineO-77" d="M 1299 2547  C 1338 2586 1338 2720 1299 2758  C 1107 2752 883 2746 653 2746  C 410 2746 237 2752 70 2758  C 32 2720 32 2586 70 2547  C 371 2515 442 2451 576 2118  L 1414 51  C 1453 -38 1504 -77 1568 -77  C 1626 -77 1677 -38 1722 64  L 2368 1638  L 3027 51  C 3066 -38 3117 -77 3181 -77  C 3238 -77 3290 -38 3328 58  L 4160 2086  C 4269 2342 4378 2528 4704 2547  C 4742 2586 4742 2720 4704 2758  C 4576 2752 4435 2746 4243 2746  C 4051 2746 3782 2752 3590 2758  C 3552 2720 3552 2586 3590 2547  C 4070 2522 4000 2336 3910 2112  L 3379 781  C 3315 621 3290 621 3232 755  L 2682 2157  C 2566 2458 2579 2522 2918 2547  C 2957 2586 2957 2720 2918 2758  C 2726 2752 2470 2746 2278 2746  C 2118 2746 1907 2752 1715 2758  C 1677 2720 1677 2586 1715 2547  C 2016 2515 2086 2330 2202 2048  L 2246 1946  L 1798 813  C 1715 602 1696 589 1613 800  L 1101 2118  C 986 2426 992 2528 1299 2547  z " transform="scale(0.015625)" />
+      <path id="travel_gauge-LinLibertineO-72" d="M 1126 2291  C 1114 2547 1101 2707 1075 2778  C 1056 2803 1050 2829 998 2829  C 819 2758 653 2701 211 2643  C 198 2605 211 2502 224 2464  C 570 2432 640 2400 640 2029  L 640 781  C 640 250 563 224 166 198  C 128 160 128 26 166 -13  C 390 -6 640 0 896 0  C 1152 0 1446 -6 1670 -13  C 1709 26 1709 160 1670 198  C 1222 230 1146 250 1146 781  L 1146 1670  C 1146 1837 1222 1984 1299 2099  C 1370 2202 1517 2413 1594 2413  C 1651 2413 1709 2394 1754 2330  C 1805 2266 1875 2182 1990 2182  C 2144 2182 2291 2342 2291 2502  C 2291 2624 2176 2810 1907 2810  C 1606 2810 1344 2528 1197 2278  C 1158 2208 1126 2259 1126 2291  z " transform="scale(0.015625)" />
+      <path id="travel_gauge-LinLibertineO-64" d="M 2208 794  C 2208 672 2195 621 2106 544  C 1869 339 1664 237 1504 237  C 1158 237 800 614 800 1414  C 800 1875 890 2131 986 2266  C 1184 2566 1453 2586 1581 2586  C 1811 2586 1971 2502 2099 2355  C 2189 2253 2208 2208 2208 2010  L 2208 794  z M 2138 320  C 2163 346 2227 358 2234 314  C 2246 154 2304 -64 2304 -64  C 2355 -83 2387 -83 2426 -64  C 2566 51 2790 147 3181 192  C 3219 230 3219 326 3181 365  C 2771 397 2714 518 2714 832  L 2714 3731  C 2714 4147 2739 4403 2739 4403  C 2739 4448 2714 4467 2656 4467  C 2496 4403 2016 4314 1760 4294  C 1747 4243 1760 4141 1798 4102  C 2131 4083 2208 4115 2208 3578  L 2208 2758  C 2208 2714 2195 2701 2150 2701  C 2125 2701 1862 2810 1651 2810  C 1229 2810 947 2669 691 2426  C 416 2150 250 1773 250 1299  C 250 512 646 -64 1338 -64  C 1587 -64 1824 64 2138 320  z " transform="scale(0.015625)" />
+     </defs>
+     <use xlink:href="#travel_gauge-LinLibertineO-45" />
+     <use xlink:href="#travel_gauge-LinLibertineO-61" transform="translate(55.699997 0)" />
+     <use xlink:href="#travel_gauge-LinLibertineO-73" transform="translate(101.399994 0)" />
+     <use xlink:href="#travel_gauge-LinLibertineO-74" transform="translate(140.399979 0)" />
+     <use xlink:href="#travel_gauge-LinLibertineO-77" transform="translate(171.999969 0)" />
+     <use xlink:href="#travel_gauge-LinLibertineO-61" transform="translate(246.699951 0)" />
+     <use xlink:href="#travel_gauge-LinLibertineO-72" transform="translate(292.399948 0)" />
+     <use xlink:href="#travel_gauge-LinLibertineO-64" transform="translate(329.599945 0)" />
+    </g>
+   </g>
+   <g id="travel_gauge-line2d_17">
+    <path d="M 224.191205 10.925  L 235.591205 10.925  L 246.991205 10.925  " fill="none" stroke-dasharray="6.5,2.6" stroke-dashoffset="0" stroke="#8e2a3f" stroke-width="1.3" />
+    <defs>
+     <path id="travel_gauge-m876d37e23f" d="M -2 2  L 2 2  L 2 -2  L -2 -2  z " stroke-width="0.9" stroke-linejoin="miter" />
+    </defs>
+    <g>
+     <use xlink:href="#travel_gauge-m876d37e23f" x="235.591205" y="10.925" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.9" stroke-linejoin="miter" />
+    </g>
+   </g>
+   <g id="travel_gauge-text_14">
+    <g transform="translate(252.691205 14.25) scale(0.095 -0.095)" fill="#1c1c1c">
+     <defs>
+      <path id="travel_gauge-LinLibertineO-57" d="M 5184 3616  L 4179 832  L 4160 845  L 3283 3546  C 3168 3885 3398 3910 3616 3930  C 3654 3968 3654 4102 3616 4141  C 3354 4134 3072 4128 2816 4128  C 2605 4128 2381 4134 2176 4141  C 2138 4102 2138 3968 2176 3930  C 2515 3910 2656 3706 2714 3546  L 2861 3123  C 2880 3046 2906 2982 2906 2925  C 2906 2854 2893 2803 2848 2701  L 2016 819  L 1990 826  L 1056 3661  C 979 3885 1152 3917 1376 3930  C 1414 3968 1414 4102 1376 4141  C 1165 4134 883 4128 634 4128  C 410 4128 224 4134 38 4141  C 0 4102 0 3968 38 3930  C 326 3910 371 3898 493 3558  L 1696 96  C 1728 -6 1760 -77 1837 -77  C 1920 -77 1952 -13 2003 96  L 2957 2240  C 3008 2368 3034 2400 3066 2400  C 3091 2400 3117 2330 3155 2221  L 3891 96  C 3923 -13 3962 -77 4038 -77  C 4109 -77 4154 -6 4186 90  L 5472 3539  C 5549 3757 5670 3910 6022 3930  C 6061 3968 6061 4102 6022 4141  C 5837 4134 5632 4128 5466 4128  C 5299 4128 5018 4134 4762 4141  C 4723 4102 4723 3968 4762 3930  C 5024 3910 5280 3885 5184 3616  z " transform="scale(0.015625)" />
+     </defs>
+     <use xlink:href="#travel_gauge-LinLibertineO-57" />
+     <use xlink:href="#travel_gauge-LinLibertineO-65" transform="translate(95.099991 0)" />
+     <use xlink:href="#travel_gauge-LinLibertineO-73" transform="translate(139.799988 0)" />
+     <use xlink:href="#travel_gauge-LinLibertineO-74" transform="translate(178.799973 0)" />
+     <use xlink:href="#travel_gauge-LinLibertineO-77" transform="translate(210.399963 0)" />
+     <use xlink:href="#travel_gauge-LinLibertineO-61" transform="translate(285.099945 0)" />
+     <use xlink:href="#travel_gauge-LinLibertineO-72" transform="translate(330.799942 0)" />
+     <use xlink:href="#travel_gauge-LinLibertineO-64" transform="translate(367.999939 0)" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="travel_gauge-pab9eea6fa5">
+   <rect x="41.622344" y="26.714314" width="393.017176" height="99.344821" />
+  </clipPath>
+ </defs>
+</svg>

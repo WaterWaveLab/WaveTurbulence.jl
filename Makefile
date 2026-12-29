@@ -6,6 +6,7 @@ export RAYON_NUM_THREADS = 1
 export JULIA_LOAD_PATH := @:@stdlib
 export OMP_NUM_THREADS = 1
 export OPENBLAS_NUM_THREADS = 1
+export MKL_NUM_THREADS = 1
 export JULIA_NUM_THREADS = 1
 TABLES = tapers bars slopes exponents surrogates ends mixtures windows
 PAGES = index gauge travel tutorial-surrogates tutorial-laws tutorial-intermittency tutorial-cascades tutorial-coupling tutorial-spatial2d tutorial-rpa tutorial-nonstationary spectra slopes scales variance waits cascades laws coupling spatial2d rpa nonstationary reference
@@ -30,6 +31,7 @@ records:
 	$(JULIA) --startup-file=no --project=. docs/records.jl
 figures: records
 	MPLBACKEND=Agg $(PYTHON) -B docs/plots/draw.py
+	MPLBACKEND=Agg $(PYTHON) -B docs/plots/tutorial_visuals.py
 measure: $(TABLES)
 $(TABLES):
 	$(JULIA) --startup-file=no --project=test docs/measure.jl $@

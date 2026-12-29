@@ -59,8 +59,8 @@ def tutorials():
     a.plot(t, h, color=hs.NAVY, marker='o', mfc='white', ms=4, lw=1.15)
     a.axhline(1, ls='--', color=hs.SLATE, lw=1)
     a.set(yticks=[0, 1, 2], ylim=(-.25, 2.25), ylabel='Height (m)')
-    b.plot(t[run > 0], run[run > 0], 's', color=hs.NAVY, mfc='white', ms=5)
-    b.plot(t[burst > 0], burst[burst > 0]-1, 'D', color=hs.WINE, ms=5)
+    b.plot(t[run > 0], run[run > 0], '^', color=hs.OCHRE, mfc='white', ms=5)
+    b.plot(t[burst > 0], burst[burst > 0]-1, 'D', color=hs.TEAL, mfc='white', ms=5)
     b.set(yticks=[0, 1], yticklabels=['Burst', 'Run'], ylim=(-.55, 1.55), xticks=range(12),
           xlabel='Time (s)', xlim=(-.15, 11.15))
     save(f, 'gauge', 'The extra sample at 2.5 seconds starts a new run. A gap of one second joins it to the first burst.')
@@ -284,10 +284,10 @@ def new_tutorials():
     hs.panel(b, '(b) Two-regime mixture')
     b.axvspan(15, 260, color=hs.SAND, zorder=0)
     b.step(tm, sm, where='post', color=hs.INK, lw=1.2, label='Empirical')
-    b.plot(tm, mw, color=hs.WINE, ls='--', lw=1.35, label='Weibull fit')
-    b.plot(tm, me, color=hs.SLATE, ls=':', lw=1.25, label='Exponential fit')
+    b.plot(tm, mw, color=hs.NAVY, lw=1.45, label='Weibull fit')
+    b.plot(tm, me, color=hs.WINE, ls='--', lw=1.35, label='Exponential fit')
     mask = np.isfinite(mtail)
-    b.plot(tm[mask], mtail[mask], color=hs.TEAL, lw=1.5, label='Tail exponential')
+    b.plot(tm[mask], mtail[mask], color=hs.TEAL, ls='-.', lw=1.5, label='Tail exponential')
     b.set(yscale='log', xlim=(0, 260), ylim=(2e-3, 1.2),
           xlabel='Wait (s)', xticks=[0, 65, 130, 195, 260])
     b.minorticks_off()
@@ -357,17 +357,23 @@ def new_tutorials():
     m2, _, b_lock, b_free, b_thr = np.loadtxt(docs/'data/tut_coupling_bi.csv', delimiter=',', skiprows=2).T
     kd, wd, dd = np.loadtxt(docs/'data/tut_coupling_disp.csv', delimiter=',', skiprows=2).T
     f, (a, b) = pair(2.85)
-    hs.panel(a, '(a) Squared bicoherence at index j₁ = 5')
-    a.axhline(b_thr[0], color=hs.SLATE, ls=':', lw=1.1, label='95% floor')
-    curve(a, 0, m2, b_lock, 'Phase-locked')
-    curve(a, 1, m2, b_free, 'Random phases')
-    a.set(xlim=(0.5, 25.5), ylim=(-0.05, 1.12), xlabel='Second frequency index  j₂',
-          ylabel='Squared bicoherence  b²', xticks=[1, 7, 13, 19, 25],
-          yticks=[0, 0.25, 0.5, 0.75, 1.0])
+    # Only indices 5, 7 and 12 carry power. Other ratios normalise roundoff.
+    hs.panel(a, '(a) Triad at indices 5, 7 and 12')
+    locked, independent = (v[m2 == 7].item() for v in (b_lock, b_free))
+    assert np.isclose(locked, 1) and round(independent, 3) == .003
+    a.axhline(b_thr[0], color=hs.SLATE, ls=':', lw=1.2, label='95% reference')
+    for i, (value, colour, mark) in enumerate(((locked, hs.NAVY, 'o'), (independent, hs.WINE, 's'))):
+        a.vlines(i, .001, value, color=colour, lw=1.5)
+        a.plot(i, value, mark, color=colour, mfc='white', ms=6, mew=1.4)
+    a.set(xlim=(-.55, 1.55), ylim=(.001, 1.9), xticks=[0, 1],
+          xticklabels=['Locked phases', 'Random phases'],
+          ylabel='Squared bicoherence  b²', yscale='log')
+    a.set_yticks([.001, .01, .1, 1], ['0.001', '0.01', '0.1', '1'])
+    a.minorticks_off()
     hs.panel(b, '(b) Free curve and bound harmonic')
     ks_u, ws_u = np.unique(kd), np.unique(wd)
     z = dd.reshape(len(ws_u), len(ks_u))
-    z_norm = z / z.max()
+    z_norm = np.sqrt(z / z.max())
     mesh = b.pcolormesh(ks_u, ws_u, z_norm, shading='nearest', vmin=0, vmax=1,
                         cmap=hs.DENSITY_COLORMAP, linewidth=0, rasterized=True)
     k_line = np.linspace(0, 8, 200)
@@ -377,11 +383,11 @@ def new_tutorials():
     b.set(xlim=(0, 8), ylim=(0, 4.8), xlabel='Wavenumber  k (rad/m)',
           ylabel='Angular frequency  ω (rad/s)', xticks=[0, 2, 4, 6, 8],
           yticks=[0, 1, 2, 3, 4])
-    hs.colorbar(f, mesh, [b], 'Relative density', ticks=[0, 0.5, 1])
+    hs.colorbar(f, mesh, [b], '√(relative density)', ticks=[0, 0.5, 1])
     handles = a.get_legend_handles_labels()[0] + b.get_legend_handles_labels()[0]
     labels = a.get_legend_handles_labels()[1] + b.get_legend_handles_labels()[1]
-    f.legend(handles, labels, loc='outside upper center', ncol=5)
-    save(f, 'tut_coupling', 'Phase-locked triad coherence peaks at unity on the left, while the space-time spectrum on the right separates the free deep-water curve from its bound second-harmonic branch.')
+    f.legend(handles, labels, loc='outside upper center', ncol=3)
+    save(f, 'tut_coupling', 'The excited triad has squared bicoherence 1 with locked phases and 0.003 with random phases. The square root of relative density reveals the bound harmonics.')
 
     # Tutorial 8: analytical 2D benchmark slopes and directional distributions.
     wb, gd, _, cd, ph, th = np.loadtxt(docs/'data/tut_spatial2d_bench.csv', delimiter=',', skiprows=2).T
@@ -402,13 +408,13 @@ def new_tutorials():
     beam_w = np.r_[d_beam, d_beam[0]]
     iso_w = np.r_[d_iso, d_iso[0]]
     curve(b, 0, ang_w, beam_w, '45° beam', every=3)
-    curve(b, 1, ang_w, iso_w, 'Isotropic 4-axis', every=3)
-    b.set(xlim=(0, 360), ylim=(-0.08, 3.3), xlabel='Propagation angle  θ (deg)',
+    curve(b, 1, ang_w, iso_w, 'Four axes', every=3)
+    b.set(xlim=(0, 360), ylim=(-0.08, 3.3), xlabel='Wavevector angle  θ (deg)',
           ylabel='Directional density  D(θ)', xticks=[0, 90, 180, 270, 360])
     handles = a.get_legend_handles_labels()[0] + b.get_legend_handles_labels()[0]
     labels = a.get_legend_handles_labels()[1] + b.get_legend_handles_labels()[1]
     f.legend(handles, labels, loc='outside upper center', ncol=3)
-    save(f, 'tut_spatial2d', 'Analytical Kolmogorov-Zakharov, Phillips and thermal slopes separate cleanly on the left, while the aligned 45-degree beam contrasts with the isotropic four-axis distribution on the right.')
+    save(f, 'tut_spatial2d', 'Analytical Kolmogorov-Zakharov, Phillips and thermal slopes separate cleanly on the left, while the aligned 45-degree beam contrasts with the four-axis distribution on the right.')
 
     # Tutorial 9: mode intensity survival curves and Morlet wavelet intermittency.
     sv, sg, sh, sexp = np.loadtxt(docs/'data/tut_rpa_pdf.csv', delimiter=',', skiprows=2).T

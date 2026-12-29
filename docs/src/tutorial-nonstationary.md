@@ -11,6 +11,10 @@ Generate two noise-free decay records over `t = 1..20`: a shifted weak-turbulenc
 
 [tut_nonstationary-1](@example)
 
+[Divide each energy by its first value. Only the exponential gives a straight line on the logarithmic energy scale. The power law flattens as the decay slows.](@drawing:decay_laws)
+
+The [decay records](@data:decay) give the energies before normalisation.
+
 Corrected AICc selects `:power_law` on the algebraic trace while recovering both exponent `1.2` and virtual origin `t0 = 2.0`, and selects `:exponential` on the viscous trace while recovering the exact amplitude damping rate `γ = 0.12`.
 
 ## Track an advancing cascade front and test self-similar collapse
@@ -18,6 +22,10 @@ Corrected AICc selects `:power_law` on the algebraic trace while recovering both
 Construct an evolving spectrum `S(k, t) = t^(−0.75) exp(−(k t^(−0.5))²)` whose front advances like `k_f ∝ t^(0.5)`. Measure the front propagation exponent across all three definitions (`:threshold`, `:quantile`, and `:moment`) with [`cascade_front`](@ref) and recover both scaling exponents `(a, b) = (−0.75, −0.5)` jointly with [`self_similar_collapse`](@ref), following [Connaughton2003a](@cite) and [Nazarenko2011](@cite), Section 9.2.3 and Eq. (9.39).
 
 [tut_nonstationary-2](@example)
+
+[The square marks the point where the spectrum falls to the current peak divided by e. As the peak falls, the front advances from wavenumber 1 to about 2.83. The plot shows wavenumbers below six.](@animation:decay_front)
+
+Compare the [front locations and levels](@data:front) with the [spectral profiles](@data:front_profiles). Successive columns after the wavenumber follow the times in the first file.
 
 All three front definitions capture the `t^(0.5)` advance and [`self_similar_collapse`](@ref) recovers `(−0.75, −0.5)` with near-zero normalised mismatch across the common rescaled grid.
 
@@ -44,5 +52,9 @@ Download the [self-similar collapse curves](@data:tut_nonstationary_collapse) an
 Synthesise a narrowband Gaussian sea with [`gaussian_signal`](@ref) and test whether declustered waiting times across thresholds `1.0`, `1.4`, and `1.8` collapse onto a shared curve after dividing by each level's mean wait, using [`rescaled_waits`](@ref), following [Corral2004](@cite) and [Bunde2005](@cite).
 
 [tut_nonstationary-5](@example)
+
+[The left panel shows the first 240 seconds of waiting time. The right panel shows four mean waits at each level. The ochre segment marks the largest remaining gap, 0.156. All three samples come from one record.](@drawing:return_curves)
+
+Compare the [three survival curves](@data:return_curves) before and after rescaling.
 
 Mean waiting times lengthen substantially with threshold height while the rescaled empirical distributions stay close across levels (`collapse_distance < 0.25`). In field or laboratory analyses, test `virtual_origin = true` before declaring exponential decay, verify that spectra have a resolved front before optimising `(a, b)` in [`self_similar_collapse`](@ref), prefer `B_n` on short event records, and pair [`groupiness_factor`](@ref) with [`rescaled_waits`](@ref) to connect continuous envelope modulation to discrete extreme-event clustering.

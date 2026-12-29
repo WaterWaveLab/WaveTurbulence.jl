@@ -19,6 +19,10 @@ Construct a synthetic bursty sea sampled every `0.5` seconds (`60,000` samples i
 
 [tut_intermittency-2](@example)
 
+[Compare the same Gaussian carrier before and after multiplication by a scale held fixed for 100 seconds. Alternating bands mark the first six blocks. The fifth amplifies fluctuations that were already present.](@drawing:variance_blocks)
+
+The [paired traces](@data:carrier) include the prescribed variance of each block.
+
 The two clocks separate cleanly: [`correlation_time`](@ref) decays in `2.14` seconds, whereas [`variance_memory`](@ref) decays in `60.3` seconds (close to `63.2` seconds) after subtracting the carrier sign correction `π² s(τ)² / 8` proved in [var-arcsine](@manual). Both [`lognormal_mixture`](@ref) (`0.231`) and the zero-lag spread (`0.22`) recover the prescribed `λ² = 0.25`.
 
 ## Trigger three classic analysis traps
@@ -28,6 +32,10 @@ Three mistakes frequently distort scaling and superstatistical studies. First, p
 [tut_intermittency-3](@example)
 
 All three traps appear clearly: detrending the path saturates at `0.999`, [`variance_time`](@ref) crosses three at `48.4` seconds rather than `100` seconds, and the steady white record yields `:inverse_chi_square` with `k = 17.1` for `w = 20` (matching `w − 3 = 17`). See [var-kurtosis](@manual) and [var-precisions](@manual).
+
+[The shaded window slides over 97 readings at a time. The variance at its centre follows the jump at 400 seconds but rounds off the edges. The precision fit uses separate, non-overlapping windows.](@animation:variance_scan)
+
+The [sliding estimates](@data:moving_variance) give the first and last sample times of each window.
 
 ## Recover the exponent, precision law, and block duration
 

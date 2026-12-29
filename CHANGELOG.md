@@ -2,6 +2,11 @@
 
 # Changelog
 
+## 0.1.1
+
+- Add eleven new static SVG illustrations (`gauge_clock`, `travel_gauge`, `sensor_crests`, `return_curves`, `variance_blocks`, `shell_exchange`, `phase_offsets`, `plane_fields`, `phase_sectors`, `decay_laws`, and `wait_order`) and ten synchronized animations (`gauge_count`, `travel_alias`, `sensor_join`, `wait_clusters`, `variance_scan`, `cascade_fill`, `locked_scan`, `plane_rotation`, `packet_scan`, and `decay_front`) as looping GIFs for the online documentation paired with multi-panel static key-frame SVG montages in the Typst manual across all ten tutorials.
+- Correct the waiting-time legend in `tut_laws` and refine the phase-locking caption in `tut_coupling` to match the plotted data exactly.
+
 ## 0.1.0
 
 - Follow ten progressive, assertion-checked tutorials in the manual and on the searchable pages: [gauge](docs/examples/gauge.jl), [travelling wave](docs/examples/travel.jl), [surrogates and endpoint matching](docs/examples/tut_surrogates.jl), [waiting-time law selection](docs/examples/tut_laws.jl), [roughness, intermittency, and wandering variance](docs/examples/tut_intermittency.jl), [dual wave-turbulence cascades](docs/examples/tut_cascades.jl), [phase locking, bound waves, and timescales](docs/examples/tut_coupling.jl), [two-dimensional spectra and benchmarks](docs/examples/tut_spatial2d.jl), [random phases, multifractality, and wavelets](docs/examples/tut_rpa.jl), and [free decay, cascade fronts, and wave clustering](docs/examples/tut_nonstationary.jl).

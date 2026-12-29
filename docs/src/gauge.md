@@ -9,7 +9,7 @@ Start Julia as in [the first example](index.md). Run the four steps and the exer
 
 Count the readings above one metre. Now count the upward crossings. Would sampling more often along the straight lines change both counts?
 
-[The circles are synthetic heights sampled every half second. The dashed line marks one metre. Squares mark runs of consecutive high samples. Diamonds mark bursts that allow one second between high readings.](@drawing:gauge)
+[Circles show synthetic readings. The dashed line marks one metre. Triangles start runs of high samples. Diamonds start bursts that allow up to one second between successive high readings.](@drawing:gauge)
 
 [gauge-1](@example)
 
@@ -21,6 +21,10 @@ Each run starts with a high sample after a low one. A burst can span a dip. Pred
 
 [gauge-2](@example)
 
+[The second rise occurs at 2.25 seconds. The next reading at 2.5 seconds still belongs to the first burst. The final counts are seven high readings, four rises and three bursts.](@animation:gauge_count)
+
+Compare the [running counts](@data:gauge_counts) at quarter-second intervals. Only the half-second readings enter the sample count.
+
 The gap from 1.5 to 2.5 seconds is allowed. The first burst has three high readings. Grouping nearby exceedances into clusters is known as runs declustering, whose sensitivity to the chosen separation gap is analysed by [Ferro2003](@cite), pp. 545–546. The field `times` of [`waiting_times`](@ref) gives the first time of each group. Try `waiting_times(η, 1; dt, together = 1)` with the default crossing rule. The gap now separates successive upward crossings. The first pair are 1.5 seconds apart and all four groups remain separate. See [waits](@manual) and [Kac1947](@cite), p. 1004, for why the mean return time depends on what is counted as an event.
 
 ## Account for every second
@@ -28,6 +32,10 @@ The gap from 1.5 to 2.5 seconds is allowed. The first burst has three high readi
 The first burst begins one second into the record. The other two start at 5.5 and 9 seconds. Predict how long the next wait has lasted when you stop recording. The fields `before`, `waits` and `after` give the initial interval, the complete waits and the final unfinished wait. The parameter `τ` is the mean wait under the exponential model.
 
 [gauge-3](@example)
+
+[Each diamond restarts the clock. The last ramp reaches two seconds without a return, so it adds exposure to the fit. The shaded first second has no observed start.](@drawing:gauge_clock)
+
+The [three intervals](@data:gauge_clock) show which waits ended during the watch.
 
 The complete waits of 4.5 and 3.5 seconds average four seconds. For an exponential fit with no upper cutoff, which corresponds to the high-threshold Poisson limit of [Leadbetter1983](@cite), p. 102, passing the whole record of events to [`fit_waits`](@ref) includes the final two seconds as a right-censored exposure in the sense of [Kaplan1958](@cite), pp. 461–463. The result is `(4.5 + 3.5 + 2)/2 = 5` seconds. The high readings at 9.5 and 10 seconds never restart the clock. The first second has no observed starting event. See [fit](@manual) for the likelihood.
 

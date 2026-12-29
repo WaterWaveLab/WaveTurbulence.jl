@@ -11,6 +11,8 @@ Generate 400 independent Weibull waiting times with scale `τ = 10` seconds and 
 
 [tut_laws-1](@example)
 
+[Read the first 24 waits in draw order. Several lie far below the ten-second scale marked by the dashed line, yet the twenty-third lasts over eighty seconds.](@drawing:wait_order)
+
 The histogram integrates to `1.0` across its variable-width bins, and maximum likelihood recovers `c = 0.62 ± 0.024` and `τ = 9.78` seconds directly from the individual waits. Evaluating [`fitted_survival`](@ref) agrees with `exp(-(t/τ)^c)` to machine precision. See [families](@manual) and [transform-laws](@manual) for the five supported densities and their exact sampling formulas.
 
 ## Compare nested and non-nested laws
@@ -18,6 +20,10 @@ The histogram integrates to `1.0` across its variable-width bins, and maximum li
 Fit `:stretched` (studied by [Bunde2005](@cite) and [Altmann2005](@cite)) and `:qexponential` (studied by [Beck2003](@cite) and [Manshour2016](@cite)) on the same interval `[0, ∞)`. Use [`compare_fits`](@ref) for both the nested Weibull-versus-exponential test and the non-nested Weibull-versus-q-exponential test of [Vuong1989](@cite), p. 318. Check absolute adequacy with [`goodness_of_fit`](@ref), which refits each synthetic draw following [Lilliefors1969](@cite), pp. 387–388, and [Clauset2009](@cite), p. 677.
 
 [tut_laws-2](@example)
+
+[Each tick marks a return. Short waits give steep steps near 90 and 150 seconds. The long twenty-third wait leaves the count at 22 when the clock reaches 250 seconds. Such groups occur even with independent draws.](@animation:wait_clusters)
+
+Sum the [successive waits](@data:arrivals) to recover the arrival times.
 
 Weibull improves the log likelihood over the exponential baseline of [Leadbetter1983](@cite), p. 102, by `101.66` units (`nested_p ≈ 3.9 × 10⁻⁴⁶`) and outperforms the q-exponential by `22.9` units under the Vuong comparison. The refitted bootstrap accepts Weibull (`gof_weibull_p = 0.09`) and rejects the exponential law (`gof_exp_p = 0.005`). See [comparison](@manual) and [goodness](@manual).
 
@@ -35,7 +41,7 @@ Restrict the fit to the calm tail above `from = 15` seconds, where the storm com
 
 [tut_laws-4](@example)
 
-[Weibull tracks the single clustered sample on the left, whereas on the right it misses the two-regime knee and only the shaded calm tail follows an exponential law.](@drawing:tut_laws)
+[The Weibull fit follows the first sample. In the mixture it beats the exponential in likelihood but fails the fit check. Beyond 15 seconds the shaded tail agrees with a separate exponential fit.](@drawing:tut_laws)
 
 Download the [Weibull survival curves](@data:tut_laws_weib) and the [two-regime mixture curves](@data:tut_laws_mix). Above 15 seconds the single exponential passes the refitted goodness-of-fit check (`calm_gof_p = 0.44`) with `τ = 48.18` seconds, and including the open watch raises the scale to `50.69` seconds while keeping the Kaplan–Meier tail strictly positive (`km_tail = 0.0069`). See [fit](@manual) for censored likelihood accounting.
 

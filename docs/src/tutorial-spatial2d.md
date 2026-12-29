@@ -15,11 +15,15 @@ Exact rational arithmetic preserves `S_ω = −4`, `−11/3`, and `−17/6` for 
 
 ## Measure radial energy and directional spread on two-dimensional snapshots
 
-Build two periodic snapshots on `[0, 2π)²`: a unidirectional beam aligned at `45` degrees and an isotropic superposition along four axes. Check Parseval variance conservation with [`isotropic_spectrum`](@ref) and separate directional alignment from isotropic spreading using [`directional_distribution`](@ref), following [Longuet-Higgins1957](@cite), [Holthuijsen2007](@cite), Section 6.3.4, and [Herbert2010](@cite).
+Build two periodic snapshots on `[0, 2π)²`. Compare a beam at `45` degrees with four waves of equal amplitude on four axes. Check Parseval variance conservation with [`isotropic_spectrum`](@ref) and measure the directional spread using [`directional_distribution`](@ref), following [Longuet-Higgins1957](@cite), [Holthuijsen2007](@cite), Section 6.3.4, and [Herbert2010](@cite).
 
 [tut_spatial2d-2](@example)
 
-The radial sum `sum(density) * Δk` matches the exact spatial variance to machine precision, the unidirectional beam recovers `45.0` degrees with axial moment `R2 = 1.0`, and the isotropic four-axis field drops `R2` near zero with a much wider directional spread.
+[Both snapshots use the same elevation scale. Parallel crests reveal the beam axis. Superposing four axes produces isolated peaks even though the second directional moment vanishes.](@drawing:plane_fields)
+
+The [two fields](@data:plane_fields) use the same 32 by 32 periodic grid.
+
+The radial sum `sum(density) * Δk` matches the exact spatial variance to machine precision, the unidirectional beam recovers `45.0` degrees with axial moment `R2 = 1.0`, and the four-axis field gives `R2` near zero. The four axes cancel in this moment, yet the angular histogram still has eight distinct peaks.
 
 ## Catch real-field directional ambiguity and capillary normalisation factors
 
@@ -33,9 +37,13 @@ The real snapshot gives `R1 = 0` and `R2 = 1` whereas the complex exponential gi
 
 Extend the analysis to a periodic three-dimensional movie `u[x, y, t]` with [`space_time_spectrum_2d`](@ref) and track a conservative two-dimensional modal exchange with [`cumulative_flux_2d`](@ref), following [Herbert2010](@cite) and [Zakharov1992](@cite), Section 2.2.1.
 
+[The surface changes as two Fourier coefficients rotate at different rates. Their radii stay at 0.5 and 0.3. Each cell is one sample, with wine at −1.6 and navy at 1.6.](@animation:plane_rotation)
+
+Read the [elevations](@data:plane_movie) in groups of 16 rows, one group per time in the [mode record](@data:plane_modes). Each row runs along the horizontal axis.
+
 [tut_spatial2d-4](@example)
 
-[Radial elevation spectra and analytical Kolmogorov–Zakharov, Phillips and thermal slopes appear on the left, while the directional distribution on the right contrasts the aligned beam against the isotropic field.](@drawing:tut_spatial2d)
+[The left panel compares four frequency slopes. A real snapshot gives two opposite peaks for a single beam. Its 45-degree axis falls on a bin edge, so the peaks appear at the bin centres of 50 and 230 degrees.](@drawing:tut_spatial2d)
 
 Download the [benchmark slope comparison](@data:tut_spatial2d_bench) and the [directional distribution curves](@data:tut_spatial2d_dir). The two-dimensional space–time spectrum recovers the radial wavenumber and angular frequency of the dominant wave, and the radial flux closes cleanly to zero at the largest shell while showing negative inverse flux below the source and positive direct flux above it. See [spatial2d-spectra](@manual) and [spatial2d-benchmarks](@manual).
 

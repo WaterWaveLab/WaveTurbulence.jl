@@ -17,9 +17,15 @@ At `α = 1/2` and `β = 0` the library gives `−5/6` for constant action flux a
 
 Build a steady forced–damped exchange on wavenumbers `k = −96:96` with `ω = √|k|`, forcing action at rate `F = 14` on shell `|k| = 16` (`ω_f = 4`), long-wave damping on `|k| = 1` (`ω_− = 1`), and short-wave damping on `|k| = 64` (`ω_+ = 8`). By the Fjørtoft balance derived in [cas-flux](@manual), following [Zakharov2004](@cite), pp. 15–16, and [Nazarenko2011](@cite), pp. 126–127, conservation fixes the sinks at `Q_− = 14 (8 − 4)/(8 − 1) = 8` and `Q_+ = 14 (4 − 1)/(8 − 1) = 6`, predicting constant outward action flux `−8` on `1 ⩽ κ < 16` and constant outward energy flux `+48` on `16 ⩽ κ < 64`. Check both plateaus with [`cumulative_flux`](@ref) and [`cascade_split`](@ref).
 
+[The nonlinear exchange takes action and energy from shell 16. Shell 1 receives more action than shell 64, yet shell 64 receives six times as much energy as shell 1.](@drawing:shell_exchange)
+
+Sum the [signed shell gains](@data:shell_gains) separately for action and energy.
+
 [tut_cascades-2](@example)
 
 Both fluxes vanish to machine precision at the largest shell (confirming exact conservation of action and quadratic energy), the inverse action flux holds flat at `−8.0`, the direct energy flux holds flat at `+48.0`, and [`cascade_split`](@ref) recovers the exact dissipation split `(8.0, 6.0)` for action and `(8.0, 48.0)` for energy.
+
+[The curves accumulate the steady flux across each cut, divided by one time unit of the corresponding input. Negative values indicate transfer towards long waves. Only the accumulated amounts change with time.](@animation:cascade_fill)
 
 ## Catch a zero-flux slope and logarithmic amplitude bias
 

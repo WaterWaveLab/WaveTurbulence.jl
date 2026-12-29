@@ -9,7 +9,7 @@ Start Julia as on page two. Ten guided tutorials (accompanied by the two samplin
 
 *Count by eye.* A gauge records elevation every half second. How many readings exceed one metre? How many times does the trace rise through that level?
 
-#drawing("gauge",width:94%,placement:none,caption:[Circles show synthetic readings. The dashed line marks one metre. Squares start runs of high samples. Diamonds start bursts that allow up to one second between successive high readings.]) <fig-gauge>
+#drawing("gauge", placement:none, width:98%, caption:[Circles show synthetic readings. The dashed line marks one metre. Triangles start runs of high samples. Diamonds start bursts that allow up to one second between successive high readings.]) <fig-gauge>
 
 #example("gauge-1")
 
@@ -19,12 +19,15 @@ Seven readings are high. The first rise crosses halfway between $0.5$ and $1$ se
 
 #example("gauge-2")
 
-#pagebreak(weak:true)
-*Check the clock.* The gap from $1.5$ to $2.5$ seconds is allowed, so the first burst contains three high samples. Separating bursts by a minimum quiet gap is runs declustering, whose dependence on the chosen gap is analysed by @Ferro2003, pp. 545–546. With the default `:crossing` the first two events are $2.25-0.75=1.5$ seconds apart. A one-second gap then leaves four separate events. By the recurrence theorem of @Kac1947, p. 1004, the mean return time depends directly on which events are counted.
+#animation("gauge_count", placement:none, width:98%, caption:[The second rise occurs at 2.25 seconds. The next reading at 2.5 seconds still belongs to the first burst. The final counts are seven high readings, four rises and three bursts. (Animated on the online tutorial page.)]) <fig-gauge_count>
 
-The sample groups start at $1$, $5.5$ and $9$ seconds. Stop at eleven. The initial second (`before`) has no observed start. The complete intervals (`waits`) last $4.5$ and $3.5$ seconds. The next wait (`after`) has lasted at least two seconds. What mean $τ$ would an exponential law on all positive waits give?
+*Check the clock.* The first burst includes the high reading at $2.5$ s because the gap is exactly one second. For the sensitivity of runs declustering to this gap, see @Ferro2003, pp. 545–546. With `:crossing` the first two rises are $2.25-0.75=1.5$ s apart, leaving four events. The event definition sets the mean return time by the recurrence theorem of @Kac1947, p. 1004.
+
+Bursts start at $1$, $5.5$ and $9$ s. At $11$ s we have one initial second (`before`), two waits of $4.5$ and $3.5$ s (`waits`) and two seconds without a return (`after`). What mean $τ$ does an exponential fit give?
 
 #example("gauge-3")
+
+#drawing("gauge_clock", placement:none, width:98%, caption:[Each diamond restarts the clock. The last ramp reaches two seconds without a return, so it adds exposure to the fit. The shaded first second has no observed start.]) <fig-gauge_clock>
 
 For the exponential law of @fit, which arises as the high-threshold Poisson limit in @Leadbetter1983, p. 102, each return contributes one factor $1/τ$ to the likelihood. All the time watched from the first start contributes to the exponential, even when the next return is unseen and treated as right-censored exposure in the sense of @Kaplan1958, pp. 461–463. Hence
 $ hat(τ) = (4.5+3.5+2)/2 " s"=5 " s". $
@@ -45,6 +48,8 @@ Grouping excludes waits of one second or less here. Our fit from zero illustrate
 
 *Make two fields.* In a periodic tank of length $2π$ metres the elevations are $cos(4x-2t)$ and $cos(-4x-2t)$ metres. Can a gauge at the origin tell these waves apart?
 
+#drawing("travel_gauge", placement:none, width:98%, caption:[After a quarter period the gauge at the origin reads zero for both waves. At a distance of π/8 metres to the east, a crest and a trough give opposite readings. The plot spans half the tank.]) <fig-travel_gauge>
+
 #example("travel-1")
 
 Each column is a snapshot. Both first rows give $cos(2t)$. The grid omits the repeated endpoint.
@@ -55,7 +60,6 @@ Each column is a snapshot. Both first rows give $cos(2t)$. The grid omits the re
 
 #example("travel-2")
 
-#pagebreak(weak:true)
 The peaks at $k=±4$ rad/m and $ω=2$ rad/s give velocities of $±0.5$ m/s for rows ordered eastwards.
 
 *Save fewer snapshots.* Keep every twelfth column of the eastern field. Will the peak still point east?
@@ -65,6 +69,8 @@ The peaks at $k=±4$ rad/m and $ω=2$ rad/s give velocities of $±0.5$ m/s for r
 The peak points west. With a new interval $h=12π/16=3π/4$ seconds and integer frame number $j$,
 $ cos(4x-2j h)=cos(4x-2j h+2π j)=cos(-4x-(2/3)j h). $
 The last equality uses the evenness of the cosine. A slower westward wave gives identical data at *every* sampled position and time. This ambiguity is called aliasing, governed by the periodic spectral folding of @Percival2020a, pp. 81–82 and 122. The Nyquist frequency $π/h=4/3$ rad/s sets the upper edge of the sampled frequency band.
+
+#animation("travel_alias", placement:none, width:98%, caption:[Diamonds mark the grid values saved every twelfth frame. Both waves pass through all the diamonds, yet the circles move east and the squares move west between saves. (Animated on the online tutorial page.)]) <fig-travel_alias>
 
 *Recover the direction.* Check the competing wave to within rounding. Return to the original field and save every fourth frame. The Nyquist frequency rises to four radians per second. Predict the velocity.
 
@@ -104,6 +110,8 @@ Both peaks attain the maximum. At $t=j π/2$ seconds both fields equal $(-1)^j c
 
 #example("tut_surrogates-1")
 
+#drawing("sensor_crests", placement:none, width:98%, caption:[The shaded gap shows what the quadratic correction adds to the first forty seconds of the linear record. It raises the crests and makes the troughs shallower.]) <fig-sensor_crests>
+
 With 39 phase surrogates the linear sea is compatible with random phases (`lin_p = 0.475`), whereas the sharpened record ranks highest (`sharp_p = 0.025`). Shuffling preserves every value, so the sample maximum always yields `shuf_max_p = 1.0`.
 
 *Separate wave dynamics from a distorted sensor.* Pass the linear sea through a monotone distortion $exp(0.35 g)$ and compare it with a wave whose crests pitch forward in time. Phase randomisation tests Gaussianity as well as linearity; `:iterated` surrogates follow @Schreiber1996 and @Lancaster2018, pp. 10–17, preserving the value distribution while approximating the spectrum. Because static skewness is fixed by the histogram, test time-reversal asymmetry through the skewness of one-step differences.
@@ -117,6 +125,8 @@ The `:phases` test rejects the distorted sensor (`gauge_phases_p = 0.025`) becau
 #example("tut_surrogates-3")
 
 Phase randomisation spreads the seam cliff across the interior of every surrogate, making every surrogate rougher than the original linear trace and triggering `false_alarm_p = 0.025` on a purely linear sea.
+
+#animation("sensor_join", placement:none, width:98%, caption:[The upper panel compares the distorted sensor with its first iteratively amplitude-adjusted Fourier surrogate (IAAFT). Scrambling phases shifts the crests. Below, the scan crosses the periodic join of the linear slice. Trimming removes the jump between offsets zero and one. (Animated on the online tutorial page.)]) <fig-sensor_join>
 
 *Trim the ends and recover the right verdict.* Apply #name("matched_ends") to select a sub-interval of at least 85 per cent of the slice whose extrapolated endpoint matches the start in level and slope, following @Schreiber2000, pp. 357–358, and @join-ends.
 
@@ -139,11 +149,15 @@ The normalised mismatch drops to $3.09 times 10^(-9)$, high-frequency spectral l
 
 #example("tut_laws-1")
 
+#drawing("wait_order", placement:none, width:98%, caption:[Read the first 24 waits in draw order. Several lie far below the ten-second scale marked by the dashed line, yet the twenty-third lasts over eighty seconds.]) <fig-wait_order>
+
 The logarithmic density integrates to one, maximum likelihood recovers $c = 0.62 plus.minus 0.024$ and $τ = 9.78$~s, and #name("fitted_survival") matches $exp(-(t\/τ)^c)$ to machine precision. See @families and @transform-laws.
 
 *Compare nested and non-nested laws.* Fit `:stretched` (@Bunde2005; @Altmann2005) and `:qexponential` (@Beck2003; @Manshour2016) on $[0, ∞)$. Compare Weibull against exponential (nested, @Leadbetter1983, p. 102) and against #emph[q]-exponential (non-nested, @Vuong1989, p. 318), then run the refitted Kolmogorov–Smirnov check #name("goodness_of_fit") following @Lilliefors1969, pp. 387–388.
 
 #example("tut_laws-2")
+
+#animation("wait_clusters", placement:none, width:98%, caption:[Each tick marks a return. Short waits give steep steps near 90 and 150 seconds. The long twenty-third wait leaves the count at 22 when the clock reaches 250 seconds. Such groups occur even with independent draws. (Animated on the online tutorial page.)]) <fig-wait_clusters>
 
 Weibull improves the log likelihood over exponential by $101.66$ units and over #emph[q]-exponential by $22.9$ units. The refitted bootstrap accepts Weibull (`gof_weibull_p = 0.09`) and rejects exponential (`gof_exp_p = 0.005`). See @comparison and @goodness.
 
@@ -157,7 +171,7 @@ Weibull beats exponential by $166.8$ log-likelihood units, yet #name("goodness_o
 
 #example("tut_laws-4")
 
-#drawing("tut_laws",width:96%,placement:none,caption:[Empirical survival curves against fitted laws. On the left Weibull tracks the clustered sample cleanly; on the right Weibull misses the two-regime knee and only the shaded calm tail follows an exponential law.]) <fig-tut_laws>
+#drawing("tut_laws", placement:none, width:98%, caption:[The Weibull fit follows the first sample. In the mixture it beats the exponential in likelihood but fails the fit check. Beyond 15 seconds the shaded tail agrees with a separate exponential fit.]) <fig-tut_laws>
 
 Above 15 seconds a single exponential passes #name("goodness_of_fit") (`calm_gof_p = 0.44`) with $τ = 48.18$~s. Including the right-censored calm raises the scale to $50.69$~s while keeping the Kaplan–Meier tail strictly positive (`km_tail = 0.0069`). See @fit.
 
@@ -182,6 +196,8 @@ The matched detrended fluctuation estimator of @Peng1994 and @Kantelhardt2001 re
 
 #example("tut_intermittency-2")
 
+#drawing("variance_blocks", placement:none, width:98%, caption:[Compare the same Gaussian carrier before and after multiplication by a scale held fixed for 100 seconds. Alternating bands mark the first six blocks. The fifth amplifies fluctuations that were already present.]) <fig-variance_blocks>
+
 The fast carrier decays in $2.14$~s while #name("variance_memory") decays in $60.3$~s after removing the sign correction $π^2 s(τ)^2 \/ 8$ proved in @var-arcsine. Both #name("lognormal_mixture") ($0.231$) and `mem_burst.spread` ($0.22$) recover $λ^2 = 0.25$.
 
 *Trigger three classic analysis traps.* First, passing a cumulative path instead of its first differences to #name("detrended_fluctuation") pushes the matched exponent against its upper limit $0.999$. Second, mistaking #name("variance_time") (@Beck2005; @VanderStraeten2009) for the block persistence underestimates the $100$~s duration because $w_"opt" approx sqrt(6 m_2 L \/ V)$ balances finite-window scatter against block jumps. Third, even a steady white Gaussian noise produces finite-window precision scatter obeying an inverse chi-square law with $k = w - 3$.
@@ -189,6 +205,8 @@ The fast carrier decays in $2.14$~s while #name("variance_memory") decays in $60
 #example("tut_intermittency-3")
 
 All three traps appear at once: path detrending saturates at $0.999$, #name("variance_time") gives $48.4$~s rather than $100$~s, and the steady white record prefers `:inverse_chi_square` with $k = 17.1$ at $w = 20$. See @var-kurtosis and @var-precisions.
+
+#animation("variance_scan", placement:none, width:98%, caption:[The shaded window slides over 97 readings at a time. The variance at its centre follows the jump at 400 seconds but rounds off the edges. The precision fit uses separate, non-overlapping windows. (Animated on the online tutorial page.)]) <fig-variance_scan>
 
 *Recover the exponent, precision law, and block duration.* Supply `diff(fgn_path)` to #name("detrended_fluctuation"), use `w_opt` from #name("variance_time") as the non-overlapping window width in #name("local_precisions") and #name("fit_precisions") (@Beck2003, pp. 269–271), and divide the memory decay by $1 - e^(-1)$ to recover the block length.
 
@@ -215,9 +233,13 @@ Exact rational inputs exclude both open-interval endpoints while confirming the 
 
 *Verify a steady dual cascade across two inertial ranges.* Build a forced–damped balance on $k = -96, dots, 96$ with $ω = sqrt(abs(k))$, forcing action at rate $F = 14$ at $abs(k) = 16$ ($ω_f = 4$) and damping at $abs(k) = 1$ ($ω_- = 1$) and $abs(k) = 64$ ($ω_+ = 8$). By the Fjørtoft balance @eq-cas-fjortoft-q (@Zakharov2004, pp. 15–16; @Nazarenko2011, pp. 126–127), conservation fixes $Q_- = 8$ and $Q_+ = 6$, yielding flat outward action flux $-8$ on $1 lt.eq.slant κ < 16$ and flat outward energy flux $+48$ on $16 lt.eq.slant κ < 64$.
 
+#drawing("shell_exchange", placement:none, width:98%, caption:[The nonlinear exchange takes action and energy from shell 16. Shell 1 receives more action than shell 64, yet shell 64 receives six times as much energy as shell 1.]) <fig-shell_exchange>
+
 #example("tut_cascades-2")
 
 Both cumulative fluxes return to zero at the largest shell, confirming conservation, and #name("cascade_split") recovers the exact dissipation split $(8, 6)$ for action and $(8, 48)$ for energy.
+
+#animation("cascade_fill", placement:none, width:98%, caption:[The curves accumulate the steady flux across each cut, divided by one time unit of the corresponding input. Negative values indicate transfer towards long waves. Only the accumulated amounts change with time. (Animated on the online tutorial page.)]) <fig-cascade_fill>
 
 *Catch a zero-flux slope and logarithmic amplitude bias.* First, a linear random field with a $k^(-1)$ wavenumber spectrum exhibits a clean $-1$ slope in #name("wavenumber_spectrum") despite having identically zero nonlinear transfer everywhere, underscoring the distinction between cascades (@Zakharov1967; @Zakharov1992) and equilibrium spectra (@Phillips1958). Second, fitting a single-segment ($ν = 2$) chi-square spectrum $3 k^(-1)$ with `method = :logarithms` shifts the fitted amplitude down by $exp(ψ(1)) approx 0.561$, as shown in @slopes-estimators and @Percival2020a, p. 409. Placing `at = 16` directly on an active shell in #name("cascade_split") raises `ArgumentError`.
 
@@ -244,11 +266,15 @@ Likelihood estimation restores an unbiased slope ($-0.971$), unbiased amplitude 
 
 #example("tut_coupling-1")
 
+#drawing("phase_offsets", placement:none, width:98%, caption:[Squares show the free triad. For the locked triad, the parent phases sum to 0.5 radians less than the phase of mode 12. For the quartet, the phase sum of modes 3 and 4 exceeds that of modes 2 and 5 by 0.35 radians. Both offsets are taken modulo a full turn.]) <fig-phase_offsets>
+
 The locked triad attains unit squared bicoherence with biphase $-0.5$ rad, far above the ninety-five per cent floor $3\/48 = 0.0625$, while the random-phase triad stays below the floor (`free_b2 = 0.003`).
 
 *Measure four-wave coherence and split bound harmonics from free waves.* Deep-water gravity waves transfer energy through resonant quartets $k_1 + k_2 = k_3 + k_4$ (@Aubourg2017, Eq. (11); @Falcon2022, Section 8). Build an ensemble with one locked quartet $(2, 5, 3, 4)$ at phase offset $0.35$ rad, then construct a space–time field holding two free deep-water waves ($ω = sqrt(k)$) alongside their bound second harmonics ($2k, 2 sqrt(k)$), and analyse both with #name("tricoherence") and #name("bound_free_split") (@Herbert2010).
 
 #example("tut_coupling-2")
+
+#animation("locked_scan", placement:none, width:98%, caption:[The percentage locates the centre of each moving window. The upper window scans 64 time samples and the lower one scans a spatial period. Dashed lines isolate mode 12 above and modes 3 and 4 below. (Animated on the online tutorial page.)]) <fig-locked_scan>
 
 The locked quartet recovers unit squared tricoherence and exact triphase $0.35$ rad, while #name("bound_free_split") partitions total resolved power into disjoint free (`0.812`), bound (`0.105`), and residual shares summing to one.
 
@@ -260,15 +286,15 @@ The locked quartet recovers unit squared tricoherence and exact triphase $0.35$ 
 
 #example("tut_coupling-4")
 
-#drawing("tut_coupling",width:96%,placement:none,caption:[Squared bicoherence at frequency index $j_1 = 5$ peaks at unity for the phase-locked triad while staying below the ninety-five per cent floor for random phases on the left. On the right, the space–time spectrum separates the free dispersion curve $ω = sqrt(k)$ from its bound second harmonic $ω = sqrt(2k)$.]) <fig-tut_coupling>
+#drawing("tut_coupling", placement:none, width:98%, caption:[Only the triad at indices 5, 7 and 12 has power in all three modes. Its squared bicoherence is 1 for locked phases and 0.003 for independent phases. The square root of relative density reveals the weaker bound harmonics at wavenumbers 4 and 6.]) <fig-tut_coupling>
 
-Windowed refinement recovers $ω_"lin" (2) = sqrt(2) approx 1.414$ rad/s (`k2_peak = 1.417`) and measures `fwhm = 0.291` rad/s alongside `rms = 0.114` rad/s. See @coupling-coherence and @coupling-dispersion.
+Near $ω_"lin" (2) = sqrt(2) approx 1.414$ rad/s, the fitted peak is $1.417$ rad/s. The widths are `fwhm = 0.291` and `rms = 0.114` rad/s. See @coupling-coherence and @coupling-dispersion.
 
-*Classify the physical timescale hierarchy of a wave tank.* Evaluate #name("turbulence_timescales") across laboratory gravity and capillary bands and test an inextensible contaminated surface film (`surface_film = true`), following @Pan2017 and @Falcon2022, Sections 5.1–5.3.
+*Compare tank timescales.* Use #name("turbulence_timescales") for both wave bands, then add an inextensible film to the gravity case (`surface_film = true`), following @Pan2017 and @Falcon2022, Sections 5.1–5.3.
 
 #example("tut_coupling-5")
 
-Contamination cuts the damping time at $k = 40$ rad/m by nearly twenty times (`film_ratio = 0.051`), and the gravity band crosses sequentially from `:discrete` through `:mesoscopic` and `:kinetic` into `:strongly_nonlinear`. Always test non-trivial quartets, window the ridge before reading nonlinear shifts, measure the bound fraction before fitting slopes, and verify the timescale hierarchy across the full resolved band. See @coupling-timescales.
+The film cuts the damping time at $k = 40$ rad/m by a factor of nearly twenty (`film_ratio = 0.051`). The gravity band passes from `:discrete` through `:mesoscopic` and `:kinetic` to `:strongly_nonlinear`. Use distinct modes, window the ridge, measure the bound fraction and check the timescales across the band. See @coupling-timescales.
 
 #pagebreak(weak:true)
 == Two-dimensional spectra and wave-turbulence benchmarks <tutorial-spatial2d>
@@ -279,11 +305,13 @@ Contamination cuts the damping time at $k = 40$ rad/m by nearly twenty times (`f
 
 Exact rational arithmetic returns frequency exponents $-4$, $-11\/3$, and $-17\/6$ for direct gravity, inverse gravity, and direct capillary cascades together with the water gravity–capillary crossover $k_c approx 367.0$ rad/m, while Phillips saturation yields $ω^(-5)$ and $k^(-3)$.
 
-*Measure radial energy and directional spread on two-dimensional snapshots.* Compare a periodic unidirectional beam aligned at $45^∘$ against an isotropic four-axis field on $[0, 2π)^2$ using #name("isotropic_spectrum") and #name("directional_distribution") (@Longuet-Higgins1957; @Holthuijsen2007, Section 6.3.4; @Herbert2010).
+*Measure radial energy and directional spread on two-dimensional snapshots.* On the periodic square $[0, 2π)^2$, compare a beam at $45^∘$ with four waves of equal amplitude on four axes using #name("isotropic_spectrum") and #name("directional_distribution") (@Longuet-Higgins1957; @Holthuijsen2007, Section 6.3.4; @Herbert2010).
 
 #example("tut_spatial2d-2")
 
-The radial integral reproduces spatial variance $0.625$ to machine precision, the beam recovers $45.0^∘$ with axial moment `R2 = 1.0`, and the isotropic four-axis field drops `R2` to $0.0$.
+#drawing("plane_fields", placement:none, width:98%, caption:[Both snapshots use the same elevation scale. Parallel crests reveal the beam axis. Superposing four axes produces isolated peaks even though the second directional moment vanishes.]) <fig-plane_fields>
+
+The radial integral reproduces spatial variance $0.625$ to machine precision, the beam recovers $45.0^∘$ with axial moment `R2 = 1.0`, and the four-axis field gives `R2` near zero. The four axes cancel in this moment, yet the angular histogram still has eight distinct peaks.
 
 *Catch real-field directional ambiguity and capillary normalisation factors.* First, a real snapshot $cos(3x - 4y)$ is symmetric under $k arrow.r -k$, forcing its first circular moment `R1` to vanish identically; only a complex field or a movie distinguishes forward from backward propagation (`R1 = 1.0`). Second, the two capillary thermal-equilibrium elevation formulas quoted in @Falcon2022, Section 4.3, $T\/(2π σ k)$ and $2T\/(3 σ ω)$, differ by exactly $2π approx 6.2832$ under the Jacobian $d k\/d ω = (2\/3) k\/ω$.
 
@@ -291,9 +319,11 @@ The radial integral reproduces spatial variance $0.625$ to machine precision, th
 
 *Resolve two-dimensional space–time spectra and conservative radial fluxes.* Analyse a periodic movie with #name("space_time_spectrum_2d") and sum a conservative two-dimensional modal transfer with #name("cumulative_flux_2d") (@Herbert2010; @Zakharov1992, Section 2.2.1).
 
+#animation("plane_rotation", placement:none, width:98%, caption:[The surface changes as two Fourier coefficients rotate at different rates. Their radii stay at 0.5 and 0.3. Each cell is one sample, with wine at −1.6 and navy at 1.6. (Animated on the online tutorial page.)]) <fig-plane_rotation>
+
 #example("tut_spatial2d-4")
 
-#drawing("tut_spatial2d",width:96%,placement:none,caption:[Exact analytical frequency slopes for thermal equilibrium, direct capillary, direct gravity, and Phillips saturation separate cleanly on the left. On the right, the directional energy distribution contrasts the aligned $45^∘$ beam against the isotropic four-axis field.]) <fig-tut_spatial2d>
+#drawing("tut_spatial2d", placement:none, width:98%, caption:[The left panel compares four frequency slopes. A real snapshot gives two opposite peaks for a single beam. Its 45-degree axis falls on a bin edge, so the peaks appear at the bin centres of 50 and 230 degrees.]) <fig-tut_spatial2d>
 
 The two-dimensional space–time spectrum recovers the dominant mode `(k = 2.0, ω = 1.96)`, and the radial flux closes exactly to zero (`[0.0, -4.0, 6.0, 0.0]`). See @spatial2d-spectra and @spatial2d-benchmarks.
 
@@ -316,6 +346,8 @@ The normalised second intensity moment `gauss_m2 = 1.004` sits near one, the fou
 
 #example("tut_rpa-2")
 
+#drawing("phase_sectors", placement:none, width:98%, caption:[The dotted line gives equal weight to each of 24 phase sectors. Both random ensembles spread around the circle. The two opposite phases tested next cancel exactly while occupying just two sectors.]) <fig-phase_sectors>
+
 The phase distribution stays completely uniform (`heavy_p_kuiper = 0.33`), yet the second intensity moment jumps to `3.009`, the fourth cumulant rises to `2.009`, and the Lilliefors exponential check rejects Gaussianity (`heavy_p_ks = 0.01`).
 
 *Catch bimodal phase locking that fools the Rayleigh test.* Alternating opposite phases $+i$ and $-i$ have zero mean vector, so #name("phase_uniformity") returns Rayleigh's $R = 0$ and `p_rayleigh = 1.0` even though all phases sit on two opposite points. Checking Kuiper's rotation-invariant statistic exposes the locking (`p_kuiper = 3.92e-86`), while #name("mode_cumulants") reports the sub-Gaussian constant-amplitude cumulant $c_4 = -0.5$.
@@ -334,6 +366,8 @@ The monofractal spectrum collapses to width $0.0$, the concave sequence opens to
 
 #example("tut_rpa-5")
 
+#animation("packet_scan", placement:none, width:98%, caption:[The band extends one wavelet scale on either side of the centre. Local power reaches 13.6 times its mean at time 300, just as the carrier crosses zero. The dotted line marks the mean. (Animated on the online tutorial page.)]) <fig-packet_scan>
+
 The steady tone gives flatness $1.0$, whereas the localised packet lifts flatness to `8.21` and peaks with `max_lim = 13.6` at `peak_t = 300.0`. Always pair #name("mode_amplitude_pdf") with both Rayleigh and Kuiper phase checks, inspect concavity before reading a multifractal width, and inspect `peak_times` to distinguish genuine packets from record edges.
 
 #pagebreak(weak:true)
@@ -343,11 +377,15 @@ The steady tone gives flatness $1.0$, whereas the localised packet lifts flatnes
 
 #example("tut_nonstationary-1")
 
+#drawing("decay_laws", placement:none, width:98%, caption:[Divide each energy by its first value. Only the exponential gives a straight line on the logarithmic energy scale. The power law flattens as the decay slows.]) <fig-decay_laws>
+
 Corrected AIC selects `:power_law` on the algebraic decay while recovering $α = 1.2$ and virtual origin $t_0 = 2.0$, and selects `:exponential` on the viscous decay with exact amplitude damping rate $γ = 0.12$.
 
 *Track an advancing cascade front and test self-similar collapse.* Construct $S(k, t) = t^(-0.75) exp(-(k t^(-0.5))^2)$ and apply #name("cascade_front") alongside #name("self_similar_collapse"), following @Connaughton2003a and @Nazarenko2011, Section 9.2.3 and Eq. (9.39).
 
 #example("tut_nonstationary-2")
+
+#animation("decay_front", placement:none, width:98%, caption:[The square marks the point where the spectrum falls to the current peak divided by e. As the peak falls, the front advances from wavenumber 1 to about 2.83. The plot shows wavenumbers below six. (Animated on the online tutorial page.)]) <fig-decay_front>
 
 All three front definitions recover the $t^(0.5)$ propagation (`0.5`, `0.491`, `0.5`) and #name("self_similar_collapse") returns `(a, b) = (-0.75, -0.5)` with normalised mismatch $1.0 times 10^(-20)$.
 
@@ -368,5 +406,7 @@ The discrete analytic signal recovers exact constant envelope `2.0`, carrier fre
 *Test rescaled waiting-time collapse across multiple wave thresholds.* Draw a narrowband Gaussian sea with #name("gaussian_signal") and test whether declustered waiting times at levels $1.0$, $1.4$, and $1.8$ collapse when scaled by their respective means using #name("rescaled_waits") (@Corral2004; @Bunde2005).
 
 #example("tut_nonstationary-5")
+
+#drawing("return_curves", placement:none, width:98%, caption:[The left panel shows the first 240 seconds of waiting time. The right panel shows four mean waits at each level. The ochre segment marks the largest remaining gap, 0.156. All three samples come from one record.]) <fig-return_curves>
 
 Mean waiting times lengthen from `45.1` to `73.5` while the maximum pairwise Kolmogorov–Smirnov distance across rescaled distributions stays low (`0.156`). Test `virtual_origin = true` before declaring viscous decay, prefer `B_n` on short event records, and pair #name("groupiness_factor") with #name("rescaled_waits") to link continuous wave modulation to extreme-event clustering. See @nonstat-clustering.

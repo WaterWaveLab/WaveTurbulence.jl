@@ -9,6 +9,8 @@ Start Julia as in [the first example](index.md). Run the four steps and the exer
 
 Each synthetic field covers a period of `2π` metres. The elevations are `cos(4x − 2t)` and `cos(−4x − 2t)` metres with time in seconds. Predict what the gauge will see when the wave turns around.
 
+[After a quarter period the gauge at the origin reads zero for both waves. At a distance of π/8 metres to the east, a crest and a trough give opposite readings. The plot spans half the tank.](@drawing:travel_gauge)
+
 [travel-1](@example)
 
 Each column is a snapshot. The first row gives the gauge record, exactly `cos(2t)` for both waves. The spatial grid omits the repeated endpoint.
@@ -34,6 +36,8 @@ Give Julia the time between saved columns. Will the eastern wave still appear to
 [travel-3](@example)
 
 The apparent direction has changed. The new interval is `h = 3π/4` seconds. At each sampled time `jh`, adding `2πj` leaves a cosine unchanged. Thus `cos(4x − 2jh) = cos(−4x − (2/3)jh)`. The samples agree everywhere with a slower westward wave. This ambiguity is called aliasing, governed by the periodic folding of spectra analysed in [Percival2020a](@cite), pp. 81–82 and 122.
+
+[Diamonds mark the grid values saved every twelfth frame. Both waves pass through all the diamonds, yet the circles move east and the squares move west between saves.](@animation:travel_alias)
 
 ## Test a remedy
 

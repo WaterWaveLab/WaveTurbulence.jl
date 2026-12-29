@@ -11,6 +11,8 @@ Draw a periodic Gaussian sea of variance near one with angular frequencies centr
 
 [tut_surrogates-1](@example)
 
+[The shaded gap shows what the quadratic correction adds to the first forty seconds of the linear record. It raises the crests and makes the troughs shallower.](@drawing:sensor_crests)
+
 With 39 phase surrogates the linear sea is consistent with random phases (`lin_p = 0.475`), whereas the sharpened record ranks highest (`sharp_p = 0.025`, skewness near `0.682`). Shuffling keeps every observed value, so the sample maximum cannot distinguish the original record from its permutations (`shuf_max_p = 1.0`). Always choose a statistic that the surrogate family does not hold fixed.
 
 ## Separate wave dynamics from a distorted sensor
@@ -29,6 +31,10 @@ Real gauge records rarely end at the exact elevation and slope where they began.
 
 Randomising phases spreads the sharp jump across the entire interior of every surrogate, inflating their one-step differences far above the original linear trace. The rank test reports `false_alarm_p = 0.025` on a purely linear Gaussian sea, and the untapered full-record periodogram shows a high-frequency leakage floor above three radians per second. See [join-ends](@manual) for the boundary criterion of [Schreiber2000](@cite), pp. 357–358.
 
+[The upper panel compares the distorted sensor with its first iteratively amplitude-adjusted Fourier surrogate (IAAFT). Scrambling phases shifts the crests. Below, the scan crosses the periodic join of the linear slice. Trimming removes the jump between offsets zero and one.](@animation:sensor_join)
+
+The [sensor and surrogate samples](@data:sensor) retain the original time scale. Each panel reveals two more samples per frame.
+
 ## Trim the ends and recover the right verdict
 
 Use [`matched_ends`](@ref) to select a sub-interval of at least 85 per cent of the slice whose extrapolated endpoint joins the beginning smoothly in both level and slope. Repeat the same `:phases` test on the trimmed linear slice and verify that true crest sharpening on the same sub-interval is still detected.
@@ -45,4 +51,4 @@ Varying `keep` trades a tighter periodic join against discarding observations ne
 
 [tut_surrogates-5](@example)
 
-Lowering `keep` from `0.95` to `0.70` cuts the mismatch by more than an order of magnitude while retaining the highest crest in this record. When applying this workflow to your own gauge, remove or split at missing samples before calling [`matched_ends`](@ref), record the retained sub-interval, verify that trimming did not discard the extreme wave under study, pre-specify the test statistic, tail direction and trial count (at least 19 for one-sided or 39 for two-sided five-per-cent tests), and check false-alarm rates on synthetic records whenever using `:iterated` surrogates as warned in [false-alarms](@manual).
+Lowering `keep` from `0.95` to `0.70` cuts the mismatch by more than an order of magnitude while retaining the highest crest in this record. For your own gauge, remove or split at missing samples before calling [`matched_ends`](@ref), record the retained sub-interval, verify that trimming did not discard the extreme wave under study, pre-specify the test statistic, tail direction and trial count (at least 19 for one-sided or 39 for two-sided five-per-cent tests), and check false-alarm rates on synthetic records whenever using `:iterated` surrogates as warned in [false-alarms](@manual).

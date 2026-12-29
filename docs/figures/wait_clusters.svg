@@ -1,0 +1,515 @@
+<!-- Dr. Denys Dutykh (WaterWaveLab, https://waterwavelab.org) -->
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 439.679094 190.47976" role="img" aria-label="The running count rises in steps at the return times. Tight groups of ticks alternate with long plateaus, including the last open interval." stroke-linejoin="round" stroke-linecap="butt">
+ <defs>
+  </defs>
+ <g id="wait_clusters-figure_1">
+  <g id="wait_clusters-patch_1">
+   <path d="M 0 190.47976  L 439.679094 190.47976  L 439.679094 0  L 0 0  L 0 190.47976  z " fill="none" />
+  </g>
+  <g id="wait_clusters-axes_1">
+   <g id="wait_clusters-patch_2">
+    <path d="M 34.161328 156.299135  L 157.372764 156.299135  L 157.372764 68.84197  L 34.161328 68.84197  L 34.161328 156.299135  z " fill="none" />
+   </g>
+   <g id="wait_clusters-matplotlib.axis_1">
+    <g id="wait_clusters-xtick_1">
+     <g id="wait_clusters-line2d_1">
+      <defs>
+       <path id="wait_clusters-mde984eda27" d="M 0 0  L 0 3  " stroke-width="0.7" />
+      </defs>
+      <g>
+       <use xlink:href="#wait_clusters-mde984eda27" x="36.530779" y="156.299135" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="wait_clusters-text_1">
+      <g transform="translate(34.298279 169.429838) scale(0.095 -0.095)" fill="#1c1c1c">
+       <defs>
+        <path id="wait_clusters-LinLibertineO-30" d="M 1485 3680  C 1594 3680 1696 3642 1773 3571  C 1971 3405 2144 2918 2144 2061  C 2144 1472 2125 1069 2035 742  C 1894 218 1581 160 1466 160  C 870 160 806 1254 806 1811  C 806 3386 1197 3680 1485 3680  z M 1459 -64  C 1952 -64 2701 435 2701 1939  C 2701 2573 2547 3117 2266 3488  C 2093 3706 1830 3904 1485 3904  C 851 3904 250 3149 250 1882  C 250 1197 454 550 806 205  C 992 19 1210 -64 1459 -64  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#wait_clusters-LinLibertineO-30" />
+      </g>
+     </g>
+    </g>
+    <g id="wait_clusters-xtick_2">
+     <g id="wait_clusters-line2d_2">
+      <g>
+       <use xlink:href="#wait_clusters-mde984eda27" x="95.767046" y="156.299135" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="wait_clusters-text_2">
+      <g transform="translate(89.117046 169.429838) scale(0.095 -0.095)" fill="#1c1c1c">
+       <defs>
+        <path id="wait_clusters-LinLibertineO-31" d="M 1843 781  L 1843 3002  C 1843 3386 1850 3776 1862 3859  C 1862 3885 1843 3891 1824 3891  C 1466 3667 1133 3514 570 3251  C 576 3174 608 3117 666 3078  C 954 3200 1101 3238 1222 3238  C 1325 3238 1350 3085 1350 2867  L 1350 781  C 1350 250 1178 218 730 198  C 691 160 691 26 730 -13  C 1043 -6 1267 0 1619 0  C 1920 0 2080 -6 2400 -13  C 2438 26 2438 160 2400 198  C 1952 218 1843 250 1843 781  z " transform="scale(0.015625)" />
+        <path id="wait_clusters-LinLibertineO-32" d="M 390 2995  C 390 2861 512 2746 646 2746  C 755 2746 947 2854 947 3002  C 947 3053 934 3091 922 3136  C 909 3181 870 3238 870 3290  C 870 3450 1037 3680 1504 3680  C 1734 3680 2061 3520 2061 2906  C 2061 2496 1914 2163 1536 1779  L 1062 1312  C 435 672 333 365 333 -13  C 333 -13 659 0 864 0  L 1984 0  C 2189 0 2483 -13 2483 -13  C 2566 326 2630 806 2637 998  C 2598 1030 2515 1043 2451 1030  C 2342 576 2234 416 2003 416  L 864 416  C 864 723 1306 1158 1338 1190  L 1984 1811  C 2349 2163 2624 2445 2624 2931  C 2624 3622 2061 3904 1542 3904  C 832 3904 390 3379 390 2995  z " transform="scale(0.015625)" />
+        <path id="wait_clusters-LinLibertineO-35" d="M 2042 1210  C 2042 602 1722 154 1338 154  C 1094 154 1011 314 915 442  C 832 550 723 646 589 646  C 467 646 346 538 346 410  C 346 147 890 -70 1254 -70  C 2048 -70 2611 518 2611 1325  C 2611 1946 2182 2502 1466 2502  C 1190 2502 954 2445 838 2400  L 966 3469  C 1203 3443 1408 3411 1715 3411  C 1907 3411 2125 3424 2387 3450  L 2490 3885  L 2445 3910  C 2080 3872 1734 3840 1395 3840  C 1158 3840 928 3853 704 3872  L 486 2029  C 826 2157 1069 2182 1299 2182  C 1715 2182 2042 1907 2042 1210  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#wait_clusters-LinLibertineO-31" transform="translate(0 0.90625)" />
+       <use xlink:href="#wait_clusters-LinLibertineO-32" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#wait_clusters-LinLibertineO-35" transform="translate(92.999969 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="wait_clusters-xtick_3">
+     <g id="wait_clusters-line2d_3">
+      <g>
+       <use xlink:href="#wait_clusters-mde984eda27" x="155.003313" y="156.299135" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="wait_clusters-text_3">
+      <g transform="translate(148.353313 169.429838) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#wait_clusters-LinLibertineO-32" transform="translate(0 0.90625)" />
+       <use xlink:href="#wait_clusters-LinLibertineO-35" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#wait_clusters-LinLibertineO-30" transform="translate(92.999969 0.90625)" />
+      </g>
+     </g>
+    </g>
+   </g>
+   <g id="wait_clusters-matplotlib.axis_2">
+    <g id="wait_clusters-ytick_1">
+     <g id="wait_clusters-line2d_4">
+      <defs>
+       <path id="wait_clusters-mb9e8cd3398" d="M 0 0  L -3 0  " stroke-width="0.7" />
+      </defs>
+      <g>
+       <use xlink:href="#wait_clusters-mb9e8cd3398" x="34.161328" y="146.29481" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="wait_clusters-text_4">
+      <g transform="translate(23.196328 149.610161) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#wait_clusters-LinLibertineO-30" />
+      </g>
+     </g>
+    </g>
+    <g id="wait_clusters-ytick_2">
+     <g id="wait_clusters-line2d_5">
+      <g>
+       <use xlink:href="#wait_clusters-mb9e8cd3398" x="34.161328" y="114.022793" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="wait_clusters-text_5">
+      <g transform="translate(18.826328 117.338145) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#wait_clusters-LinLibertineO-31" />
+       <use xlink:href="#wait_clusters-LinLibertineO-30" transform="translate(46.499985 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="wait_clusters-ytick_3">
+     <g id="wait_clusters-line2d_6">
+      <g>
+       <use xlink:href="#wait_clusters-mb9e8cd3398" x="34.161328" y="81.750777" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="wait_clusters-text_6">
+      <g transform="translate(18.826328 85.066128) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#wait_clusters-LinLibertineO-32" />
+       <use xlink:href="#wait_clusters-LinLibertineO-30" transform="translate(46.499985 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="wait_clusters-text_7">
+     <g transform="translate(12.368672 129.291802) rotate(-90) scale(0.105 -0.105)" fill="#1c1c1c">
+      <defs>
+       <path id="wait_clusters-LinLibertineO-52" d="M 1741 3955  C 2131 3955 2592 3814 2592 3059  C 2592 2259 2138 2080 1517 2080  L 1210 2080  L 1210 3546  C 1210 3731 1286 3955 1741 3955  z M 1210 781  L 1210 1862  C 1747 1862 1862 1766 1958 1619  L 2643 506  C 2822 205 3104 -64 3488 -64  C 3584 -64 3693 -51 3757 -19  C 3776 19 3776 83 3750 134  C 3462 134 3302 346 3136 627  L 2330 1971  C 2605 2061 3181 2394 3181 3066  C 3181 3386 3072 3648 2842 3866  C 2534 4154 2138 4173 1734 4173  C 1434 4173 1165 4128 934 4128  C 710 4128 410 4134 109 4141  C 70 4102 70 3968 109 3930  C 557 3910 666 3878 666 3347  L 666 781  C 666 250 557 218 109 198  C 70 160 70 26 109 -13  C 397 -6 691 0 941 0  C 1178 0 1485 -6 1766 -13  C 1805 26 1805 160 1766 198  C 1318 218 1210 250 1210 781  z " transform="scale(0.015625)" />
+       <path id="wait_clusters-LinLibertineO-65" d="M 794 1805  C 915 2528 1363 2586 1517 2586  C 1760 2586 2048 2451 2048 1914  C 2048 1856 2022 1824 1952 1824  L 794 1805  z M 2470 595  C 2234 352 2048 250 1677 250  C 1446 250 1178 384 979 710  C 851 922 774 1216 774 1587  L 2477 1574  C 2554 1574 2598 1613 2598 1683  C 2598 2221 2406 2797 1517 2797  C 960 2797 237 2266 237 1293  C 237 934 326 589 538 346  C 755 90 1056 -64 1517 -64  C 2003 -64 2349 160 2605 493  C 2586 557 2547 589 2470 595  z " transform="scale(0.015625)" />
+       <path id="wait_clusters-LinLibertineO-74" d="M 275 2746  C 186 2746 160 2669 160 2618  L 160 2534  C 160 2502 166 2496 192 2496  L 570 2496  L 570 570  C 570 115 768 -64 1062 -64  C 1357 -64 1677 77 1926 358  C 1914 422 1875 461 1811 467  C 1645 339 1453 288 1286 288  C 1114 288 1075 480 1075 877  L 1075 2496  L 1741 2496  C 1805 2496 1894 2522 1894 2579  L 1894 2707  C 1894 2733 1875 2746 1843 2746  L 1075 2746  L 1075 2995  C 1075 3411 1101 3667 1101 3667  C 1101 3706 1082 3718 1050 3718  C 1018 3718 966 3693 909 3661  C 832 3622 768 3597 691 3571  C 614 3552 550 3526 550 3488  C 550 3411 570 3456 570 2746  L 275 2746  z " transform="scale(0.015625)" />
+       <path id="wait_clusters-LinLibertineO-75" d="M 1389 -64  C 1638 -64 1939 64 2253 320  C 2285 346 2342 358 2349 314  C 2362 147 2419 -64 2419 -64  C 2470 -83 2496 -83 2541 -64  C 2682 51 2906 147 3296 192  C 3334 230 3334 326 3296 365  C 2886 397 2829 518 2829 832  L 2829 2061  C 2829 2253 2854 2720 2854 2720  C 2854 2739 2835 2758 2803 2758  C 2771 2752 2675 2746 2579 2746  C 2374 2746 2144 2752 1926 2758  C 1888 2720 1888 2586 1926 2547  C 2240 2528 2323 2451 2323 2029  L 2323 794  C 2323 672 2310 621 2221 544  C 1984 339 1741 237 1581 237  C 1389 237 1069 326 1069 896  L 1069 2061  C 1069 2253 1094 2720 1094 2720  C 1094 2739 1075 2758 1043 2758  C 1011 2752 915 2746 819 2746  C 614 2746 384 2752 166 2758  C 128 2720 128 2586 166 2547  C 474 2522 563 2451 563 2035  L 563 806  C 563 365 755 -64 1389 -64  z " transform="scale(0.015625)" />
+       <path id="wait_clusters-LinLibertineO-72" d="M 1126 2291  C 1114 2547 1101 2707 1075 2778  C 1056 2803 1050 2829 998 2829  C 819 2758 653 2701 211 2643  C 198 2605 211 2502 224 2464  C 570 2432 640 2400 640 2029  L 640 781  C 640 250 563 224 166 198  C 128 160 128 26 166 -13  C 390 -6 640 0 896 0  C 1152 0 1446 -6 1670 -13  C 1709 26 1709 160 1670 198  C 1222 230 1146 250 1146 781  L 1146 1670  C 1146 1837 1222 1984 1299 2099  C 1370 2202 1517 2413 1594 2413  C 1651 2413 1709 2394 1754 2330  C 1805 2266 1875 2182 1990 2182  C 2144 2182 2291 2342 2291 2502  C 2291 2624 2176 2810 1907 2810  C 1606 2810 1344 2528 1197 2278  C 1158 2208 1126 2259 1126 2291  z " transform="scale(0.015625)" />
+       <path id="wait_clusters-LinLibertineO-6e" d="M 1178 2291  C 1133 2246 1101 2227 1101 2291  C 1094 2464 1075 2707 1050 2778  C 1030 2803 1024 2829 973 2829  C 794 2758 627 2701 186 2643  C 173 2605 186 2502 198 2464  C 544 2432 614 2400 614 2029  L 614 781  C 614 256 550 230 166 198  C 128 160 128 26 166 -13  C 358 -6 614 0 870 0  C 1126 0 1318 -6 1510 -13  C 1549 26 1549 160 1510 198  C 1184 230 1120 256 1120 781  L 1120 1830  C 1120 1965 1178 2042 1229 2099  C 1472 2336 1760 2477 2010 2477  C 2138 2477 2272 2394 2349 2246  C 2413 2118 2426 1946 2426 1754  L 2426 781  C 2426 256 2362 230 2029 198  C 1997 160 1997 26 2029 -13  C 2221 -6 2426 0 2682 0  C 2938 0 3168 -6 3360 -13  C 3392 26 3392 160 3360 198  C 3002 230 2931 256 2931 781  L 2931 1734  C 2931 2086 2906 2394 2758 2592  C 2650 2733 2451 2810 2227 2810  C 1914 2810 1555 2726 1178 2291  z " transform="scale(0.015625)" />
+       <path id="wait_clusters-LinLibertineO-73" d="M 307 883  C 333 570 352 269 352 0  C 416 13 480 19 512 19  C 557 19 595 19 640 6  C 813 -38 986 -64 1222 -64  C 1581 -64 2240 109 2240 742  C 2240 1178 1926 1434 1491 1594  C 1101 1734 851 1837 851 2189  C 851 2451 1082 2598 1299 2598  C 1440 2598 1811 2547 1894 2003  C 1933 1965 2061 1971 2099 2010  C 2118 2240 2131 2477 2138 2688  C 1939 2720 1632 2810 1299 2810  C 826 2810 397 2502 397 2093  C 397 1626 608 1427 1101 1222  C 1632 1005 1754 870 1754 595  C 1754 282 1446 147 1210 147  C 960 147 819 230 755 301  C 614 448 544 730 506 890  C 467 928 346 922 307 883  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#wait_clusters-LinLibertineO-52" />
+      <use xlink:href="#wait_clusters-LinLibertineO-65" transform="translate(58.699997 0)" />
+      <use xlink:href="#wait_clusters-LinLibertineO-74" transform="translate(103.399994 0)" />
+      <use xlink:href="#wait_clusters-LinLibertineO-75" transform="translate(134.999985 0)" />
+      <use xlink:href="#wait_clusters-LinLibertineO-72" transform="translate(188.099976 0)" />
+      <use xlink:href="#wait_clusters-LinLibertineO-6e" transform="translate(225.299973 0)" />
+      <use xlink:href="#wait_clusters-LinLibertineO-73" transform="translate(279.499969 0)" />
+     </g>
+    </g>
+   </g>
+   <g id="wait_clusters-FillBetweenPolyCollection_1">
+    <defs>
+     <path id="wait_clusters-m6731a846b4" d="M 36.530779 -44.18495  L 36.530779 -44.18495  L 39.881038 -44.18495  L 39.881038 -47.412152  L 55.403564 -47.412152  L 55.403564 -50.639353  L 63.429129 -50.639353  L 63.429129 -53.866555  L 65.973635 -53.866555  L 65.973635 -57.093757  L 71.611233 -57.093757  L 71.611233 -60.320958  L 72.591292 -60.320958  L 72.591292 -63.54816  L 76.747246 -63.54816  L 76.747246 -66.775362  L 79.216214 -66.775362  L 79.216214 -70.002563  L 80.44489 -70.002563  L 80.44489 -73.229765  L 80.953521 -73.229765  L 80.953521 -76.456967  L 81.205705 -76.456967  L 81.205705 -79.684168  L 83.919793 -79.684168  L 83.919793 -79.684168  L 83.919793 -44.18495  L 83.919793 -44.18495  L 83.919793 -44.18495  L 81.205705 -44.18495  L 81.205705 -44.18495  L 80.953521 -44.18495  L 80.953521 -44.18495  L 80.44489 -44.18495  L 80.44489 -44.18495  L 79.216214 -44.18495  L 79.216214 -44.18495  L 76.747246 -44.18495  L 76.747246 -44.18495  L 72.591292 -44.18495  L 72.591292 -44.18495  L 71.611233 -44.18495  L 71.611233 -44.18495  L 65.973635 -44.18495  L 65.973635 -44.18495  L 63.429129 -44.18495  L 63.429129 -44.18495  L 55.403564 -44.18495  L 55.403564 -44.18495  L 39.881038 -44.18495  L 39.881038 -44.18495  L 36.530779 -44.18495  z " stroke-opacity="0.09" />
+    </defs>
+    <g clip-path="url(#wait_clusters-pe412135f2d)">
+     <use xlink:href="#wait_clusters-m6731a846b4" x="0" y="190.47976" fill="#007f86" fill-opacity="0.09" stroke="#007f86" stroke-opacity="0.09" />
+    </g>
+   </g>
+   <g id="wait_clusters-line2d_7">
+    <path d="M 83.919793 156.299135  L 83.919793 68.84197  " clip-path="url(#wait_clusters-pe412135f2d)" fill="none" stroke-dasharray="5,1.5,1.5,1.5" stroke-dashoffset="0" stroke="#b66a19" />
+   </g>
+   <g id="wait_clusters-line2d_8">
+    <path d="M 36.530779 146.29481  L 39.881038 146.29481  L 39.881038 143.067608  L 55.403564 143.067608  L 55.403564 139.840407  L 63.429129 139.840407  L 63.429129 136.613205  L 65.973635 136.613205  L 65.973635 133.386003  L 71.611233 133.386003  L 71.611233 130.158802  L 72.591292 130.158802  L 72.591292 126.9316  L 76.747246 126.9316  L 76.747246 123.704398  L 79.216214 123.704398  L 79.216214 120.477197  L 80.44489 120.477197  L 80.44489 117.249995  L 80.953521 117.249995  L 80.953521 114.022793  L 81.205705 114.022793  L 81.205705 110.795592  L 83.919793 110.795592  L 83.919793 110.795592  " clip-path="url(#wait_clusters-pe412135f2d)" fill="none" stroke="#17365d" stroke-width="1.5" stroke-linecap="square" />
+   </g>
+   <g id="wait_clusters-LineCollection_1">
+    <path d="M 39.881038 155.008254  L 39.881038 149.522012  " clip-path="url(#wait_clusters-pe412135f2d)" fill="none" stroke="#8e2a3f" />
+    <path d="M 55.403564 155.008254  L 55.403564 149.522012  " clip-path="url(#wait_clusters-pe412135f2d)" fill="none" stroke="#8e2a3f" />
+    <path d="M 63.429129 155.008254  L 63.429129 149.522012  " clip-path="url(#wait_clusters-pe412135f2d)" fill="none" stroke="#8e2a3f" />
+    <path d="M 65.973635 155.008254  L 65.973635 149.522012  " clip-path="url(#wait_clusters-pe412135f2d)" fill="none" stroke="#8e2a3f" />
+    <path d="M 71.611233 155.008254  L 71.611233 149.522012  " clip-path="url(#wait_clusters-pe412135f2d)" fill="none" stroke="#8e2a3f" />
+    <path d="M 72.591292 155.008254  L 72.591292 149.522012  " clip-path="url(#wait_clusters-pe412135f2d)" fill="none" stroke="#8e2a3f" />
+    <path d="M 76.747246 155.008254  L 76.747246 149.522012  " clip-path="url(#wait_clusters-pe412135f2d)" fill="none" stroke="#8e2a3f" />
+    <path d="M 79.216214 155.008254  L 79.216214 149.522012  " clip-path="url(#wait_clusters-pe412135f2d)" fill="none" stroke="#8e2a3f" />
+    <path d="M 80.44489 155.008254  L 80.44489 149.522012  " clip-path="url(#wait_clusters-pe412135f2d)" fill="none" stroke="#8e2a3f" />
+    <path d="M 80.953521 155.008254  L 80.953521 149.522012  " clip-path="url(#wait_clusters-pe412135f2d)" fill="none" stroke="#8e2a3f" />
+    <path d="M 81.205705 155.008254  L 81.205705 149.522012  " clip-path="url(#wait_clusters-pe412135f2d)" fill="none" stroke="#8e2a3f" />
+   </g>
+   <g id="wait_clusters-patch_3">
+    <path d="M 34.161328 156.299135  L 34.161328 68.84197  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="wait_clusters-patch_4">
+    <path d="M 34.161328 156.299135  L 157.372764 156.299135  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="wait_clusters-text_8">
+    <g transform="translate(34.161328 63.84197) scale(0.11 -0.11)" fill="#17365d">
+     <defs>
+      <path id="wait_clusters-LinLibertineO-20" transform="scale(0.015625)" />
+     </defs>
+     <use xlink:href="#wait_clusters-LinLibertineO-31" />
+     <use xlink:href="#wait_clusters-LinLibertineO-30" transform="translate(46.499985 0)" />
+     <use xlink:href="#wait_clusters-LinLibertineO-30" transform="translate(92.999969 0)" />
+     <use xlink:href="#wait_clusters-LinLibertineO-20" transform="translate(139.499954 0)" />
+     <use xlink:href="#wait_clusters-LinLibertineO-73" transform="translate(164.499939 0)" />
+    </g>
+   </g>
+   <g id="wait_clusters-line2d_9">
+    <defs>
+     <path id="wait_clusters-m1952372486" d="M 0 2.5  C 0.663008 2.5 1.29895 2.236584 1.767767 1.767767  C 2.236584 1.29895 2.5 0.663008 2.5 0  C 2.5 -0.663008 2.236584 -1.29895 1.767767 -1.767767  C 1.29895 -2.236584 0.663008 -2.5 0 -2.5  C -0.663008 -2.5 -1.29895 -2.236584 -1.767767 -1.767767  C -2.236584 -1.29895 -2.5 -0.663008 -2.5 0  C -2.5 0.663008 -2.236584 1.29895 -1.767767 1.767767  C -1.29895 2.236584 -0.663008 2.5 0 2.5  z " stroke-width="1.05" />
+    </defs>
+    <g clip-path="url(#wait_clusters-pe412135f2d)">
+     <use xlink:href="#wait_clusters-m1952372486" x="83.919793" y="110.795592" fill="#ffffff" stroke="#17365d" stroke-width="1.05" />
+    </g>
+   </g>
+  </g>
+  <g id="wait_clusters-axes_2">
+   <g id="wait_clusters-patch_5">
+    <path d="M 170.654219 156.299135  L 293.865654 156.299135  L 293.865654 68.84197  L 170.654219 68.84197  L 170.654219 156.299135  z " fill="none" />
+   </g>
+   <g id="wait_clusters-matplotlib.axis_3">
+    <g id="wait_clusters-xtick_4">
+     <g id="wait_clusters-line2d_10">
+      <g>
+       <use xlink:href="#wait_clusters-mde984eda27" x="173.023669" y="156.299135" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="wait_clusters-text_9">
+      <g transform="translate(170.791169 169.429838) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#wait_clusters-LinLibertineO-30" />
+      </g>
+     </g>
+    </g>
+    <g id="wait_clusters-xtick_5">
+     <g id="wait_clusters-line2d_11">
+      <g>
+       <use xlink:href="#wait_clusters-mde984eda27" x="232.259937" y="156.299135" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="wait_clusters-text_10">
+      <g transform="translate(225.609937 169.429838) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#wait_clusters-LinLibertineO-31" transform="translate(0 0.90625)" />
+       <use xlink:href="#wait_clusters-LinLibertineO-32" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#wait_clusters-LinLibertineO-35" transform="translate(92.999969 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="wait_clusters-xtick_6">
+     <g id="wait_clusters-line2d_12">
+      <g>
+       <use xlink:href="#wait_clusters-mde984eda27" x="291.496204" y="156.299135" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="wait_clusters-text_11">
+      <g transform="translate(284.846204 169.429838) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#wait_clusters-LinLibertineO-32" transform="translate(0 0.90625)" />
+       <use xlink:href="#wait_clusters-LinLibertineO-35" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#wait_clusters-LinLibertineO-30" transform="translate(92.999969 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="wait_clusters-text_12">
+     <g transform="translate(214.720015 182.982104) scale(0.105 -0.105)" fill="#1c1c1c">
+      <defs>
+       <path id="wait_clusters-LinLibertineO-54" d="M 2240 781  L 2240 3226  C 2240 3635 2304 3878 2534 3878  L 2675 3878  C 3155 3878 3456 3712 3565 3219  C 3635 3219 3725 3226 3782 3251  C 3738 3546 3706 3872 3699 4160  C 3699 4166 3686 4179 3680 4179  C 3462 4160 2752 4128 2246 4128  L 1696 4128  C 1203 4128 448 4160 205 4179  C 192 4179 179 4166 179 4160  C 154 3872 90 3539 19 3232  C 83 3206 160 3200 237 3200  C 365 3712 659 3878 1082 3878  L 1395 3878  C 1632 3878 1696 3635 1696 3245  L 1696 781  C 1696 250 1587 218 1075 198  C 1037 160 1037 26 1075 -13  C 1389 -6 1709 0 1971 0  C 2214 0 2541 -6 2861 -13  C 2899 26 2899 160 2861 198  C 2349 218 2240 250 2240 781  z " transform="scale(0.015625)" />
+       <path id="wait_clusters-LinLibertineO-69" d="M 576 3834  C 576 3667 730 3501 883 3501  C 1062 3501 1216 3667 1216 3808  C 1216 3962 1082 4141 909 4141  C 755 4141 576 3987 576 3834  z M 1158 781  L 1158 2054  C 1158 2374 1184 2784 1184 2784  C 1184 2810 1152 2829 1101 2829  C 915 2758 666 2701 224 2643  C 211 2605 224 2502 237 2464  C 582 2426 653 2394 653 2029  L 653 781  C 653 250 582 230 192 198  C 154 160 154 26 192 -13  C 403 -6 653 0 909 0  C 1165 0 1408 -6 1619 -13  C 1658 26 1658 160 1619 198  C 1229 224 1158 250 1158 781  z " transform="scale(0.015625)" />
+       <path id="wait_clusters-LinLibertineO-6d" d="M 1088 2291  C 1075 2477 1062 2707 1037 2778  C 1018 2803 1011 2829 960 2829  C 781 2758 614 2701 173 2643  C 160 2605 173 2502 186 2464  C 531 2432 602 2400 602 2029  L 602 781  C 602 256 518 224 166 198  C 128 160 128 26 166 -13  C 358 -6 602 0 858 0  C 1114 0 1306 -6 1498 -13  C 1536 26 1536 160 1498 198  C 1178 230 1107 256 1107 781  L 1107 1830  C 1107 1965 1165 2042 1216 2099  C 1466 2342 1709 2477 1907 2477  C 2150 2477 2330 2323 2330 1894  L 2330 781  C 2330 256 2278 224 1933 198  C 1901 160 1901 26 1933 -13  C 2093 -6 2330 0 2586 0  C 2842 0 3053 -6 3213 -13  C 3245 26 3245 160 3213 198  C 2893 224 2835 256 2835 781  L 2835 1798  C 2835 1888 2835 1978 2829 2054  C 3136 2394 3424 2477 3674 2477  C 3917 2477 4058 2336 4058 1907  L 4058 781  C 4058 256 3994 224 3661 198  C 3629 160 3629 26 3661 -13  C 3821 -6 4058 0 4314 0  C 4570 0 4794 -6 4973 -13  C 5005 26 5005 160 4973 198  C 4621 224 4563 256 4563 781  L 4563 1792  C 4563 2362 4467 2810 3904 2810  C 3571 2810 3181 2688 2848 2336  C 2829 2317 2790 2285 2778 2336  C 2714 2598 2470 2810 2138 2810  C 1766 2810 1427 2586 1165 2291  C 1133 2253 1088 2214 1088 2291  z " transform="scale(0.015625)" />
+       <path id="wait_clusters-LinLibertineO-28" d="M 282 1613  C 282 1325 307 -154 1638 -1306  C 1702 -1293 1754 -1248 1773 -1197  C 1562 -954 813 -70 813 1613  C 813 3296 1568 4179 1773 4410  C 1747 4474 1709 4518 1638 4525  C 877 3872 282 2803 282 1613  z " transform="scale(0.015625)" />
+       <path id="wait_clusters-LinLibertineO-29" d="M 1626 1613  C 1626 1901 1600 3379 269 4531  C 205 4518 154 4474 134 4422  C 346 4179 1094 3296 1094 1613  C 1094 -70 339 -954 134 -1184  C 154 -1254 192 -1299 269 -1299  C 1030 -646 1626 422 1626 1613  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#wait_clusters-LinLibertineO-54" />
+      <use xlink:href="#wait_clusters-LinLibertineO-69" transform="translate(59.699997 0)" />
+      <use xlink:href="#wait_clusters-LinLibertineO-6d" transform="translate(86.799988 0)" />
+      <use xlink:href="#wait_clusters-LinLibertineO-65" transform="translate(165.799973 0)" />
+      <use xlink:href="#wait_clusters-LinLibertineO-20" transform="translate(210.499969 0)" />
+      <use xlink:href="#wait_clusters-LinLibertineO-28" transform="translate(235.499954 0)" />
+      <use xlink:href="#wait_clusters-LinLibertineO-73" transform="translate(265.299942 0)" />
+      <use xlink:href="#wait_clusters-LinLibertineO-29" transform="translate(304.299927 0)" />
+     </g>
+    </g>
+   </g>
+   <g id="wait_clusters-matplotlib.axis_4">
+    <g id="wait_clusters-ytick_4">
+     <g id="wait_clusters-line2d_13">
+      <g>
+       <use xlink:href="#wait_clusters-mb9e8cd3398" x="170.654219" y="146.29481" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+    </g>
+    <g id="wait_clusters-ytick_5">
+     <g id="wait_clusters-line2d_14">
+      <g>
+       <use xlink:href="#wait_clusters-mb9e8cd3398" x="170.654219" y="114.022793" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+    </g>
+    <g id="wait_clusters-ytick_6">
+     <g id="wait_clusters-line2d_15">
+      <g>
+       <use xlink:href="#wait_clusters-mb9e8cd3398" x="170.654219" y="81.750777" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+    </g>
+   </g>
+   <g id="wait_clusters-FillBetweenPolyCollection_2">
+    <defs>
+     <path id="wait_clusters-m0857ab23df" d="M 173.023669 -44.18495  L 173.023669 -44.18495  L 176.373929 -44.18495  L 176.373929 -47.412152  L 191.896455 -47.412152  L 191.896455 -50.639353  L 199.922019 -50.639353  L 199.922019 -53.866555  L 202.466525 -53.866555  L 202.466525 -57.093757  L 208.104124 -57.093757  L 208.104124 -60.320958  L 209.084183 -60.320958  L 209.084183 -63.54816  L 213.240137 -63.54816  L 213.240137 -66.775362  L 215.709104 -66.775362  L 215.709104 -70.002563  L 216.937781 -70.002563  L 216.937781 -73.229765  L 217.446411 -73.229765  L 217.446411 -76.456967  L 217.698596 -76.456967  L 217.698596 -79.684168  L 225.130911 -79.684168  L 225.130911 -82.91137  L 236.341212 -82.91137  L 236.341212 -86.138572  L 243.072224 -86.138572  L 243.072224 -89.365773  L 244.125386 -89.365773  L 244.125386 -92.592975  L 244.762905 -92.592975  L 244.762905 -95.820177  L 245.380134 -95.820177  L 245.380134 -99.047378  L 246.476641 -99.047378  L 246.476641 -99.047378  L 246.476641 -44.18495  L 246.476641 -44.18495  L 246.476641 -44.18495  L 245.380134 -44.18495  L 245.380134 -44.18495  L 244.762905 -44.18495  L 244.762905 -44.18495  L 244.125386 -44.18495  L 244.125386 -44.18495  L 243.072224 -44.18495  L 243.072224 -44.18495  L 236.341212 -44.18495  L 236.341212 -44.18495  L 225.130911 -44.18495  L 225.130911 -44.18495  L 217.698596 -44.18495  L 217.698596 -44.18495  L 217.446411 -44.18495  L 217.446411 -44.18495  L 216.937781 -44.18495  L 216.937781 -44.18495  L 215.709104 -44.18495  L 215.709104 -44.18495  L 213.240137 -44.18495  L 213.240137 -44.18495  L 209.084183 -44.18495  L 209.084183 -44.18495  L 208.104124 -44.18495  L 208.104124 -44.18495  L 202.466525 -44.18495  L 202.466525 -44.18495  L 199.922019 -44.18495  L 199.922019 -44.18495  L 191.896455 -44.18495  L 191.896455 -44.18495  L 176.373929 -44.18495  L 176.373929 -44.18495  L 173.023669 -44.18495  z " stroke-opacity="0.09" />
+    </defs>
+    <g clip-path="url(#wait_clusters-p97a93f4534)">
+     <use xlink:href="#wait_clusters-m0857ab23df" x="0" y="190.47976" fill="#007f86" fill-opacity="0.09" stroke="#007f86" stroke-opacity="0.09" />
+    </g>
+   </g>
+   <g id="wait_clusters-line2d_16">
+    <path d="M 246.476641 156.299135  L 246.476641 68.84197  " clip-path="url(#wait_clusters-p97a93f4534)" fill="none" stroke-dasharray="5,1.5,1.5,1.5" stroke-dashoffset="0" stroke="#b66a19" />
+   </g>
+   <g id="wait_clusters-line2d_17">
+    <path d="M 173.023669 146.29481  L 176.373929 146.29481  L 176.373929 143.067608  L 191.896455 143.067608  L 191.896455 139.840407  L 199.922019 139.840407  L 199.922019 136.613205  L 202.466525 136.613205  L 202.466525 133.386003  L 208.104124 133.386003  L 208.104124 130.158802  L 209.084183 130.158802  L 209.084183 126.9316  L 213.240137 126.9316  L 213.240137 123.704398  L 215.709104 123.704398  L 215.709104 120.477197  L 216.937781 120.477197  L 216.937781 117.249995  L 217.446411 117.249995  L 217.446411 114.022793  L 217.698596 114.022793  L 217.698596 110.795592  L 225.130911 110.795592  L 225.130911 107.56839  L 236.341212 107.56839  L 236.341212 104.341188  L 243.072224 104.341188  L 243.072224 101.113987  L 244.125386 101.113987  L 244.125386 97.886785  L 244.762905 97.886785  L 244.762905 94.659583  L 245.380134 94.659583  L 245.380134 91.432382  L 246.476641 91.432382  L 246.476641 91.432382  " clip-path="url(#wait_clusters-p97a93f4534)" fill="none" stroke="#17365d" stroke-width="1.5" stroke-linecap="square" />
+   </g>
+   <g id="wait_clusters-LineCollection_2">
+    <path d="M 176.373929 155.008254  L 176.373929 149.522012  " clip-path="url(#wait_clusters-p97a93f4534)" fill="none" stroke="#8e2a3f" />
+    <path d="M 191.896455 155.008254  L 191.896455 149.522012  " clip-path="url(#wait_clusters-p97a93f4534)" fill="none" stroke="#8e2a3f" />
+    <path d="M 199.922019 155.008254  L 199.922019 149.522012  " clip-path="url(#wait_clusters-p97a93f4534)" fill="none" stroke="#8e2a3f" />
+    <path d="M 202.466525 155.008254  L 202.466525 149.522012  " clip-path="url(#wait_clusters-p97a93f4534)" fill="none" stroke="#8e2a3f" />
+    <path d="M 208.104124 155.008254  L 208.104124 149.522012  " clip-path="url(#wait_clusters-p97a93f4534)" fill="none" stroke="#8e2a3f" />
+    <path d="M 209.084183 155.008254  L 209.084183 149.522012  " clip-path="url(#wait_clusters-p97a93f4534)" fill="none" stroke="#8e2a3f" />
+    <path d="M 213.240137 155.008254  L 213.240137 149.522012  " clip-path="url(#wait_clusters-p97a93f4534)" fill="none" stroke="#8e2a3f" />
+    <path d="M 215.709104 155.008254  L 215.709104 149.522012  " clip-path="url(#wait_clusters-p97a93f4534)" fill="none" stroke="#8e2a3f" />
+    <path d="M 216.937781 155.008254  L 216.937781 149.522012  " clip-path="url(#wait_clusters-p97a93f4534)" fill="none" stroke="#8e2a3f" />
+    <path d="M 217.446411 155.008254  L 217.446411 149.522012  " clip-path="url(#wait_clusters-p97a93f4534)" fill="none" stroke="#8e2a3f" />
+    <path d="M 217.698596 155.008254  L 217.698596 149.522012  " clip-path="url(#wait_clusters-p97a93f4534)" fill="none" stroke="#8e2a3f" />
+    <path d="M 225.130911 155.008254  L 225.130911 149.522012  " clip-path="url(#wait_clusters-p97a93f4534)" fill="none" stroke="#8e2a3f" />
+    <path d="M 236.341212 155.008254  L 236.341212 149.522012  " clip-path="url(#wait_clusters-p97a93f4534)" fill="none" stroke="#8e2a3f" />
+    <path d="M 243.072224 155.008254  L 243.072224 149.522012  " clip-path="url(#wait_clusters-p97a93f4534)" fill="none" stroke="#8e2a3f" />
+    <path d="M 244.125386 155.008254  L 244.125386 149.522012  " clip-path="url(#wait_clusters-p97a93f4534)" fill="none" stroke="#8e2a3f" />
+    <path d="M 244.762905 155.008254  L 244.762905 149.522012  " clip-path="url(#wait_clusters-p97a93f4534)" fill="none" stroke="#8e2a3f" />
+    <path d="M 245.380134 155.008254  L 245.380134 149.522012  " clip-path="url(#wait_clusters-p97a93f4534)" fill="none" stroke="#8e2a3f" />
+   </g>
+   <g id="wait_clusters-patch_6">
+    <path d="M 170.654219 156.299135  L 170.654219 68.84197  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="wait_clusters-patch_7">
+    <path d="M 170.654219 156.299135  L 293.865654 156.299135  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="wait_clusters-text_13">
+    <g transform="translate(170.654219 63.84197) scale(0.11 -0.11)" fill="#17365d">
+     <use xlink:href="#wait_clusters-LinLibertineO-31" />
+     <use xlink:href="#wait_clusters-LinLibertineO-35" transform="translate(46.499985 0)" />
+     <use xlink:href="#wait_clusters-LinLibertineO-35" transform="translate(92.999969 0)" />
+     <use xlink:href="#wait_clusters-LinLibertineO-20" transform="translate(139.499954 0)" />
+     <use xlink:href="#wait_clusters-LinLibertineO-73" transform="translate(164.499939 0)" />
+    </g>
+   </g>
+   <g id="wait_clusters-line2d_18">
+    <g clip-path="url(#wait_clusters-p97a93f4534)">
+     <use xlink:href="#wait_clusters-m1952372486" x="246.476641" y="91.432382" fill="#ffffff" stroke="#17365d" stroke-width="1.05" />
+    </g>
+   </g>
+  </g>
+  <g id="wait_clusters-axes_3">
+   <g id="wait_clusters-patch_8">
+    <path d="M 307.147109 156.299135  L 430.358545 156.299135  L 430.358545 68.84197  L 307.147109 68.84197  L 307.147109 156.299135  z " fill="none" />
+   </g>
+   <g id="wait_clusters-matplotlib.axis_5">
+    <g id="wait_clusters-xtick_7">
+     <g id="wait_clusters-line2d_19">
+      <g>
+       <use xlink:href="#wait_clusters-mde984eda27" x="309.51656" y="156.299135" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="wait_clusters-text_14">
+      <g transform="translate(307.28406 169.429838) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#wait_clusters-LinLibertineO-30" />
+      </g>
+     </g>
+    </g>
+    <g id="wait_clusters-xtick_8">
+     <g id="wait_clusters-line2d_20">
+      <g>
+       <use xlink:href="#wait_clusters-mde984eda27" x="368.752827" y="156.299135" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="wait_clusters-text_15">
+      <g transform="translate(362.102827 169.429838) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#wait_clusters-LinLibertineO-31" transform="translate(0 0.90625)" />
+       <use xlink:href="#wait_clusters-LinLibertineO-32" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#wait_clusters-LinLibertineO-35" transform="translate(92.999969 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="wait_clusters-xtick_9">
+     <g id="wait_clusters-line2d_21">
+      <g>
+       <use xlink:href="#wait_clusters-mde984eda27" x="427.989094" y="156.299135" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="wait_clusters-text_16">
+      <g transform="translate(421.339094 169.429838) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#wait_clusters-LinLibertineO-32" transform="translate(0 0.90625)" />
+       <use xlink:href="#wait_clusters-LinLibertineO-35" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#wait_clusters-LinLibertineO-30" transform="translate(92.999969 0.90625)" />
+      </g>
+     </g>
+    </g>
+   </g>
+   <g id="wait_clusters-matplotlib.axis_6">
+    <g id="wait_clusters-ytick_7">
+     <g id="wait_clusters-line2d_22">
+      <g>
+       <use xlink:href="#wait_clusters-mb9e8cd3398" x="307.147109" y="146.29481" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+    </g>
+    <g id="wait_clusters-ytick_8">
+     <g id="wait_clusters-line2d_23">
+      <g>
+       <use xlink:href="#wait_clusters-mb9e8cd3398" x="307.147109" y="114.022793" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+    </g>
+    <g id="wait_clusters-ytick_9">
+     <g id="wait_clusters-line2d_24">
+      <g>
+       <use xlink:href="#wait_clusters-mb9e8cd3398" x="307.147109" y="81.750777" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+    </g>
+   </g>
+   <g id="wait_clusters-FillBetweenPolyCollection_3">
+    <defs>
+     <path id="wait_clusters-m0e47f2a87d" d="M 309.51656 -44.18495  L 309.51656 -44.18495  L 312.866819 -44.18495  L 312.866819 -47.412152  L 328.389345 -47.412152  L 328.389345 -50.639353  L 336.41491 -50.639353  L 336.41491 -53.866555  L 338.959416 -53.866555  L 338.959416 -57.093757  L 344.597015 -57.093757  L 344.597015 -60.320958  L 345.577073 -60.320958  L 345.577073 -63.54816  L 349.733027 -63.54816  L 349.733027 -66.775362  L 352.201995 -66.775362  L 352.201995 -70.002563  L 353.430672 -70.002563  L 353.430672 -73.229765  L 353.939302 -73.229765  L 353.939302 -76.456967  L 354.191486 -76.456967  L 354.191486 -79.684168  L 361.623801 -79.684168  L 361.623801 -82.91137  L 372.834103 -82.91137  L 372.834103 -86.138572  L 379.565115 -86.138572  L 379.565115 -89.365773  L 380.618276 -89.365773  L 380.618276 -92.592975  L 381.255795 -92.592975  L 381.255795 -95.820177  L 381.873024 -95.820177  L 381.873024 -99.047378  L 398.347803 -99.047378  L 398.347803 -102.27458  L 399.123331 -102.27458  L 399.123331 -105.501782  L 400.674235 -105.501782  L 400.674235 -108.728983  L 401.046023 -108.728983  L 401.046023 -111.956185  L 409.808726 -111.956185  L 409.808726 -115.183387  L 427.989094 -115.183387  L 427.989094 -115.183387  L 427.989094 -44.18495  L 427.989094 -44.18495  L 427.989094 -44.18495  L 409.808726 -44.18495  L 409.808726 -44.18495  L 401.046023 -44.18495  L 401.046023 -44.18495  L 400.674235 -44.18495  L 400.674235 -44.18495  L 399.123331 -44.18495  L 399.123331 -44.18495  L 398.347803 -44.18495  L 398.347803 -44.18495  L 381.873024 -44.18495  L 381.873024 -44.18495  L 381.255795 -44.18495  L 381.255795 -44.18495  L 380.618276 -44.18495  L 380.618276 -44.18495  L 379.565115 -44.18495  L 379.565115 -44.18495  L 372.834103 -44.18495  L 372.834103 -44.18495  L 361.623801 -44.18495  L 361.623801 -44.18495  L 354.191486 -44.18495  L 354.191486 -44.18495  L 353.939302 -44.18495  L 353.939302 -44.18495  L 353.430672 -44.18495  L 353.430672 -44.18495  L 352.201995 -44.18495  L 352.201995 -44.18495  L 349.733027 -44.18495  L 349.733027 -44.18495  L 345.577073 -44.18495  L 345.577073 -44.18495  L 344.597015 -44.18495  L 344.597015 -44.18495  L 338.959416 -44.18495  L 338.959416 -44.18495  L 336.41491 -44.18495  L 336.41491 -44.18495  L 328.389345 -44.18495  L 328.389345 -44.18495  L 312.866819 -44.18495  L 312.866819 -44.18495  L 309.51656 -44.18495  z " stroke-opacity="0.09" />
+    </defs>
+    <g clip-path="url(#wait_clusters-p30d4c22111)">
+     <use xlink:href="#wait_clusters-m0e47f2a87d" x="0" y="190.47976" fill="#007f86" fill-opacity="0.09" stroke="#007f86" stroke-opacity="0.09" />
+    </g>
+   </g>
+   <g id="wait_clusters-line2d_25">
+    <path d="M 427.989094 156.299135  L 427.989094 68.84197  " clip-path="url(#wait_clusters-p30d4c22111)" fill="none" stroke-dasharray="5,1.5,1.5,1.5" stroke-dashoffset="0" stroke="#b66a19" />
+   </g>
+   <g id="wait_clusters-line2d_26">
+    <path d="M 309.51656 146.29481  L 312.866819 146.29481  L 312.866819 143.067608  L 328.389345 143.067608  L 328.389345 139.840407  L 336.41491 139.840407  L 336.41491 136.613205  L 338.959416 136.613205  L 338.959416 133.386003  L 344.597015 133.386003  L 344.597015 130.158802  L 345.577073 130.158802  L 345.577073 126.9316  L 349.733027 126.9316  L 349.733027 123.704398  L 352.201995 123.704398  L 352.201995 120.477197  L 353.430672 120.477197  L 353.430672 117.249995  L 353.939302 117.249995  L 353.939302 114.022793  L 354.191486 114.022793  L 354.191486 110.795592  L 361.623801 110.795592  L 361.623801 107.56839  L 372.834103 107.56839  L 372.834103 104.341188  L 379.565115 104.341188  L 379.565115 101.113987  L 380.618276 101.113987  L 380.618276 97.886785  L 381.255795 97.886785  L 381.255795 94.659583  L 381.873024 94.659583  L 381.873024 91.432382  L 398.347803 91.432382  L 398.347803 88.20518  L 399.123331 88.20518  L 399.123331 84.977978  L 400.674235 84.977978  L 400.674235 81.750777  L 401.046023 81.750777  L 401.046023 78.523575  L 409.808726 78.523575  L 409.808726 75.296373  L 427.989094 75.296373  L 427.989094 75.296373  " clip-path="url(#wait_clusters-p30d4c22111)" fill="none" stroke="#17365d" stroke-width="1.5" stroke-linecap="square" />
+   </g>
+   <g id="wait_clusters-LineCollection_3">
+    <path d="M 312.866819 155.008254  L 312.866819 149.522012  " clip-path="url(#wait_clusters-p30d4c22111)" fill="none" stroke="#8e2a3f" />
+    <path d="M 328.389345 155.008254  L 328.389345 149.522012  " clip-path="url(#wait_clusters-p30d4c22111)" fill="none" stroke="#8e2a3f" />
+    <path d="M 336.41491 155.008254  L 336.41491 149.522012  " clip-path="url(#wait_clusters-p30d4c22111)" fill="none" stroke="#8e2a3f" />
+    <path d="M 338.959416 155.008254  L 338.959416 149.522012  " clip-path="url(#wait_clusters-p30d4c22111)" fill="none" stroke="#8e2a3f" />
+    <path d="M 344.597015 155.008254  L 344.597015 149.522012  " clip-path="url(#wait_clusters-p30d4c22111)" fill="none" stroke="#8e2a3f" />
+    <path d="M 345.577073 155.008254  L 345.577073 149.522012  " clip-path="url(#wait_clusters-p30d4c22111)" fill="none" stroke="#8e2a3f" />
+    <path d="M 349.733027 155.008254  L 349.733027 149.522012  " clip-path="url(#wait_clusters-p30d4c22111)" fill="none" stroke="#8e2a3f" />
+    <path d="M 352.201995 155.008254  L 352.201995 149.522012  " clip-path="url(#wait_clusters-p30d4c22111)" fill="none" stroke="#8e2a3f" />
+    <path d="M 353.430672 155.008254  L 353.430672 149.522012  " clip-path="url(#wait_clusters-p30d4c22111)" fill="none" stroke="#8e2a3f" />
+    <path d="M 353.939302 155.008254  L 353.939302 149.522012  " clip-path="url(#wait_clusters-p30d4c22111)" fill="none" stroke="#8e2a3f" />
+    <path d="M 354.191486 155.008254  L 354.191486 149.522012  " clip-path="url(#wait_clusters-p30d4c22111)" fill="none" stroke="#8e2a3f" />
+    <path d="M 361.623801 155.008254  L 361.623801 149.522012  " clip-path="url(#wait_clusters-p30d4c22111)" fill="none" stroke="#8e2a3f" />
+    <path d="M 372.834103 155.008254  L 372.834103 149.522012  " clip-path="url(#wait_clusters-p30d4c22111)" fill="none" stroke="#8e2a3f" />
+    <path d="M 379.565115 155.008254  L 379.565115 149.522012  " clip-path="url(#wait_clusters-p30d4c22111)" fill="none" stroke="#8e2a3f" />
+    <path d="M 380.618276 155.008254  L 380.618276 149.522012  " clip-path="url(#wait_clusters-p30d4c22111)" fill="none" stroke="#8e2a3f" />
+    <path d="M 381.255795 155.008254  L 381.255795 149.522012  " clip-path="url(#wait_clusters-p30d4c22111)" fill="none" stroke="#8e2a3f" />
+    <path d="M 381.873024 155.008254  L 381.873024 149.522012  " clip-path="url(#wait_clusters-p30d4c22111)" fill="none" stroke="#8e2a3f" />
+    <path d="M 398.347803 155.008254  L 398.347803 149.522012  " clip-path="url(#wait_clusters-p30d4c22111)" fill="none" stroke="#8e2a3f" />
+    <path d="M 399.123331 155.008254  L 399.123331 149.522012  " clip-path="url(#wait_clusters-p30d4c22111)" fill="none" stroke="#8e2a3f" />
+    <path d="M 400.674235 155.008254  L 400.674235 149.522012  " clip-path="url(#wait_clusters-p30d4c22111)" fill="none" stroke="#8e2a3f" />
+    <path d="M 401.046023 155.008254  L 401.046023 149.522012  " clip-path="url(#wait_clusters-p30d4c22111)" fill="none" stroke="#8e2a3f" />
+    <path d="M 409.808726 155.008254  L 409.808726 149.522012  " clip-path="url(#wait_clusters-p30d4c22111)" fill="none" stroke="#8e2a3f" />
+   </g>
+   <g id="wait_clusters-patch_9">
+    <path d="M 307.147109 156.299135  L 307.147109 68.84197  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="wait_clusters-patch_10">
+    <path d="M 307.147109 156.299135  L 430.358545 156.299135  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="wait_clusters-text_17">
+    <g transform="translate(307.147109 63.84197) scale(0.11 -0.11)" fill="#17365d">
+     <use xlink:href="#wait_clusters-LinLibertineO-32" />
+     <use xlink:href="#wait_clusters-LinLibertineO-35" transform="translate(46.499985 0)" />
+     <use xlink:href="#wait_clusters-LinLibertineO-30" transform="translate(92.999969 0)" />
+     <use xlink:href="#wait_clusters-LinLibertineO-20" transform="translate(139.499954 0)" />
+     <use xlink:href="#wait_clusters-LinLibertineO-73" transform="translate(164.499939 0)" />
+    </g>
+   </g>
+   <g id="wait_clusters-line2d_27">
+    <g clip-path="url(#wait_clusters-p30d4c22111)">
+     <use xlink:href="#wait_clusters-m1952372486" x="427.989094" y="75.296373" fill="#ffffff" stroke="#17365d" stroke-width="1.05" />
+    </g>
+   </g>
+  </g>
+  <g id="wait_clusters-legend_1">
+   <g id="wait_clusters-line2d_28">
+    <path d="M 22.325 25.65  L 30.4 25.65  L 38.475 25.65  " fill="none" stroke="#17365d" stroke-width="1.3" stroke-linecap="square" />
+    <defs>
+     <path id="wait_clusters-m0a9ae4051e" d="M 0 2  C 0.530406 2 1.03916 1.789267 1.414214 1.414214  C 1.789267 1.03916 2 0.530406 2 0  C 2 -0.530406 1.789267 -1.03916 1.414214 -1.414214  C 1.03916 -1.789267 0.530406 -2 0 -2  C -0.530406 -2 -1.03916 -1.789267 -1.414214 -1.414214  C -1.789267 -1.03916 -2 -0.530406 -2 0  C -2 0.530406 -1.789267 1.03916 -1.414214 1.414214  C -1.03916 1.789267 -0.530406 2 0 2  z " stroke-width="0.9" />
+    </defs>
+    <g>
+     <use xlink:href="#wait_clusters-m0a9ae4051e" x="30.4" y="25.65" fill="#ffffff" stroke="#17365d" stroke-width="0.9" />
+    </g>
+   </g>
+   <g id="wait_clusters-text_18">
+    <g transform="translate(43.225 28.975) scale(0.095 -0.095)" fill="#1c1c1c">
+     <defs>
+      <path id="wait_clusters-LinLibertineO-43" d="M 2285 -64  C 2906 -64 3475 230 3910 800  C 3878 858 3834 896 3763 896  C 3309 397 2874 198 2278 198  C 1414 198 819 1171 819 2106  C 819 2656 960 3117 1197 3405  C 1517 3795 1888 3974 2221 3974  C 3104 3974 3456 3450 3622 2899  C 3699 2874 3757 2893 3834 2931  C 3802 3264 3757 3571 3693 3923  C 3366 3955 3078 4211 2291 4211  C 1747 4211 1293 4013 915 3667  C 486 3277 237 2650 237 1984  C 237 870 909 -64 2285 -64  z " transform="scale(0.015625)" />
+      <path id="wait_clusters-LinLibertineO-6f" d="M 262 1312  C 262 659 698 -64 1606 -64  C 2016 -64 2323 77 2541 294  C 2829 570 2963 973 2963 1370  C 2963 2035 2598 2810 1619 2810  C 1197 2810 845 2637 614 2362  C 384 2086 262 1715 262 1312  z M 1523 2586  C 2074 2586 2413 2086 2413 1165  C 2413 358 1997 160 1696 160  C 1030 160 813 966 813 1459  C 813 2016 947 2586 1523 2586  z " transform="scale(0.015625)" />
+     </defs>
+     <use xlink:href="#wait_clusters-LinLibertineO-43" />
+     <use xlink:href="#wait_clusters-LinLibertineO-6f" transform="translate(64.599991 0)" />
+     <use xlink:href="#wait_clusters-LinLibertineO-75" transform="translate(114.999985 0)" />
+     <use xlink:href="#wait_clusters-LinLibertineO-6e" transform="translate(168.099976 0)" />
+     <use xlink:href="#wait_clusters-LinLibertineO-74" transform="translate(222.299973 0)" />
+    </g>
+   </g>
+   <g id="wait_clusters-line2d_29">
+    <defs>
+     <path id="wait_clusters-me4e946d032" d="M 0 4.5  L 0 -4.5  " stroke-width="0.9" />
+    </defs>
+    <g>
+     <use xlink:href="#wait_clusters-me4e946d032" x="84.919609" y="25.65" fill="#8e2a3f" stroke="#8e2a3f" stroke-width="0.9" />
+    </g>
+   </g>
+   <g id="wait_clusters-text_19">
+    <g transform="translate(97.744609 28.975) scale(0.095 -0.095)" fill="#1c1c1c">
+     <defs>
+      <path id="wait_clusters-LinLibertineO-41" d="M 1683 1811  C 1542 1811 1498 1830 1517 1894  L 2176 3552  L 2214 3552  L 2816 1811  L 1683 1811  z M 992 506  L 1344 1434  C 1376 1517 1414 1542 1568 1542  L 2918 1542  L 3290 461  C 3360 237 3117 218 2816 198  C 2778 160 2778 26 2816 -13  C 3053 -6 3405 0 3654 0  C 3917 0 4160 -6 4384 -13  C 4422 26 4422 160 4384 198  C 4134 218 3917 237 3808 550  L 2490 4211  C 2394 4154 2221 4083 2138 4083  L 685 653  C 518 256 320 218 45 198  C 6 160 6 26 45 -13  C 211 -6 416 0 614 0  C 877 0 1197 -6 1434 -13  C 1472 26 1472 160 1434 198  C 1190 211 890 237 992 506  z " transform="scale(0.015625)" />
+      <path id="wait_clusters-LinLibertineO-76" d="M 2080 2547  C 2426 2522 2458 2438 2323 2118  L 1811 864  C 1702 608 1670 614 1574 883  L 1107 2118  C 998 2426 966 2502 1312 2547  C 1350 2586 1350 2720 1312 2758  C 1101 2752 877 2746 666 2746  C 454 2746 262 2752 70 2758  C 32 2720 32 2586 70 2547  C 410 2502 454 2400 582 2080  L 1402 58  C 1440 -38 1478 -77 1562 -77  C 1626 -77 1664 -38 1715 70  L 2566 2074  C 2688 2349 2758 2515 3117 2547  C 3155 2586 3155 2720 3117 2758  C 2989 2752 2835 2746 2669 2746  C 2458 2746 2240 2752 2080 2758  C 2042 2720 2042 2586 2080 2547  z " transform="scale(0.015625)" />
+      <path id="wait_clusters-LinLibertineO-61" d="M 1875 1491  L 1875 646  C 1875 563 1837 518 1786 480  C 1619 346 1402 198 1222 198  C 902 198 762 454 762 653  C 762 941 896 1235 1370 1357  L 1875 1491  z M 1875 307  C 1914 109 1978 -64 2304 -64  C 2547 -64 2778 45 2912 173  C 2899 250 2874 301 2803 346  C 2752 301 2643 243 2566 243  C 2381 243 2374 493 2374 787  L 2374 1728  C 2374 2637 1875 2810 1408 2810  C 883 2810 352 2464 352 2099  C 352 1946 429 1869 576 1869  C 762 1869 877 2003 877 2086  C 877 2131 870 2176 858 2202  C 851 2221 845 2259 845 2330  C 845 2528 1114 2598 1357 2598  C 1574 2598 1875 2490 1875 1766  C 1875 1722 1856 1696 1837 1690  L 1286 1555  C 672 1402 230 1062 230 627  C 230 102 589 -64 1037 -64  C 1254 -64 1453 -13 1734 205  L 1862 307  L 1875 307  z " transform="scale(0.015625)" />
+      <path id="wait_clusters-LinLibertineO-6c" d="M 608 781  C 608 250 538 218 147 198  C 109 160 109 26 147 -13  C 371 -6 608 0 864 0  C 1120 0 1363 -6 1574 -13  C 1613 26 1613 160 1574 198  C 1184 218 1114 250 1114 781  L 1114 3731  C 1114 4147 1139 4403 1139 4403  C 1139 4448 1114 4467 1056 4467  C 896 4403 416 4314 160 4294  C 147 4243 160 4141 198 4102  C 570 4077 608 4058 608 3578  L 608 781  z " transform="scale(0.015625)" />
+     </defs>
+     <use xlink:href="#wait_clusters-LinLibertineO-41" />
+     <use xlink:href="#wait_clusters-LinLibertineO-72" transform="translate(69.499985 0)" />
+     <use xlink:href="#wait_clusters-LinLibertineO-72" transform="translate(106.699982 0)" />
+     <use xlink:href="#wait_clusters-LinLibertineO-69" transform="translate(143.899979 0)" />
+     <use xlink:href="#wait_clusters-LinLibertineO-76" transform="translate(170.999969 0)" />
+     <use xlink:href="#wait_clusters-LinLibertineO-61" transform="translate(220.699966 0)" />
+     <use xlink:href="#wait_clusters-LinLibertineO-6c" transform="translate(266.399963 0)" />
+     <use xlink:href="#wait_clusters-LinLibertineO-73" transform="translate(292.799957 0)" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="wait_clusters-pe412135f2d">
+   <rect x="34.161328" y="68.84197" width="123.211436" height="87.457165" />
+  </clipPath>
+  <clipPath id="wait_clusters-p97a93f4534">
+   <rect x="170.654219" y="68.84197" width="123.211436" height="87.457165" />
+  </clipPath>
+  <clipPath id="wait_clusters-p30d4c22111">
+   <rect x="307.147109" y="68.84197" width="123.211436" height="87.457165" />
+  </clipPath>
+ </defs>
+</svg>
