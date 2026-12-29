@@ -1,0 +1,12 @@
+# Dr. Denys Dutykh (WaterWaveLab, https://waterwavelab.org)
+
+Manifest.toml
+Manifest-v*.toml
+LocalPreferences.toml
+*.jl.cov
+*.jl.*.cov
+*.jl.mem
+*.info
+/docs/build/
+.DS_Store
+Thumbs.db

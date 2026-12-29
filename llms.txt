@@ -1,0 +1,40 @@
+<!-- Dr. Denys Dutykh (WaterWaveLab, https://waterwavelab.org) -->
+
+# WaveTurbulence.jl
+
+> Ask a wave record or a wave field how it fluctuates. Find high waves and the waits between them, compare any statistic with linear random seas of the same spectrum, measure spectra, exponents and a wandering variance with their errors, and add up fluxes along the spectrum.
+
+Use Julia 1.10 or later with WaveTurbulence in the active environment. Give a record as a vector of real numbers without gaps and the sampling step as `dt`.
+
+```julia
+using WaveTurbulence
+x = gaussian_signal(ω -> 4exp(-50(ω - 1)^2), 4096; dt=0.5)
+s = spectrum(x; dt=0.5)
+power = (sum(s.density) - s.density[end]/2)*s.frequencies[1]
+@assert abs(power - 1) < 0.5
+w = waiting_times(x, 1; dt=0.5)
+@assert w.duration == 0.5*4095
+```
+
+Frequencies `ω` and wavenumbers `k` are angular. Densities of real records are one-sided. Give the final frequency half weight for even segment lengths, as above. The integral estimates the variance from centred, tapered segments. Answers are named tuples or small structures with the fields that the help of each function describes.
+
+A small `p` of `comparison_rank` speaks against the kind of surrogate that was drawn. With the default `:phases` this is a linear Gaussian sea with the spectrum of the record. Cut the record with `matched_ends` first when its two ends differ.
+
+Use `variance_time` to choose a window for measuring the variance and `variance_memory` to estimate its persistence. Use `waiting_times` for group starts. The unfinished wait runs from the last start to the end of observation.
+
+## Documentation
+
+- [Gauge tutorial with checks](docs/examples/gauge.jl)
+- [Direction and sampling tutorial with checks](docs/examples/travel.jl)
+- [Surrogate and endpoint-matching tutorial](docs/examples/tut_surrogates.jl)
+- [Waiting-time law selection tutorial](docs/examples/tut_laws.jl)
+- [Roughness, intermittency, and wandering variance tutorial](docs/examples/tut_intermittency.jl)
+- [Dual wave-turbulence cascades tutorial](docs/examples/tut_cascades.jl)
+- [Phase locking, bound waves, and timescales tutorial](docs/examples/tut_coupling.jl)
+- [Two-dimensional spectra and wave-turbulence benchmarks tutorial](docs/examples/tut_spatial2d.jl)
+- [Random phases, multifractality, and wavelet bursts tutorial](docs/examples/tut_rpa.jl)
+- [Free decay, cascade fronts, and wave clustering tutorial](docs/examples/tut_nonstationary.jl)
+- [Questions and examples](README.md)
+- [Conventions, choices and tests](AGENTS.md)
+- [Measurements behind the defaults](docs/README.md)
+- [Public functions](src/WaveTurbulence.jl)

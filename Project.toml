@@ -1,0 +1,20 @@
+# Dr. Denys Dutykh (WaterWaveLab, https://waterwavelab.org)
+
+name = "WaveTurbulence"
+uuid = "91250859-2822-40df-b84d-97bc48161d2b"
+authors = ["Dr. Denys Dutykh <contact@waterwavelab.org>"]
+version = "0.1.0"
+license = "AGPL-3.0-only"
+
+[deps]
+FFTW = "7a1cc6ca-52ef-59f5-83cd-3a7055c09341"
+LinearAlgebra = "37e2e46d-f89d-539d-b4ee-838fcccc9c8e"
+Random = "9a3f8284-a2c9-5f02-9a11-845980a1fd5c"
+SpecialFunctions = "276daf66-3868-5448-9aa4-cd146d93841b"
+
+[compat]
+FFTW = "1.10"
+LinearAlgebra = "1.10"
+Random = "1.10"
+SpecialFunctions = "2.4"
+julia = "1.10"

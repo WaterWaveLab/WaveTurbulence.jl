@@ -1,0 +1,20 @@
+# Dr. Denys Dutykh (WaterWaveLab, https://waterwavelab.org)
+points,method,spread,error,coverage
+spectrum of 4096 samples in segments of 4096,likelihood,0.0585,0.0584,0.937
+spectrum of 4096 samples in segments of 4096,logarithms,0.0704,0.0703,0.96
+spectrum of 4096 samples in segments of 1024,likelihood,0.0458,0.0458,0.919
+spectrum of 4096 samples in segments of 1024,logarithms,0.0471,0.047,0.918
+spectrum of 16384 samples in segments of 512,likelihood,0.0202,0.0202,0.95
+spectrum of 16384 samples in segments of 512,logarithms,0.0202,0.0202,0.947
+6 points with 2 degrees of freedom,likelihood,0.776,0.779,0.829
+6 points with 2 degrees of freedom,logarithms,0.842,0.842,0.871
+6 points with 20 degrees of freedom,likelihood,0.213,0.213,0.871
+6 points with 20 degrees of freedom,logarithms,0.216,0.216,0.874
+20 points with 2 degrees of freedom,likelihood,0.3,0.301,0.9
+20 points with 2 degrees of freedom,logarithms,0.357,0.357,0.944
+20 points with 20 degrees of freedom,likelihood,0.089,0.089,0.943
+20 points with 20 degrees of freedom,logarithms,0.0913,0.0913,0.942
+200 points with 2 degrees of freedom,likelihood,0.0747,0.0749,0.952
+200 points with 2 degrees of freedom,logarithms,0.095,0.095,0.951
+200 points with 20 degrees of freedom,likelihood,0.0236,0.0236,0.948
+200 points with 20 degrees of freedom,logarithms,0.0243,0.0243,0.949

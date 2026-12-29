@@ -1,0 +1,616 @@
+{
+  "surrogates": [
+    [
+      "x",
+      "Surface elevation for a dimensional gauge",
+      "m"
+    ],
+    [
+      "N",
+      "Number of samples",
+      "1"
+    ],
+    [
+      "Δt",
+      "Time between samples",
+      "s"
+    ],
+    [
+      "ω",
+      "Angular frequency",
+      "rad/s"
+    ],
+    [
+      "G",
+      "One-sided elevation density",
+      "m² s/rad"
+    ],
+    [
+      "M",
+      "Number of records including the original",
+      "1"
+    ],
+    [
+      "p",
+      "Tail probability",
+      "1"
+    ]
+  ],
+  "waits": [
+    [
+      "u",
+      "Threshold elevation",
+      "m"
+    ],
+    [
+      "t_j",
+      "Time of the first event in group j",
+      "s"
+    ],
+    [
+      "w_j",
+      "Time between successive group starts",
+      "s"
+    ],
+    [
+      "n_j",
+      "Number at risk at a completed duration",
+      "1"
+    ],
+    [
+      "d_j",
+      "Number ending at that duration",
+      "1"
+    ],
+    [
+      "S",
+      "Probability of exceeding a duration",
+      "1"
+    ]
+  ],
+  "laws": [
+    [
+      "t",
+      "Duration",
+      "s"
+    ],
+    [
+      "a",
+      "Lower cutoff",
+      "s"
+    ],
+    [
+      "b",
+      "Upper cutoff",
+      "s"
+    ],
+    [
+      "τ",
+      "Time scale",
+      "s"
+    ],
+    [
+      "β",
+      "Rate parameter",
+      "1/s"
+    ],
+    [
+      "c",
+      "Shape parameter for stretched or Weibull law",
+      "1"
+    ],
+    [
+      "γ",
+      "Power in the denominator of a density",
+      "1"
+    ],
+    [
+      "q",
+      "Shape parameter for the q-exponential",
+      "1"
+    ],
+    [
+      "f",
+      "Normalised density",
+      "1/s"
+    ],
+    [
+      "S",
+      "Survival probability",
+      "1"
+    ],
+    [
+      "G",
+      "Log likelihood gain",
+      "1"
+    ]
+  ],
+  "cascades": [
+    [
+      "k",
+      "Signed angular wavenumber",
+      "rad/m"
+    ],
+    [
+      "κ",
+      "Wavenumber modulus",
+      "rad/m"
+    ],
+    [
+      "ω",
+      "Angular frequency",
+      "rad/s"
+    ],
+    [
+      "T_k",
+      "Gain of action in mode k per second",
+      "action/s"
+    ],
+    [
+      "Q",
+      "Action flux",
+      "action/s"
+    ],
+    [
+      "P",
+      "Quadratic energy flux",
+      "energy/s"
+    ],
+    [
+      "α",
+      "Exponent of dispersion",
+      "1"
+    ],
+    [
+      "β",
+      "Interaction parameter in the library",
+      "1"
+    ],
+    [
+      "γ",
+      "Negative exponent in the frequency variable",
+      "1"
+    ]
+  ],
+  "variance": [
+    [
+      "g",
+      "Centred Gaussian carrier of variance one",
+      "1"
+    ],
+    [
+      "σ",
+      "Local standard deviation of elevation",
+      "m"
+    ],
+    [
+      "λ",
+      "Standard deviation of log scale",
+      "1"
+    ],
+    [
+      "ρ",
+      "Correlation of the carrier",
+      "1"
+    ],
+    [
+      "s",
+      "Mean sign product",
+      "1"
+    ],
+    [
+      "w",
+      "Window width in samples",
+      "1"
+    ],
+    [
+      "L",
+      "Duration of one block in samples",
+      "1"
+    ],
+    [
+      "V",
+      "Variance of the logarithm of the variance",
+      "1"
+    ],
+    [
+      "κ",
+      "Local kurtosis",
+      "1"
+    ],
+    [
+      "β",
+      "Local precision for elevation",
+      "1/m²"
+    ]
+  ],
+  "spectra": [
+    [
+      "Δt",
+      "Sampling interval",
+      "s"
+    ],
+    [
+      "m",
+      "Segment length in samples",
+      "1"
+    ],
+    [
+      "K",
+      "Number of segments",
+      "1"
+    ],
+    [
+      "w",
+      "Taper",
+      "1"
+    ],
+    [
+      "W",
+      "Sum of squared taper weights",
+      "1"
+    ],
+    [
+      "ω",
+      "Angular frequency",
+      "rad/s"
+    ],
+    [
+      "k",
+      "Signed angular wavenumber",
+      "rad/m"
+    ],
+    [
+      "G",
+      "One-sided elevation density",
+      "m² s/rad"
+    ],
+    [
+      "F",
+      "Relative variance of the spectral estimate",
+      "1"
+    ],
+    [
+      "ν",
+      "Equivalent degrees of freedom",
+      "1"
+    ],
+    [
+      "q",
+      "Effective fraction of independent frequencies",
+      "1"
+    ]
+  ],
+  "slopes": [
+    [
+      "x",
+      "Positive angular frequency in the example",
+      "rad/s"
+    ],
+    [
+      "y",
+      "Spectral density",
+      "m² s/rad"
+    ],
+    [
+      "ℓ",
+      "Centred logarithm of frequency",
+      "1"
+    ],
+    [
+      "a",
+      "Log density at the geometric centre in fixed units",
+      "1"
+    ],
+    [
+      "b",
+      "Power of frequency",
+      "1"
+    ],
+    [
+      "ν",
+      "Common degrees of freedom",
+      "1"
+    ],
+    [
+      "s",
+      "Residual scatter",
+      "1"
+    ],
+    [
+      "q",
+      "Effective fraction of independent points",
+      "1"
+    ]
+  ],
+  "scales": [
+    [
+      "H",
+      "Hurst exponent of the path",
+      "1"
+    ],
+    [
+      "ℓ",
+      "Lag in samples",
+      "1"
+    ],
+    [
+      "p",
+      "Order of the absolute moment",
+      "1"
+    ],
+    [
+      "S_p",
+      "Structure function for a path in metres",
+      "mᵖ"
+    ],
+    [
+      "ζ_p",
+      "Power of lag in the structure function",
+      "1"
+    ],
+    [
+      "s",
+      "Width of a window in samples",
+      "1"
+    ],
+    [
+      "m",
+      "Polynomial degree",
+      "1"
+    ],
+    [
+      "F_m",
+      "Detrended fluctuation for increments in metres",
+      "m"
+    ],
+    [
+      "B",
+      "Number of parts for the error estimate",
+      "1"
+    ]
+  ],
+  "coupling": [
+    [
+      "X_j",
+      "Normalised Fourier coefficient of segment or snapshot j",
+      "m"
+    ],
+    [
+      "b²",
+      "Squared bicoherence between two modes and their sum",
+      "1"
+    ],
+    [
+      "β",
+      "Biphase of a triad",
+      "rad"
+    ],
+    [
+      "t²",
+      "Squared tricoherence of a four-wave quartet",
+      "1"
+    ],
+    [
+      "M",
+      "Number of segments or snapshots",
+      "1"
+    ],
+    [
+      "ω_lin",
+      "Linear dispersion angular frequency",
+      "rad/s"
+    ],
+    [
+      "δω",
+      "Spectral half-width or full width at half maximum",
+      "rad/s"
+    ],
+    [
+      "c_g",
+      "Linear group velocity",
+      "m/s"
+    ],
+    [
+      "τ_L",
+      "Linear wave time 1/ω",
+      "s"
+    ],
+    [
+      "τ_NL",
+      "Nonlinear interaction time",
+      "s"
+    ],
+    [
+      "τ_d",
+      "Viscous or surface-film damping time",
+      "s"
+    ],
+    [
+      "τ_disc",
+      "Finite-basin discreteness time L/(π × group speed)",
+      "s"
+    ]
+  ],
+  "spatial2d": [
+    [
+      "k",
+      "Two-dimensional angular wavevector",
+      "rad/m"
+    ],
+    [
+      "κ",
+      "Radial wavenumber modulus",
+      "rad/m"
+    ],
+    [
+      "Δk",
+      "Radial shell width",
+      "rad/m"
+    ],
+    [
+      "θ",
+      "Propagation direction counterclockwise from x",
+      "rad"
+    ],
+    [
+      "R_1",
+      "First circular directional moment",
+      "1"
+    ],
+    [
+      "R_2",
+      "Second axial directional moment",
+      "1"
+    ],
+    [
+      "E_k",
+      "Radial energy spectrum exponent",
+      "1"
+    ],
+    [
+      "S_k",
+      "Radial elevation variance spectrum",
+      "m³"
+    ],
+    [
+      "S_ω",
+      "Angular-frequency elevation variance spectrum",
+      "m² s/rad"
+    ],
+    [
+      "P",
+      "Energy flux per unit mass",
+      "m³/s³"
+    ],
+    [
+      "Q",
+      "Wave-action flux per unit mass",
+      "m³/s²"
+    ],
+    [
+      "ε_NL",
+      "Dimensionless nonlinearity ratio",
+      "1"
+    ],
+    [
+      "k_c",
+      "Gravity–capillary crossover wavenumber √(ρg/σ)",
+      "rad/m"
+    ]
+  ],
+  "rpa": [
+    [
+      "a_k",
+      "Complex Fourier amplitude of mode k",
+      "m"
+    ],
+    [
+      "s",
+      "Normalised squared mode amplitude over its mean",
+      "1"
+    ],
+    [
+      "κ_p",
+      "Order-p intensity cumulant",
+      "1"
+    ],
+    [
+      "c_4",
+      "Normalised fourth-order circular cumulant",
+      "1"
+    ],
+    [
+      "R",
+      "Mean resultant length of mode phases",
+      "1"
+    ],
+    [
+      "V",
+      "Kuiper circular uniformity statistic",
+      "1"
+    ],
+    [
+      "ζ_p",
+      "Structure-function scaling exponent of order p",
+      "1"
+    ],
+    [
+      "h",
+      "Local Hölder singularity exponent",
+      "1"
+    ],
+    [
+      "D",
+      "Multifractal singularity dimension D(h)",
+      "1"
+    ],
+    [
+      "W",
+      "Continuous Morlet wavelet coefficient W(s, t)",
+      "m"
+    ],
+    [
+      "LIM",
+      "Local intermittency measure (normalised wavelet power)",
+      "1"
+    ]
+  ],
+  "nonstationary": [
+    [
+      "E",
+      "Total or band wave energy E(t)",
+      "m²"
+    ],
+    [
+      "t_0",
+      "Virtual time origin for algebraic decay",
+      "s"
+    ],
+    [
+      "γ",
+      "Amplitude viscous damping rate",
+      "1/s"
+    ],
+    [
+      "k_f",
+      "Cascade front wavenumber",
+      "rad/m"
+    ],
+    [
+      "ξ",
+      "Self-similar rescaled wavenumber",
+      "rad/m"
+    ],
+    [
+      "B",
+      "Goh–Barabási burstiness index",
+      "1"
+    ],
+    [
+      "B_n",
+      "Finite-sample Kim–Jo burstiness index",
+      "1"
+    ],
+    [
+      "M",
+      "Lag-one memory coefficient between consecutive waits",
+      "1"
+    ],
+    [
+      "F",
+      "Fano variance-to-mean count ratio F(T)",
+      "1"
+    ],
+    [
+      "A",
+      "Hilbert envelope amplitude A(t)",
+      "m"
+    ],
+    [
+      "GF",
+      "Wave-energy groupiness factor",
+      "1"
+    ]
+  ]
+}

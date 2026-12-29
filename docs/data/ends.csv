@@ -1,0 +1,7 @@
+# Dr. Denys Dutykh (WaterWaveLab, https://waterwavelab.org)
+record,whole,"whole, worst",published rule,"published rule, worst",matched_ends,"matched_ends, worst"
+"sea, 15 samples per period",1.06,1.31,1.01,1.13,1.01,1.14
+"sea, 30 samples per period",1.29,4.46,1.02,1.15,1.02,1.13
+"sea, 80 samples per period",15.0,127.0,1.07,1.36,1.01,1.16
+spectrum of slope −5/3,1.02,1.11,1.01,1.1,1.01,1.11
+path,1.13,1.66,1.01,1.35,1.01,1.24

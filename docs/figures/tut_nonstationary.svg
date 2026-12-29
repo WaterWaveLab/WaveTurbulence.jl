@@ -1,0 +1,770 @@
+<!-- Dr. Denys Dutykh (WaterWaveLab, https://waterwavelab.org) -->
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 439.67952 204.87976" role="img" aria-label="Four evolving spectra collapse onto a single Gaussian master curve on the left, while the Hilbert envelope bounds the modulated wave group on the right." stroke-linejoin="round" stroke-linecap="butt">
+ <defs>
+  </defs>
+ <g id="tut_nonstationary-figure_1">
+  <g id="tut_nonstationary-patch_1">
+   <path d="M 0 204.87976  L 439.67952 204.87976  L 439.67952 0  L 0 0  L 0 204.87976  z " fill="none" />
+  </g>
+  <g id="tut_nonstationary-axes_1">
+   <g id="tut_nonstationary-patch_2">
+    <path d="M 40.821328 170.331635  L 217.53327 170.331635  L 217.53327 50.776267  L 40.821328 50.776267  L 40.821328 170.331635  z " fill="none" />
+   </g>
+   <g id="tut_nonstationary-matplotlib.axis_1">
+    <g id="tut_nonstationary-xtick_1">
+     <g id="tut_nonstationary-line2d_1">
+      <defs>
+       <path id="tut_nonstationary-mde984eda27" d="M 0 0  L 0 3  " stroke-width="0.7" />
+      </defs>
+      <g>
+       <use xlink:href="#tut_nonstationary-mde984eda27" x="40.821328" y="170.331635" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_nonstationary-text_1">
+      <g transform="translate(38.588828 183.462338) scale(0.095 -0.095)" fill="#1c1c1c">
+       <defs>
+        <path id="tut_nonstationary-LinLibertineO-30" d="M 1485 3680  C 1594 3680 1696 3642 1773 3571  C 1971 3405 2144 2918 2144 2061  C 2144 1472 2125 1069 2035 742  C 1894 218 1581 160 1466 160  C 870 160 806 1254 806 1811  C 806 3386 1197 3680 1485 3680  z M 1459 -64  C 1952 -64 2701 435 2701 1939  C 2701 2573 2547 3117 2266 3488  C 2093 3706 1830 3904 1485 3904  C 851 3904 250 3149 250 1882  C 250 1197 454 550 806 205  C 992 19 1210 -64 1459 -64  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#tut_nonstationary-LinLibertineO-30" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_nonstationary-xtick_2">
+     <g id="tut_nonstationary-line2d_2">
+      <g>
+       <use xlink:href="#tut_nonstationary-mde984eda27" x="96.04381" y="170.331635" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_nonstationary-text_2">
+      <g transform="translate(93.81131 183.462338) scale(0.095 -0.095)" fill="#1c1c1c">
+       <defs>
+        <path id="tut_nonstationary-LinLibertineO-31" d="M 1843 781  L 1843 3002  C 1843 3386 1850 3776 1862 3859  C 1862 3885 1843 3891 1824 3891  C 1466 3667 1133 3514 570 3251  C 576 3174 608 3117 666 3078  C 954 3200 1101 3238 1222 3238  C 1325 3238 1350 3085 1350 2867  L 1350 781  C 1350 250 1178 218 730 198  C 691 160 691 26 730 -13  C 1043 -6 1267 0 1619 0  C 1920 0 2080 -6 2400 -13  C 2438 26 2438 160 2400 198  C 1952 218 1843 250 1843 781  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#tut_nonstationary-LinLibertineO-31" transform="translate(0 0.203125)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_nonstationary-xtick_3">
+     <g id="tut_nonstationary-line2d_3">
+      <g>
+       <use xlink:href="#tut_nonstationary-mde984eda27" x="151.266292" y="170.331635" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_nonstationary-text_3">
+      <g transform="translate(149.033792 183.462338) scale(0.095 -0.095)" fill="#1c1c1c">
+       <defs>
+        <path id="tut_nonstationary-LinLibertineO-32" d="M 390 2995  C 390 2861 512 2746 646 2746  C 755 2746 947 2854 947 3002  C 947 3053 934 3091 922 3136  C 909 3181 870 3238 870 3290  C 870 3450 1037 3680 1504 3680  C 1734 3680 2061 3520 2061 2906  C 2061 2496 1914 2163 1536 1779  L 1062 1312  C 435 672 333 365 333 -13  C 333 -13 659 0 864 0  L 1984 0  C 2189 0 2483 -13 2483 -13  C 2566 326 2630 806 2637 998  C 2598 1030 2515 1043 2451 1030  C 2342 576 2234 416 2003 416  L 864 416  C 864 723 1306 1158 1338 1190  L 1984 1811  C 2349 2163 2624 2445 2624 2931  C 2624 3622 2061 3904 1542 3904  C 832 3904 390 3379 390 2995  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#tut_nonstationary-LinLibertineO-32" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_nonstationary-xtick_4">
+     <g id="tut_nonstationary-line2d_4">
+      <g>
+       <use xlink:href="#tut_nonstationary-mde984eda27" x="206.488774" y="170.331635" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_nonstationary-text_4">
+      <g transform="translate(204.256274 183.462338) scale(0.095 -0.095)" fill="#1c1c1c">
+       <defs>
+        <path id="tut_nonstationary-LinLibertineO-33" d="M 1376 3680  C 1651 3680 1907 3514 1907 3098  C 1907 2778 1536 2291 902 2202  L 934 1997  C 1043 2010 1158 2010 1242 2010  C 1606 2010 2080 1907 2080 1184  C 2080 333 1510 160 1286 160  C 960 160 902 307 826 422  C 762 512 678 589 550 589  C 416 589 282 467 282 365  C 282 109 819 -64 1203 -64  C 1965 -64 2643 429 2643 1274  C 2643 1971 2118 2221 1741 2285  L 1734 2298  C 2259 2541 2406 2810 2406 3142  C 2406 3334 2362 3494 2208 3654  C 2067 3795 1843 3904 1510 3904  C 570 3904 301 3290 301 3078  C 301 2989 365 2861 518 2861  C 742 2861 768 3072 768 3194  C 768 3603 1210 3680 1376 3680  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#tut_nonstationary-LinLibertineO-33" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_nonstationary-text_5">
+     <g transform="translate(63.813979 197.382104) scale(0.105 -0.105)" fill="#1c1c1c">
+      <defs>
+       <path id="tut_nonstationary-LinLibertineO-52" d="M 1741 3955  C 2131 3955 2592 3814 2592 3059  C 2592 2259 2138 2080 1517 2080  L 1210 2080  L 1210 3546  C 1210 3731 1286 3955 1741 3955  z M 1210 781  L 1210 1862  C 1747 1862 1862 1766 1958 1619  L 2643 506  C 2822 205 3104 -64 3488 -64  C 3584 -64 3693 -51 3757 -19  C 3776 19 3776 83 3750 134  C 3462 134 3302 346 3136 627  L 2330 1971  C 2605 2061 3181 2394 3181 3066  C 3181 3386 3072 3648 2842 3866  C 2534 4154 2138 4173 1734 4173  C 1434 4173 1165 4128 934 4128  C 710 4128 410 4134 109 4141  C 70 4102 70 3968 109 3930  C 557 3910 666 3878 666 3347  L 666 781  C 666 250 557 218 109 198  C 70 160 70 26 109 -13  C 397 -6 691 0 941 0  C 1178 0 1485 -6 1766 -13  C 1805 26 1805 160 1766 198  C 1318 218 1210 250 1210 781  z " transform="scale(0.015625)" />
+       <path id="tut_nonstationary-LinLibertineO-65" d="M 794 1805  C 915 2528 1363 2586 1517 2586  C 1760 2586 2048 2451 2048 1914  C 2048 1856 2022 1824 1952 1824  L 794 1805  z M 2470 595  C 2234 352 2048 250 1677 250  C 1446 250 1178 384 979 710  C 851 922 774 1216 774 1587  L 2477 1574  C 2554 1574 2598 1613 2598 1683  C 2598 2221 2406 2797 1517 2797  C 960 2797 237 2266 237 1293  C 237 934 326 589 538 346  C 755 90 1056 -64 1517 -64  C 2003 -64 2349 160 2605 493  C 2586 557 2547 589 2470 595  z " transform="scale(0.015625)" />
+       <path id="tut_nonstationary-LinLibertineO-73" d="M 307 883  C 333 570 352 269 352 0  C 416 13 480 19 512 19  C 557 19 595 19 640 6  C 813 -38 986 -64 1222 -64  C 1581 -64 2240 109 2240 742  C 2240 1178 1926 1434 1491 1594  C 1101 1734 851 1837 851 2189  C 851 2451 1082 2598 1299 2598  C 1440 2598 1811 2547 1894 2003  C 1933 1965 2061 1971 2099 2010  C 2118 2240 2131 2477 2138 2688  C 1939 2720 1632 2810 1299 2810  C 826 2810 397 2502 397 2093  C 397 1626 608 1427 1101 1222  C 1632 1005 1754 870 1754 595  C 1754 282 1446 147 1210 147  C 960 147 819 230 755 301  C 614 448 544 730 506 890  C 467 928 346 922 307 883  z " transform="scale(0.015625)" />
+       <path id="tut_nonstationary-LinLibertineO-63" d="M 2547 582  C 2522 640 2470 666 2413 672  C 2195 390 1920 250 1645 250  C 1178 250 787 723 787 1472  C 787 2176 1094 2598 1517 2598  C 1894 2598 1946 2374 1971 2150  C 1990 1978 2080 1920 2214 1920  C 2349 1920 2528 2003 2528 2202  C 2528 2554 2163 2810 1549 2810  C 915 2810 237 2240 237 1331  C 237 506 698 -64 1504 -64  C 1888 -64 2227 58 2547 582  z " transform="scale(0.015625)" />
+       <path id="tut_nonstationary-LinLibertineO-61" d="M 1875 1491  L 1875 646  C 1875 563 1837 518 1786 480  C 1619 346 1402 198 1222 198  C 902 198 762 454 762 653  C 762 941 896 1235 1370 1357  L 1875 1491  z M 1875 307  C 1914 109 1978 -64 2304 -64  C 2547 -64 2778 45 2912 173  C 2899 250 2874 301 2803 346  C 2752 301 2643 243 2566 243  C 2381 243 2374 493 2374 787  L 2374 1728  C 2374 2637 1875 2810 1408 2810  C 883 2810 352 2464 352 2099  C 352 1946 429 1869 576 1869  C 762 1869 877 2003 877 2086  C 877 2131 870 2176 858 2202  C 851 2221 845 2259 845 2330  C 845 2528 1114 2598 1357 2598  C 1574 2598 1875 2490 1875 1766  C 1875 1722 1856 1696 1837 1690  L 1286 1555  C 672 1402 230 1062 230 627  C 230 102 589 -64 1037 -64  C 1254 -64 1453 -13 1734 205  L 1862 307  L 1875 307  z " transform="scale(0.015625)" />
+       <path id="tut_nonstationary-LinLibertineO-6c" d="M 608 781  C 608 250 538 218 147 198  C 109 160 109 26 147 -13  C 371 -6 608 0 864 0  C 1120 0 1363 -6 1574 -13  C 1613 26 1613 160 1574 198  C 1184 218 1114 250 1114 781  L 1114 3731  C 1114 4147 1139 4403 1139 4403  C 1139 4448 1114 4467 1056 4467  C 896 4403 416 4314 160 4294  C 147 4243 160 4141 198 4102  C 570 4077 608 4058 608 3578  L 608 781  z " transform="scale(0.015625)" />
+       <path id="tut_nonstationary-LinLibertineO-64" d="M 2208 794  C 2208 672 2195 621 2106 544  C 1869 339 1664 237 1504 237  C 1158 237 800 614 800 1414  C 800 1875 890 2131 986 2266  C 1184 2566 1453 2586 1581 2586  C 1811 2586 1971 2502 2099 2355  C 2189 2253 2208 2208 2208 2010  L 2208 794  z M 2138 320  C 2163 346 2227 358 2234 314  C 2246 154 2304 -64 2304 -64  C 2355 -83 2387 -83 2426 -64  C 2566 51 2790 147 3181 192  C 3219 230 3219 326 3181 365  C 2771 397 2714 518 2714 832  L 2714 3731  C 2714 4147 2739 4403 2739 4403  C 2739 4448 2714 4467 2656 4467  C 2496 4403 2016 4314 1760 4294  C 1747 4243 1760 4141 1798 4102  C 2131 4083 2208 4115 2208 3578  L 2208 2758  C 2208 2714 2195 2701 2150 2701  C 2125 2701 1862 2810 1651 2810  C 1229 2810 947 2669 691 2426  C 416 2150 250 1773 250 1299  C 250 512 646 -64 1338 -64  C 1587 -64 1824 64 2138 320  z " transform="scale(0.015625)" />
+       <path id="tut_nonstationary-LinLibertineO-20" transform="scale(0.015625)" />
+       <path id="tut_nonstationary-LinLibertineO-77" d="M 1299 2547  C 1338 2586 1338 2720 1299 2758  C 1107 2752 883 2746 653 2746  C 410 2746 237 2752 70 2758  C 32 2720 32 2586 70 2547  C 371 2515 442 2451 576 2118  L 1414 51  C 1453 -38 1504 -77 1568 -77  C 1626 -77 1677 -38 1722 64  L 2368 1638  L 3027 51  C 3066 -38 3117 -77 3181 -77  C 3238 -77 3290 -38 3328 58  L 4160 2086  C 4269 2342 4378 2528 4704 2547  C 4742 2586 4742 2720 4704 2758  C 4576 2752 4435 2746 4243 2746  C 4051 2746 3782 2752 3590 2758  C 3552 2720 3552 2586 3590 2547  C 4070 2522 4000 2336 3910 2112  L 3379 781  C 3315 621 3290 621 3232 755  L 2682 2157  C 2566 2458 2579 2522 2918 2547  C 2957 2586 2957 2720 2918 2758  C 2726 2752 2470 2746 2278 2746  C 2118 2746 1907 2752 1715 2758  C 1677 2720 1677 2586 1715 2547  C 2016 2515 2086 2330 2202 2048  L 2246 1946  L 1798 813  C 1715 602 1696 589 1613 800  L 1101 2118  C 986 2426 992 2528 1299 2547  z " transform="scale(0.015625)" />
+       <path id="tut_nonstationary-LinLibertineO-76" d="M 2080 2547  C 2426 2522 2458 2438 2323 2118  L 1811 864  C 1702 608 1670 614 1574 883  L 1107 2118  C 998 2426 966 2502 1312 2547  C 1350 2586 1350 2720 1312 2758  C 1101 2752 877 2746 666 2746  C 454 2746 262 2752 70 2758  C 32 2720 32 2586 70 2547  C 410 2502 454 2400 582 2080  L 1402 58  C 1440 -38 1478 -77 1562 -77  C 1626 -77 1664 -38 1715 70  L 2566 2074  C 2688 2349 2758 2515 3117 2547  C 3155 2586 3155 2720 3117 2758  C 2989 2752 2835 2746 2669 2746  C 2458 2746 2240 2752 2080 2758  C 2042 2720 2042 2586 2080 2547  z " transform="scale(0.015625)" />
+       <path id="tut_nonstationary-LinLibertineO-6e" d="M 1178 2291  C 1133 2246 1101 2227 1101 2291  C 1094 2464 1075 2707 1050 2778  C 1030 2803 1024 2829 973 2829  C 794 2758 627 2701 186 2643  C 173 2605 186 2502 198 2464  C 544 2432 614 2400 614 2029  L 614 781  C 614 256 550 230 166 198  C 128 160 128 26 166 -13  C 358 -6 614 0 870 0  C 1126 0 1318 -6 1510 -13  C 1549 26 1549 160 1510 198  C 1184 230 1120 256 1120 781  L 1120 1830  C 1120 1965 1178 2042 1229 2099  C 1472 2336 1760 2477 2010 2477  C 2138 2477 2272 2394 2349 2246  C 2413 2118 2426 1946 2426 1754  L 2426 781  C 2426 256 2362 230 2029 198  C 1997 160 1997 26 2029 -13  C 2221 -6 2426 0 2682 0  C 2938 0 3168 -6 3360 -13  C 3392 26 3392 160 3360 198  C 3002 230 2931 256 2931 781  L 2931 1734  C 2931 2086 2906 2394 2758 2592  C 2650 2733 2451 2810 2227 2810  C 1914 2810 1555 2726 1178 2291  z " transform="scale(0.015625)" />
+       <path id="tut_nonstationary-LinLibertineO-75" d="M 1389 -64  C 1638 -64 1939 64 2253 320  C 2285 346 2342 358 2349 314  C 2362 147 2419 -64 2419 -64  C 2470 -83 2496 -83 2541 -64  C 2682 51 2906 147 3296 192  C 3334 230 3334 326 3296 365  C 2886 397 2829 518 2829 832  L 2829 2061  C 2829 2253 2854 2720 2854 2720  C 2854 2739 2835 2758 2803 2758  C 2771 2752 2675 2746 2579 2746  C 2374 2746 2144 2752 1926 2758  C 1888 2720 1888 2586 1926 2547  C 2240 2528 2323 2451 2323 2029  L 2323 794  C 2323 672 2310 621 2221 544  C 1984 339 1741 237 1581 237  C 1389 237 1069 326 1069 896  L 1069 2061  C 1069 2253 1094 2720 1094 2720  C 1094 2739 1075 2758 1043 2758  C 1011 2752 915 2746 819 2746  C 614 2746 384 2752 166 2758  C 128 2720 128 2586 166 2547  C 474 2522 563 2451 563 2035  L 563 806  C 563 365 755 -64 1389 -64  z " transform="scale(0.015625)" />
+       <path id="tut_nonstationary-LinLibertineO-6d" d="M 1088 2291  C 1075 2477 1062 2707 1037 2778  C 1018 2803 1011 2829 960 2829  C 781 2758 614 2701 173 2643  C 160 2605 173 2502 186 2464  C 531 2432 602 2400 602 2029  L 602 781  C 602 256 518 224 166 198  C 128 160 128 26 166 -13  C 358 -6 602 0 858 0  C 1114 0 1306 -6 1498 -13  C 1536 26 1536 160 1498 198  C 1178 230 1107 256 1107 781  L 1107 1830  C 1107 1965 1165 2042 1216 2099  C 1466 2342 1709 2477 1907 2477  C 2150 2477 2330 2323 2330 1894  L 2330 781  C 2330 256 2278 224 1933 198  C 1901 160 1901 26 1933 -13  C 2093 -6 2330 0 2586 0  C 2842 0 3053 -6 3213 -13  C 3245 26 3245 160 3213 198  C 2893 224 2835 256 2835 781  L 2835 1798  C 2835 1888 2835 1978 2829 2054  C 3136 2394 3424 2477 3674 2477  C 3917 2477 4058 2336 4058 1907  L 4058 781  C 4058 256 3994 224 3661 198  C 3629 160 3629 26 3661 -13  C 3821 -6 4058 0 4314 0  C 4570 0 4794 -6 4973 -13  C 5005 26 5005 160 4973 198  C 4621 224 4563 256 4563 781  L 4563 1792  C 4563 2362 4467 2810 3904 2810  C 3571 2810 3181 2688 2848 2336  C 2829 2317 2790 2285 2778 2336  C 2714 2598 2470 2810 2138 2810  C 1766 2810 1427 2586 1165 2291  C 1133 2253 1088 2214 1088 2291  z " transform="scale(0.015625)" />
+       <path id="tut_nonstationary-LinLibertineO-62" d="M 1114 2323  C 1280 2470 1472 2528 1658 2528  C 2048 2528 2368 2054 2368 1434  C 2368 704 2074 154 1466 154  C 1267 154 1133 294 1005 454  L 1005 2054  C 1005 2189 1030 2246 1114 2323  z M 1069 2522  C 1024 2483 1005 2496 1005 2554  L 1005 3731  C 1005 4147 1030 4403 1030 4403  C 1030 4448 1005 4467 947 4467  C 787 4403 307 4314 51 4294  C 38 4243 51 4141 90 4102  C 422 4083 499 4115 499 3578  L 499 454  C 499 205 493 90 474 0  C 506 -51 538 -77 614 -77  C 653 -45 717 19 762 77  C 832 154 870 154 941 90  C 1082 -32 1274 -64 1504 -64  C 2157 -64 2918 531 2918 1549  C 2918 2330 2342 2810 1786 2810  C 1510 2810 1267 2701 1069 2522  z " transform="scale(0.015625)" />
+       <path id="tut_nonstationary-LinLibertineO-72" d="M 1126 2291  C 1114 2547 1101 2707 1075 2778  C 1056 2803 1050 2829 998 2829  C 819 2758 653 2701 211 2643  C 198 2605 211 2502 224 2464  C 570 2432 640 2400 640 2029  L 640 781  C 640 250 563 224 166 198  C 128 160 128 26 166 -13  C 390 -6 640 0 896 0  C 1152 0 1446 -6 1670 -13  C 1709 26 1709 160 1670 198  C 1222 230 1146 250 1146 781  L 1146 1670  C 1146 1837 1222 1984 1299 2099  C 1370 2202 1517 2413 1594 2413  C 1651 2413 1709 2394 1754 2330  C 1805 2266 1875 2182 1990 2182  C 2144 2182 2291 2342 2291 2502  C 2291 2624 2176 2810 1907 2810  C 1606 2810 1344 2528 1197 2278  C 1158 2208 1126 2259 1126 2291  z " transform="scale(0.015625)" />
+       <path id="tut_nonstationary-LinLibertineO-3be" d="M 1312 3635  C 1005 3411 518 3046 518 2694  C 518 2355 691 2246 986 2150  C 429 1894 250 1466 250 1088  C 250 550 525 -38 1651 -38  C 2067 -38 2355 -179 2355 -499  C 2355 -858 2157 -1203 1933 -1203  C 1805 -1203 1677 -1184 1562 -1126  C 1434 -1069 1325 -1018 1203 -1018  C 1069 -1018 973 -1088 973 -1203  C 973 -1414 1197 -1459 1466 -1459  C 2144 -1459 2560 -986 2560 -499  C 2560 90 2150 384 1600 384  C 864 384 710 787 710 1146  C 710 1594 922 1875 1152 1990  C 1318 2035 1498 2067 1702 2067  C 1792 2067 1901 2035 1997 2035  C 2157 2035 2298 2131 2298 2304  C 2298 2413 2214 2483 2106 2483  C 1914 2483 1702 2291 1357 2291  C 1165 2291 973 2432 973 2784  C 973 3034 1254 3366 1670 3706  C 2061 3827 2387 3942 2387 4102  C 2387 4218 2336 4288 2214 4288  C 2061 4288 1862 4147 1523 3866  C 1325 3782 1222 3782 1075 3782  C 902 3782 666 3930 666 4339  C 666 4384 672 4429 672 4467  L 614 4467  C 467 4403 371 4275 294 4134  C 378 3706 608 3590 979 3590  C 1107 3590 1171 3597 1312 3635  z " transform="scale(0.015625)" />
+       <path id="tut_nonstationary-LinLibertineO-3d" d="M 2970 1978  C 3053 1978 3142 2125 3142 2189  C 3142 2240 3117 2298 3053 2298  L 544 2298  C 467 2298 384 2176 384 2080  C 384 2029 422 1978 480 1978  L 2970 1978  z M 2970 915  C 3053 915 3142 1062 3142 1126  C 3142 1178 3117 1235 3053 1235  L 544 1235  C 467 1235 384 1114 384 1018  C 384 966 422 915 480 915  L 2970 915  z " transform="scale(0.015625)" />
+       <path id="tut_nonstationary-LinLibertineO-6b" d="M 550 781  C 550 250 480 224 122 198  C 83 160 83 26 122 -13  C 333 -6 550 0 806 0  C 1030 0 1242 -6 1389 -13  C 1427 26 1427 160 1389 198  C 1126 224 1056 250 1056 781  L 1056 1331  C 1178 1331 1267 1318 1331 1299  C 1402 1254 1459 1197 1536 1094  L 2003 467  C 2189 211 2259 90 2272 19  C 2272 0 2278 -13 2298 -13  C 2426 -6 2566 0 2694 0  C 2893 0 3091 -6 3219 -13  C 3258 26 3258 160 3219 198  C 3002 224 2835 250 2669 467  L 1824 1530  C 1798 1555 1779 1587 1779 1619  C 1779 1645 1779 1658 1805 1683  L 2368 2266  C 2560 2470 2784 2522 3040 2547  C 3078 2586 3078 2720 3040 2758  C 2893 2752 2714 2746 2483 2746  C 2240 2746 2003 2752 1856 2758  C 1818 2720 1818 2586 1856 2547  C 2214 2522 2061 2291 2003 2221  C 1856 2035 1651 1818 1491 1696  C 1344 1587 1171 1510 1056 1498  L 1056 3731  C 1056 4147 1082 4403 1082 4403  C 1082 4448 1056 4467 998 4467  C 838 4403 358 4314 102 4294  C 90 4243 102 4141 141 4102  C 474 4083 550 4115 550 3578  L 550 781  z " transform="scale(0.015625)" />
+       <path id="tut_nonstationary-LinLibertineO-74" d="M 275 2746  C 186 2746 160 2669 160 2618  L 160 2534  C 160 2502 166 2496 192 2496  L 570 2496  L 570 570  C 570 115 768 -64 1062 -64  C 1357 -64 1677 77 1926 358  C 1914 422 1875 461 1811 467  C 1645 339 1453 288 1286 288  C 1114 288 1075 480 1075 877  L 1075 2496  L 1741 2496  C 1805 2496 1894 2522 1894 2579  L 1894 2707  C 1894 2733 1875 2746 1843 2746  L 1075 2746  L 1075 2995  C 1075 3411 1101 3667 1101 3667  C 1101 3706 1082 3718 1050 3718  C 1018 3718 966 3693 909 3661  C 832 3622 768 3597 691 3571  C 614 3552 550 3526 550 3488  C 550 3411 570 3456 570 2746  L 275 2746  z " transform="scale(0.015625)" />
+       <path id="tut_nonstationary-LinLibertineO-1d47" d="M 326 4166  L 326 2650  C 326 2483 326 2413 314 2317  L 403 2291  C 442 2336 493 2394 531 2445  C 634 2355 794 2291 986 2291  C 1402 2291 1747 2733 1747 3206  C 1747 3642 1510 4038 1114 4038  C 947 4038 800 3981 640 3878  L 640 4250  C 640 4518 653 4685 653 4685  C 653 4717 640 4730 602 4730  C 499 4685 205 4634 38 4621  L 45 4506  C 45 4493 58 4486 70 4486  L 205 4480  C 288 4480 326 4435 326 4166  z M 640 3699  C 774 3802 851 3840 1018 3840  C 1210 3840 1402 3597 1402 3130  C 1402 2534 1139 2458 992 2458  C 851 2458 640 2541 640 2874  L 640 3699  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#tut_nonstationary-LinLibertineO-52" />
+      <use xlink:href="#tut_nonstationary-LinLibertineO-65" transform="translate(58.699997 0)" />
+      <use xlink:href="#tut_nonstationary-LinLibertineO-73" transform="translate(103.399994 0)" />
+      <use xlink:href="#tut_nonstationary-LinLibertineO-63" transform="translate(142.399979 0)" />
+      <use xlink:href="#tut_nonstationary-LinLibertineO-61" transform="translate(185.199966 0)" />
+      <use xlink:href="#tut_nonstationary-LinLibertineO-6c" transform="translate(230.899963 0)" />
+      <use xlink:href="#tut_nonstationary-LinLibertineO-65" transform="translate(257.299957 0)" />
+      <use xlink:href="#tut_nonstationary-LinLibertineO-64" transform="translate(301.999954 0)" />
+      <use xlink:href="#tut_nonstationary-LinLibertineO-20" transform="translate(352.599945 0)" />
+      <use xlink:href="#tut_nonstationary-LinLibertineO-77" transform="translate(377.59993 0)" />
+      <use xlink:href="#tut_nonstationary-LinLibertineO-61" transform="translate(452.299911 0)" />
+      <use xlink:href="#tut_nonstationary-LinLibertineO-76" transform="translate(497.999908 0)" />
+      <use xlink:href="#tut_nonstationary-LinLibertineO-65" transform="translate(547.699905 0)" />
+      <use xlink:href="#tut_nonstationary-LinLibertineO-6e" transform="translate(592.399902 0)" />
+      <use xlink:href="#tut_nonstationary-LinLibertineO-75" transform="translate(646.599899 0)" />
+      <use xlink:href="#tut_nonstationary-LinLibertineO-6d" transform="translate(699.69989 0)" />
+      <use xlink:href="#tut_nonstationary-LinLibertineO-62" transform="translate(778.699875 0)" />
+      <use xlink:href="#tut_nonstationary-LinLibertineO-65" transform="translate(827.999863 0)" />
+      <use xlink:href="#tut_nonstationary-LinLibertineO-72" transform="translate(872.69986 0)" />
+      <use xlink:href="#tut_nonstationary-LinLibertineO-20" transform="translate(909.899857 0)" />
+      <use xlink:href="#tut_nonstationary-LinLibertineO-20" transform="translate(934.899841 0)" />
+      <use xlink:href="#tut_nonstationary-LinLibertineO-3be" transform="translate(959.899826 0)" />
+      <use xlink:href="#tut_nonstationary-LinLibertineO-20" transform="translate(1002.499817 0)" />
+      <use xlink:href="#tut_nonstationary-LinLibertineO-3d" transform="translate(1027.499802 0)" />
+      <use xlink:href="#tut_nonstationary-LinLibertineO-20" transform="translate(1082.499786 0)" />
+      <use xlink:href="#tut_nonstationary-LinLibertineO-6b" transform="translate(1107.499771 0)" />
+      <use xlink:href="#tut_nonstationary-LinLibertineO-20" transform="translate(1158.699768 0)" />
+      <use xlink:href="#tut_nonstationary-LinLibertineO-74" transform="translate(1183.699753 0)" />
+      <use xlink:href="#tut_nonstationary-LinLibertineO-1d47" transform="translate(1215.299744 0)" />
+     </g>
+    </g>
+   </g>
+   <g id="tut_nonstationary-matplotlib.axis_2">
+    <g id="tut_nonstationary-ytick_1">
+     <g id="tut_nonstationary-line2d_5">
+      <defs>
+       <path id="tut_nonstationary-mb9e8cd3398" d="M 0 0  L -3 0  " stroke-width="0.7" />
+      </defs>
+      <g>
+       <use xlink:href="#tut_nonstationary-mb9e8cd3398" x="40.821328" y="165.133576" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_nonstationary-text_6">
+      <g transform="translate(18.931328 168.448927) scale(0.095 -0.095)" fill="#1c1c1c">
+       <defs>
+        <path id="tut_nonstationary-LinLibertineO-2e" d="M 365 275  C 365 90 518 -64 704 -64  C 890 -64 1043 90 1043 275  C 1043 461 890 614 704 614  C 518 614 365 461 365 275  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#tut_nonstationary-LinLibertineO-30" />
+       <use xlink:href="#tut_nonstationary-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#tut_nonstationary-LinLibertineO-30" transform="translate(68.499969 0)" />
+       <use xlink:href="#tut_nonstationary-LinLibertineO-30" transform="translate(114.999954 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_nonstationary-ytick_2">
+     <g id="tut_nonstationary-line2d_6">
+      <g>
+       <use xlink:href="#tut_nonstationary-mb9e8cd3398" x="40.821328" y="139.143278" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_nonstationary-text_7">
+      <g transform="translate(18.931328 142.45863) scale(0.095 -0.095)" fill="#1c1c1c">
+       <defs>
+        <path id="tut_nonstationary-LinLibertineO-35" d="M 2042 1210  C 2042 602 1722 154 1338 154  C 1094 154 1011 314 915 442  C 832 550 723 646 589 646  C 467 646 346 538 346 410  C 346 147 890 -70 1254 -70  C 2048 -70 2611 518 2611 1325  C 2611 1946 2182 2502 1466 2502  C 1190 2502 954 2445 838 2400  L 966 3469  C 1203 3443 1408 3411 1715 3411  C 1907 3411 2125 3424 2387 3450  L 2490 3885  L 2445 3910  C 2080 3872 1734 3840 1395 3840  C 1158 3840 928 3853 704 3872  L 486 2029  C 826 2157 1069 2182 1299 2182  C 1715 2182 2042 1907 2042 1210  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#tut_nonstationary-LinLibertineO-30" transform="translate(0 0.90625)" />
+       <use xlink:href="#tut_nonstationary-LinLibertineO-2e" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#tut_nonstationary-LinLibertineO-32" transform="translate(68.499969 0.90625)" />
+       <use xlink:href="#tut_nonstationary-LinLibertineO-35" transform="translate(114.999954 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_nonstationary-ytick_3">
+     <g id="tut_nonstationary-line2d_7">
+      <g>
+       <use xlink:href="#tut_nonstationary-mb9e8cd3398" x="40.821328" y="113.152981" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_nonstationary-text_8">
+      <g transform="translate(18.931328 116.468332) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#tut_nonstationary-LinLibertineO-30" transform="translate(0 0.90625)" />
+       <use xlink:href="#tut_nonstationary-LinLibertineO-2e" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#tut_nonstationary-LinLibertineO-35" transform="translate(68.499969 0.90625)" />
+       <use xlink:href="#tut_nonstationary-LinLibertineO-30" transform="translate(114.999954 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_nonstationary-ytick_4">
+     <g id="tut_nonstationary-line2d_8">
+      <g>
+       <use xlink:href="#tut_nonstationary-mb9e8cd3398" x="40.821328" y="87.162683" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_nonstationary-text_9">
+      <g transform="translate(18.931328 90.478035) scale(0.095 -0.095)" fill="#1c1c1c">
+       <defs>
+        <path id="tut_nonstationary-LinLibertineO-37" d="M 1088 3424  L 2234 3424  C 1734 2182 1229 934 794 -38  L 845 -83  L 1280 -64  C 1645 1024 1997 2086 2714 3834  L 2611 3910  C 2502 3878 2362 3840 2118 3840  L 800 3840  C 582 3840 595 3904 480 3930  C 461 3930 454 3930 454 3910  C 448 3603 378 3219 326 2886  C 390 2861 461 2854 531 2867  C 672 3379 883 3424 1088 3424  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#tut_nonstationary-LinLibertineO-30" transform="translate(0 0.59375)" />
+       <use xlink:href="#tut_nonstationary-LinLibertineO-2e" transform="translate(46.499985 0.59375)" />
+       <use xlink:href="#tut_nonstationary-LinLibertineO-37" transform="translate(68.499969 0.59375)" />
+       <use xlink:href="#tut_nonstationary-LinLibertineO-35" transform="translate(114.999954 0.59375)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_nonstationary-ytick_5">
+     <g id="tut_nonstationary-line2d_9">
+      <g>
+       <use xlink:href="#tut_nonstationary-mb9e8cd3398" x="40.821328" y="61.172386" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_nonstationary-text_10">
+      <g transform="translate(18.931328 64.487737) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#tut_nonstationary-LinLibertineO-31" />
+       <use xlink:href="#tut_nonstationary-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#tut_nonstationary-LinLibertineO-30" transform="translate(68.499969 0)" />
+       <use xlink:href="#tut_nonstationary-LinLibertineO-30" transform="translate(114.999954 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_nonstationary-text_11">
+     <g transform="translate(12.473672 171.600787) rotate(-90) scale(0.105 -0.105)" fill="#1c1c1c">
+      <defs>
+       <path id="tut_nonstationary-LinLibertineO-70" d="M 1120 2118  C 1286 2323 1574 2515 1766 2515  C 2176 2515 2528 2054 2528 1331  C 2528 806 2342 154 1626 154  C 1510 154 1286 186 1171 288  C 1037 403 1018 435 1018 672  L 1018 1837  C 1018 1971 1043 2022 1120 2118  z M 998 2355  C 986 2547 973 2707 947 2778  C 928 2803 922 2829 870 2829  C 691 2758 525 2701 83 2643  C 70 2605 83 2502 96 2464  C 442 2432 512 2400 512 2029  L 512 -704  C 512 -1235 442 -1267 51 -1286  C 13 -1325 13 -1459 51 -1498  C 275 -1491 512 -1485 768 -1485  C 1024 -1485 1331 -1491 1542 -1498  C 1581 -1459 1581 -1325 1542 -1286  C 1088 -1261 1018 -1235 1018 -704  L 1018 -13  C 1018 70 1037 58 1107 32  C 1261 -32 1459 -64 1664 -64  C 2022 -64 2342 45 2605 294  C 2906 589 3078 986 3078 1504  C 3078 2182 2598 2810 1946 2810  C 1645 2810 1318 2611 1069 2330  C 1030 2285 998 2291 998 2355  z " transform="scale(0.015625)" />
+       <path id="tut_nonstationary-LinLibertineO-207b" d="M 1747 3373  L 224 3373  L 224 3123  L 1747 3123  L 1747 3373  z " transform="scale(0.015625)" />
+       <path id="tut_nonstationary-LinLibertineO-1d43" d="M 1229 3213  L 1229 2707  C 1062 2560 954 2496 819 2496  C 602 2496 531 2624 531 2758  C 531 2957 685 3072 1229 3213  z M 1504 2291  C 1626 2291 1747 2368 1805 2432  C 1805 2483 1786 2515 1741 2534  C 1722 2515 1690 2502 1664 2502  C 1606 2502 1574 2605 1574 2867  L 1574 3347  C 1574 3949 1210 4077 896 4077  C 627 4077 230 3866 230 3610  C 230 3514 301 3450 397 3450  C 518 3450 563 3533 563 3584  C 563 3616 557 3648 550 3661  C 544 3674 538 3699 538 3744  C 538 3846 672 3917 883 3917  C 1030 3917 1229 3866 1229 3386  L 858 3290  C 454 3187 198 3008 198 2739  C 198 2464 422 2291 691 2291  C 902 2291 1018 2349 1235 2541  C 1254 2426 1344 2291 1504 2291  z " transform="scale(0.015625)" />
+       <path id="tut_nonstationary-LinLibertineO-53" d="M 2522 4038  C 2150 4090 2170 4211 1542 4211  C 896 4211 326 3782 326 3104  C 326 2426 877 2118 1440 1907  C 1830 1754 2304 1574 2304 954  C 2304 435 2010 166 1504 166  C 902 166 518 435 378 1075  C 301 1101 230 1088 173 1056  C 198 563 224 397 301 83  C 704 83 877 -64 1446 -64  C 1741 -64 2016 6 2240 141  C 2605 371 2842 768 2842 1178  C 2842 1856 2323 2157 1798 2349  C 1421 2496 781 2733 781 3277  C 781 3635 1107 3994 1478 3994  C 2106 3994 2304 3597 2432 3174  C 2496 3162 2579 3168 2637 3213  C 2618 3520 2592 3699 2522 4038  z " transform="scale(0.015625)" />
+       <path id="tut_nonstationary-LinLibertineO-28" d="M 282 1613  C 282 1325 307 -154 1638 -1306  C 1702 -1293 1754 -1248 1773 -1197  C 1562 -954 813 -70 813 1613  C 813 3296 1568 4179 1773 4410  C 1747 4474 1709 4518 1638 4525  C 877 3872 282 2803 282 1613  z " transform="scale(0.015625)" />
+       <path id="tut_nonstationary-LinLibertineO-2c" d="M 666 608  C 467 608 326 474 326 294  C 326 90 493 32 608 13  C 730 0 838 -38 838 -186  C 838 -320 608 -614 275 -698  C 275 -762 288 -806 333 -851  C 717 -781 1088 -474 1088 -26  C 1088 358 922 608 666 608  z " transform="scale(0.015625)" />
+       <path id="tut_nonstationary-LinLibertineO-29" d="M 1626 1613  C 1626 1901 1600 3379 269 4531  C 205 4518 154 4474 134 4422  C 346 4179 1094 3296 1094 1613  C 1094 -70 339 -954 134 -1184  C 154 -1254 192 -1299 269 -1299  C 1030 -646 1626 422 1626 1613  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#tut_nonstationary-LinLibertineO-52" />
+      <use xlink:href="#tut_nonstationary-LinLibertineO-65" transform="translate(58.699997 0)" />
+      <use xlink:href="#tut_nonstationary-LinLibertineO-73" transform="translate(103.399994 0)" />
+      <use xlink:href="#tut_nonstationary-LinLibertineO-63" transform="translate(142.399979 0)" />
+      <use xlink:href="#tut_nonstationary-LinLibertineO-61" transform="translate(185.199966 0)" />
+      <use xlink:href="#tut_nonstationary-LinLibertineO-6c" transform="translate(230.899963 0)" />
+      <use xlink:href="#tut_nonstationary-LinLibertineO-65" transform="translate(257.299957 0)" />
+      <use xlink:href="#tut_nonstationary-LinLibertineO-64" transform="translate(301.999954 0)" />
+      <use xlink:href="#tut_nonstationary-LinLibertineO-20" transform="translate(352.599945 0)" />
+      <use xlink:href="#tut_nonstationary-LinLibertineO-73" transform="translate(377.59993 0)" />
+      <use xlink:href="#tut_nonstationary-LinLibertineO-70" transform="translate(416.599915 0)" />
+      <use xlink:href="#tut_nonstationary-LinLibertineO-65" transform="translate(468.499908 0)" />
+      <use xlink:href="#tut_nonstationary-LinLibertineO-63" transform="translate(513.199905 0)" />
+      <use xlink:href="#tut_nonstationary-LinLibertineO-74" transform="translate(555.999893 0)" />
+      <use xlink:href="#tut_nonstationary-LinLibertineO-72" transform="translate(587.599884 0)" />
+      <use xlink:href="#tut_nonstationary-LinLibertineO-75" transform="translate(624.799881 0)" />
+      <use xlink:href="#tut_nonstationary-LinLibertineO-6d" transform="translate(677.899872 0)" />
+      <use xlink:href="#tut_nonstationary-LinLibertineO-20" transform="translate(756.899857 0)" />
+      <use xlink:href="#tut_nonstationary-LinLibertineO-20" transform="translate(781.899841 0)" />
+      <use xlink:href="#tut_nonstationary-LinLibertineO-74" transform="translate(806.899826 0)" />
+      <use xlink:href="#tut_nonstationary-LinLibertineO-207b" transform="translate(838.499817 0)" />
+      <use xlink:href="#tut_nonstationary-LinLibertineO-1d43" transform="translate(869.199814 0)" />
+      <use xlink:href="#tut_nonstationary-LinLibertineO-20" transform="translate(899.899811 0)" />
+      <use xlink:href="#tut_nonstationary-LinLibertineO-53" transform="translate(924.899796 0)" />
+      <use xlink:href="#tut_nonstationary-LinLibertineO-28" transform="translate(973.39978 0)" />
+      <use xlink:href="#tut_nonstationary-LinLibertineO-6b" transform="translate(1003.199768 0)" />
+      <use xlink:href="#tut_nonstationary-LinLibertineO-2c" transform="translate(1054.399765 0)" />
+      <use xlink:href="#tut_nonstationary-LinLibertineO-20" transform="translate(1076.39975 0)" />
+      <use xlink:href="#tut_nonstationary-LinLibertineO-74" transform="translate(1101.399734 0)" />
+      <use xlink:href="#tut_nonstationary-LinLibertineO-29" transform="translate(1132.999725 0)" />
+     </g>
+    </g>
+   </g>
+   <g id="tut_nonstationary-line2d_10">
+    <path d="M 41.797533 61.204869  L 42.20189 61.237341  L 42.773738 61.302256  L 43.582452 61.431964  L 45.702352 61.981418  L 47.724138 62.784155  L 49.607171 63.770878  L 50.583376 64.370935  L 53.246387 66.30442  L 53.51199 66.520373  L 54.626949 67.471076  L 57.416809 70.149889  L 58.393014 71.183113  L 58.768635 71.593248  L 61.321629 74.556138  L 64.290883 78.352146  L 65.226448 79.617434  L 65.671445 80.229877  L 66.202653 80.969544  L 69.131267 85.199267  L 69.813131 86.216892  L 73.036086 91.160206  L 74.012291 92.692922  L 75.335379 94.789916  L 76.715941 96.996762  L 76.940905 97.357779  L 80.845724 103.653991  L 80.857627 103.673201  L 81.821929 105.228115  L 84.750543 109.920204  L 86.379876 112.497978  L 87.760438 114.656582  L 88.655363 116.04113  L 89.631567 117.536675  L 91.902124 120.948253  L 92.560182 121.917819  L 96.465001 127.46956  L 97.424372 128.776361  L 97.441206 128.799077  L 98.804934 130.614308  L 100.36982 132.634711  L 102.94662 135.809975  L 104.274639 137.370549  L 105.250844 138.484148  L 108.179458 141.652257  L 108.468868 141.951192  L 109.84943 143.342126  L 112.084277 145.471235  L 113.060482 146.354042  L 113.991117 147.169164  L 115.989096 148.832923  L 119.513365 151.488309  L 119.893916 151.754323  L 120.87012 152.418763  L 120.893927 152.434647  L 123.798735 154.261418  L 125.035613 154.974244  L 127.703554 156.386625  L 128.679759 156.862474  L 130.557861 157.719408  L 131.608373 158.166433  L 131.938423 158.302257  L 135.513192 159.639309  L 136.080109 159.829939  L 136.489397 159.964119  L 139.418011 160.843925  L 141.602357 161.414807  L 142.98292 161.741243  L 143.32283 161.817755  L 144.299035 162.029339  L 147.124606 162.577706  L 147.22765 162.59601  L 151.132469 163.210924  L 152.108674 163.342587  L 152.646854 163.411737  L 154.027416 163.57851  L 155.037288 163.691324  L 158.169102 163.996576  L 158.942107 164.062455  L 159.918312 164.140782  L 162.846926 164.345999  L 163.69135 164.397636  L 165.071912 164.475531  L 166.751745 164.560246  L 167.72795 164.604822  L 169.213598 164.66666  L 170.656564 164.720364  L 174.561384 164.838727  L 174.735847 164.843208  L 175.537588 164.863008  L 176.116409 164.876525  L 178.466203 164.925279  L 180.258095 164.956576  L 182.371022 164.987889  L 183.347227 165.000552  L 185.780343 165.027818  L 186.275841 165.032693  L 187.160905 165.040884  L 190.18066 165.064413  L 191.156865 165.07074  L 191.302591 165.071637  L 194.085479 165.086631  L 196.824839 165.098018  L 197.990298 165.102029  L 198.205401 165.102721  L 198.966503 165.105058  L 201.895117 165.112587  L 202.347087 165.113567  L 205.799937 165.119751  L 206.776141 165.12114  L 207.869336 165.12254  L 209.249898 165.124095  L 209.704756 165.12456  L 213.391584 165.127609  L 213.609575 165.127755  L 214.58578 165.128366  L 217.514394 165.129855  " clip-path="url(#tut_nonstationary-p6138a2e1fe)" fill="none" stroke="#1c1c1c" stroke-width="1.2" stroke-linecap="square" />
+   </g>
+   <g id="tut_nonstationary-line2d_11">
+    <defs>
+     <path id="tut_nonstationary-m891ae67078" d="M 0 2.1  C 0.556927 2.1 1.091118 1.878731 1.484924 1.484924  C 1.878731 1.091118 2.1 0.556927 2.1 0  C 2.1 -0.556927 1.878731 -1.091118 1.484924 -1.484924  C 1.091118 -1.878731 0.556927 -2.1 0 -2.1  C -0.556927 -2.1 -1.091118 -1.878731 -1.484924 -1.484924  C -1.878731 -1.091118 -2.1 -0.556927 -2.1 0  C -2.1 0.556927 -1.878731 1.091118 -1.484924 1.484924  C -1.091118 1.878731 -0.556927 2.1 0 2.1  z " />
+    </defs>
+    <g clip-path="url(#tut_nonstationary-p6138a2e1fe)">
+     <use xlink:href="#tut_nonstationary-m891ae67078" x="43.582452" y="61.431964" fill="#ffffff" stroke="#17365d" />
+     <use xlink:href="#tut_nonstationary-m891ae67078" x="76.715941" y="96.996762" fill="#ffffff" stroke="#17365d" />
+     <use xlink:href="#tut_nonstationary-m891ae67078" x="109.84943" y="143.342126" fill="#ffffff" stroke="#17365d" />
+     <use xlink:href="#tut_nonstationary-m891ae67078" x="142.98292" y="161.741243" fill="#ffffff" stroke="#17365d" />
+     <use xlink:href="#tut_nonstationary-m891ae67078" x="176.116409" y="164.876525" fill="#ffffff" stroke="#17365d" />
+     <use xlink:href="#tut_nonstationary-m891ae67078" x="209.249898" y="165.124095" fill="#ffffff" stroke="#17365d" />
+    </g>
+   </g>
+   <g id="tut_nonstationary-line2d_12">
+    <defs>
+     <path id="tut_nonstationary-m499ca40bdc" d="M -2.1 2.1  L 2.1 2.1  L 2.1 -2.1  L -2.1 -2.1  z " stroke-linejoin="miter" />
+    </defs>
+    <g clip-path="url(#tut_nonstationary-p6138a2e1fe)">
+     <use xlink:href="#tut_nonstationary-m499ca40bdc" x="42.773738" y="61.302256" fill="#ffffff" stroke="#8e2a3f" stroke-linejoin="miter" />
+     <use xlink:href="#tut_nonstationary-m499ca40bdc" x="66.202653" y="80.969544" fill="#ffffff" stroke="#8e2a3f" stroke-linejoin="miter" />
+     <use xlink:href="#tut_nonstationary-m499ca40bdc" x="89.631567" y="117.536675" fill="#ffffff" stroke="#8e2a3f" stroke-linejoin="miter" />
+     <use xlink:href="#tut_nonstationary-m499ca40bdc" x="113.060482" y="146.354042" fill="#ffffff" stroke="#8e2a3f" stroke-linejoin="miter" />
+     <use xlink:href="#tut_nonstationary-m499ca40bdc" x="136.489397" y="159.964119" fill="#ffffff" stroke="#8e2a3f" stroke-linejoin="miter" />
+     <use xlink:href="#tut_nonstationary-m499ca40bdc" x="159.918312" y="164.140782" fill="#ffffff" stroke="#8e2a3f" stroke-linejoin="miter" />
+     <use xlink:href="#tut_nonstationary-m499ca40bdc" x="183.347227" y="165.000552" fill="#ffffff" stroke="#8e2a3f" stroke-linejoin="miter" />
+     <use xlink:href="#tut_nonstationary-m499ca40bdc" x="206.776141" y="165.12114" fill="#ffffff" stroke="#8e2a3f" stroke-linejoin="miter" />
+    </g>
+   </g>
+   <g id="tut_nonstationary-line2d_13">
+    <defs>
+     <path id="tut_nonstationary-mb34ac51de9" d="M -0 2.969848  L 2.969848 0  L 0 -2.969848  L -2.969848 -0  z " stroke-linejoin="miter" />
+    </defs>
+    <g clip-path="url(#tut_nonstationary-p6138a2e1fe)">
+     <use xlink:href="#tut_nonstationary-mb34ac51de9" x="42.20189" y="61.237341" fill="#ffffff" stroke="#007f86" stroke-linejoin="miter" />
+     <use xlink:href="#tut_nonstationary-mb34ac51de9" x="58.768635" y="71.593248" fill="#ffffff" stroke="#007f86" stroke-linejoin="miter" />
+     <use xlink:href="#tut_nonstationary-mb34ac51de9" x="75.335379" y="94.789916" fill="#ffffff" stroke="#007f86" stroke-linejoin="miter" />
+     <use xlink:href="#tut_nonstationary-mb34ac51de9" x="91.902124" y="120.948253" fill="#ffffff" stroke="#007f86" stroke-linejoin="miter" />
+     <use xlink:href="#tut_nonstationary-mb34ac51de9" x="108.468868" y="141.951192" fill="#ffffff" stroke="#007f86" stroke-linejoin="miter" />
+     <use xlink:href="#tut_nonstationary-mb34ac51de9" x="125.035613" y="154.974244" fill="#ffffff" stroke="#007f86" stroke-linejoin="miter" />
+     <use xlink:href="#tut_nonstationary-mb34ac51de9" x="141.602357" y="161.414807" fill="#ffffff" stroke="#007f86" stroke-linejoin="miter" />
+     <use xlink:href="#tut_nonstationary-mb34ac51de9" x="158.169102" y="163.996576" fill="#ffffff" stroke="#007f86" stroke-linejoin="miter" />
+     <use xlink:href="#tut_nonstationary-mb34ac51de9" x="174.735847" y="164.843208" fill="#ffffff" stroke="#007f86" stroke-linejoin="miter" />
+     <use xlink:href="#tut_nonstationary-mb34ac51de9" x="191.302591" y="165.071637" fill="#ffffff" stroke="#007f86" stroke-linejoin="miter" />
+     <use xlink:href="#tut_nonstationary-mb34ac51de9" x="207.869336" y="165.12254" fill="#ffffff" stroke="#007f86" stroke-linejoin="miter" />
+    </g>
+   </g>
+   <g id="tut_nonstationary-line2d_14">
+    <defs>
+     <path id="tut_nonstationary-mb777e8fc92" d="M 0 -2.1  L -2.1 2.1  L 2.1 2.1  z " stroke-linejoin="miter" />
+    </defs>
+    <g clip-path="url(#tut_nonstationary-p6138a2e1fe)">
+     <use xlink:href="#tut_nonstationary-mb777e8fc92" x="41.797533" y="61.204869" fill="#ffffff" stroke="#b66a19" stroke-linejoin="miter" />
+     <use xlink:href="#tut_nonstationary-mb777e8fc92" x="53.51199" y="66.520373" fill="#ffffff" stroke="#b66a19" stroke-linejoin="miter" />
+     <use xlink:href="#tut_nonstationary-mb777e8fc92" x="65.226448" y="79.617434" fill="#ffffff" stroke="#b66a19" stroke-linejoin="miter" />
+     <use xlink:href="#tut_nonstationary-mb777e8fc92" x="76.940905" y="97.357779" fill="#ffffff" stroke="#b66a19" stroke-linejoin="miter" />
+     <use xlink:href="#tut_nonstationary-mb777e8fc92" x="88.655363" y="116.041131" fill="#ffffff" stroke="#b66a19" stroke-linejoin="miter" />
+     <use xlink:href="#tut_nonstationary-mb777e8fc92" x="100.36982" y="132.634711" fill="#ffffff" stroke="#b66a19" stroke-linejoin="miter" />
+     <use xlink:href="#tut_nonstationary-mb777e8fc92" x="112.084277" y="145.471235" fill="#ffffff" stroke="#b66a19" stroke-linejoin="miter" />
+     <use xlink:href="#tut_nonstationary-mb777e8fc92" x="123.798735" y="154.261418" fill="#ffffff" stroke="#b66a19" stroke-linejoin="miter" />
+     <use xlink:href="#tut_nonstationary-mb777e8fc92" x="135.513192" y="159.639309" fill="#ffffff" stroke="#b66a19" stroke-linejoin="miter" />
+     <use xlink:href="#tut_nonstationary-mb777e8fc92" x="147.22765" y="162.59601" fill="#ffffff" stroke="#b66a19" stroke-linejoin="miter" />
+     <use xlink:href="#tut_nonstationary-mb777e8fc92" x="158.942107" y="164.062455" fill="#ffffff" stroke="#b66a19" stroke-linejoin="miter" />
+     <use xlink:href="#tut_nonstationary-mb777e8fc92" x="170.656564" y="164.720364" fill="#ffffff" stroke="#b66a19" stroke-linejoin="miter" />
+     <use xlink:href="#tut_nonstationary-mb777e8fc92" x="182.371022" y="164.987889" fill="#ffffff" stroke="#b66a19" stroke-linejoin="miter" />
+     <use xlink:href="#tut_nonstationary-mb777e8fc92" x="194.085479" y="165.086631" fill="#ffffff" stroke="#b66a19" stroke-linejoin="miter" />
+     <use xlink:href="#tut_nonstationary-mb777e8fc92" x="205.799937" y="165.119751" fill="#ffffff" stroke="#b66a19" stroke-linejoin="miter" />
+     <use xlink:href="#tut_nonstationary-mb777e8fc92" x="217.514394" y="165.129855" fill="#ffffff" stroke="#b66a19" stroke-linejoin="miter" />
+    </g>
+   </g>
+   <g id="tut_nonstationary-patch_3">
+    <path d="M 40.821328 170.331635  L 40.821328 50.776267  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="tut_nonstationary-patch_4">
+    <path d="M 40.821328 170.331635  L 217.53327 170.331635  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="tut_nonstationary-text_12">
+    <g transform="translate(40.821328 46.776267) scale(0.11 -0.11)" fill="#1c1c1c">
+     <defs>
+      <path id="tut_nonstationary-LinLibertineO-66" d="M 1120 781  L 1120 2496  L 1715 2496  C 1773 2496 1862 2522 1862 2579  L 1862 2707  C 1862 2733 1843 2746 1811 2746  L 1120 2746  L 1120 3110  C 1120 4096 1414 4250 1626 4250  C 1818 4250 1920 4173 2010 3949  C 2061 3834 2131 3744 2266 3744  C 2374 3744 2528 3878 2528 4006  C 2528 4115 2458 4230 2323 4333  C 2157 4448 1990 4467 1747 4467  C 1210 4467 614 4000 614 3002  L 614 2746  L 288 2746  C 173 2746 141 2669 141 2618  L 141 2534  C 141 2502 147 2496 173 2496  L 614 2496  L 614 781  C 614 250 512 224 166 198  C 128 160 128 26 166 -13  C 390 -6 614 0 870 0  C 1126 0 1434 -6 1658 -13  C 1696 26 1696 160 1658 198  C 1158 224 1120 250 1120 781  z " transform="scale(0.015625)" />
+      <path id="tut_nonstationary-LinLibertineO-2d" d="M 1734 1427  C 1818 1427 1907 1606 1907 1683  C 1907 1747 1882 1811 1818 1811  L 416 1811  C 339 1811 256 1664 256 1549  C 256 1485 294 1427 352 1427  L 1734 1427  z " transform="scale(0.015625)" />
+      <path id="tut_nonstationary-LinLibertineO-69" d="M 576 3834  C 576 3667 730 3501 883 3501  C 1062 3501 1216 3667 1216 3808  C 1216 3962 1082 4141 909 4141  C 755 4141 576 3987 576 3834  z M 1158 781  L 1158 2054  C 1158 2374 1184 2784 1184 2784  C 1184 2810 1152 2829 1101 2829  C 915 2758 666 2701 224 2643  C 211 2605 224 2502 237 2464  C 582 2426 653 2394 653 2029  L 653 781  C 653 250 582 230 192 198  C 154 160 154 26 192 -13  C 403 -6 653 0 909 0  C 1165 0 1408 -6 1619 -13  C 1658 26 1658 160 1619 198  C 1229 224 1158 250 1158 781  z " transform="scale(0.015625)" />
+      <path id="tut_nonstationary-LinLibertineO-6f" d="M 262 1312  C 262 659 698 -64 1606 -64  C 2016 -64 2323 77 2541 294  C 2829 570 2963 973 2963 1370  C 2963 2035 2598 2810 1619 2810  C 1197 2810 845 2637 614 2362  C 384 2086 262 1715 262 1312  z M 1523 2586  C 2074 2586 2413 2086 2413 1165  C 2413 358 1997 160 1696 160  C 1030 160 813 966 813 1459  C 813 2016 947 2586 1523 2586  z " transform="scale(0.015625)" />
+     </defs>
+     <use xlink:href="#tut_nonstationary-LinLibertineO-28" />
+     <use xlink:href="#tut_nonstationary-LinLibertineO-61" transform="translate(29.799988 0)" />
+     <use xlink:href="#tut_nonstationary-LinLibertineO-29" transform="translate(75.499985 0)" />
+     <use xlink:href="#tut_nonstationary-LinLibertineO-20" transform="translate(105.299973 0)" />
+     <use xlink:href="#tut_nonstationary-LinLibertineO-53" transform="translate(130.299957 0)" />
+     <use xlink:href="#tut_nonstationary-LinLibertineO-65" transform="translate(178.799942 0)" />
+     <use xlink:href="#tut_nonstationary-LinLibertineO-6c" transform="translate(223.499939 0)" />
+     <use xlink:href="#tut_nonstationary-LinLibertineO-66" transform="translate(249.899933 0)" />
+     <use xlink:href="#tut_nonstationary-LinLibertineO-2d" transform="translate(280.899918 0)" />
+     <use xlink:href="#tut_nonstationary-LinLibertineO-73" transform="translate(314.699905 0)" />
+     <use xlink:href="#tut_nonstationary-LinLibertineO-69" transform="translate(353.69989 0)" />
+     <use xlink:href="#tut_nonstationary-LinLibertineO-6d" transform="translate(380.799881 0)" />
+     <use xlink:href="#tut_nonstationary-LinLibertineO-69" transform="translate(459.799866 0)" />
+     <use xlink:href="#tut_nonstationary-LinLibertineO-6c" transform="translate(486.899857 0)" />
+     <use xlink:href="#tut_nonstationary-LinLibertineO-61" transform="translate(513.29985 0)" />
+     <use xlink:href="#tut_nonstationary-LinLibertineO-72" transform="translate(558.999847 0)" />
+     <use xlink:href="#tut_nonstationary-LinLibertineO-20" transform="translate(596.199844 0)" />
+     <use xlink:href="#tut_nonstationary-LinLibertineO-73" transform="translate(621.199829 0)" />
+     <use xlink:href="#tut_nonstationary-LinLibertineO-70" transform="translate(660.199814 0)" />
+     <use xlink:href="#tut_nonstationary-LinLibertineO-65" transform="translate(712.099808 0)" />
+     <use xlink:href="#tut_nonstationary-LinLibertineO-63" transform="translate(756.799805 0)" />
+     <use xlink:href="#tut_nonstationary-LinLibertineO-74" transform="translate(799.599792 0)" />
+     <use xlink:href="#tut_nonstationary-LinLibertineO-72" transform="translate(831.199783 0)" />
+     <use xlink:href="#tut_nonstationary-LinLibertineO-61" transform="translate(868.39978 0)" />
+     <use xlink:href="#tut_nonstationary-LinLibertineO-6c" transform="translate(914.099777 0)" />
+     <use xlink:href="#tut_nonstationary-LinLibertineO-20" transform="translate(940.499771 0)" />
+     <use xlink:href="#tut_nonstationary-LinLibertineO-63" transform="translate(965.499756 0)" />
+     <use xlink:href="#tut_nonstationary-LinLibertineO-6f" transform="translate(1008.299744 0)" />
+     <use xlink:href="#tut_nonstationary-LinLibertineO-6c" transform="translate(1058.699738 0)" />
+     <use xlink:href="#tut_nonstationary-LinLibertineO-6c" transform="translate(1085.099731 0)" />
+     <use xlink:href="#tut_nonstationary-LinLibertineO-61" transform="translate(1111.499725 0)" />
+     <use xlink:href="#tut_nonstationary-LinLibertineO-70" transform="translate(1157.199722 0)" />
+     <use xlink:href="#tut_nonstationary-LinLibertineO-73" transform="translate(1209.099716 0)" />
+     <use xlink:href="#tut_nonstationary-LinLibertineO-65" transform="translate(1248.099701 0)" />
+    </g>
+   </g>
+  </g>
+  <g id="tut_nonstationary-axes_2">
+   <g id="tut_nonstationary-patch_5">
+    <path d="M 253.510078 170.331635  L 430.22202 170.331635  L 430.22202 50.776267  L 253.510078 50.776267  L 253.510078 170.331635  z " fill="none" />
+   </g>
+   <g id="tut_nonstationary-matplotlib.axis_3">
+    <g id="tut_nonstationary-xtick_5">
+     <g id="tut_nonstationary-line2d_15">
+      <g>
+       <use xlink:href="#tut_nonstationary-mde984eda27" x="253.510078" y="170.331635" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_nonstationary-text_13">
+      <g transform="translate(251.277578 183.462338) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#tut_nonstationary-LinLibertineO-30" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_nonstationary-xtick_6">
+     <g id="tut_nonstationary-line2d_16">
+      <g>
+       <use xlink:href="#tut_nonstationary-mde984eda27" x="297.688064" y="170.331635" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_nonstationary-text_14">
+      <g transform="translate(293.270564 183.462338) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#tut_nonstationary-LinLibertineO-31" />
+       <use xlink:href="#tut_nonstationary-LinLibertineO-30" transform="translate(46.499985 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_nonstationary-xtick_7">
+     <g id="tut_nonstationary-line2d_17">
+      <g>
+       <use xlink:href="#tut_nonstationary-mde984eda27" x="341.866049" y="170.331635" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_nonstationary-text_15">
+      <g transform="translate(337.448549 183.462338) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#tut_nonstationary-LinLibertineO-32" />
+       <use xlink:href="#tut_nonstationary-LinLibertineO-30" transform="translate(46.499985 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_nonstationary-xtick_8">
+     <g id="tut_nonstationary-line2d_18">
+      <g>
+       <use xlink:href="#tut_nonstationary-mde984eda27" x="386.044035" y="170.331635" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_nonstationary-text_16">
+      <g transform="translate(381.626535 183.462338) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#tut_nonstationary-LinLibertineO-33" />
+       <use xlink:href="#tut_nonstationary-LinLibertineO-30" transform="translate(46.499985 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_nonstationary-xtick_9">
+     <g id="tut_nonstationary-line2d_19">
+      <g>
+       <use xlink:href="#tut_nonstationary-mde984eda27" x="430.22202" y="170.331635" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_nonstationary-text_17">
+      <g transform="translate(425.80452 183.462338) scale(0.095 -0.095)" fill="#1c1c1c">
+       <defs>
+        <path id="tut_nonstationary-LinLibertineO-34" d="M 1734 3245  L 1734 1402  L 512 1402  C 838 1926 1293 2637 1734 3245  z M 2752 1402  L 2221 1402  L 2221 3270  C 2221 3590 2221 3840 2234 3891  L 2221 3904  L 2016 3904  C 1971 3904 1933 3859 1914 3834  C 1510 3334 762 2285 179 1370  C 198 1274 237 1101 429 1101  L 1734 1101  L 1734 512  C 1734 218 1491 218 1216 198  C 1178 160 1178 26 1216 -13  C 1421 -6 1677 0 1971 0  C 2221 0 2464 -6 2669 -13  C 2707 26 2707 160 2669 198  C 2355 224 2221 211 2221 512  L 2221 1101  L 2662 1101  C 2752 1101 2848 1222 2848 1299  C 2848 1363 2822 1402 2752 1402  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#tut_nonstationary-LinLibertineO-34" />
+       <use xlink:href="#tut_nonstationary-LinLibertineO-30" transform="translate(46.499985 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_nonstationary-text_18">
+     <g transform="translate(320.042455 197.014604) scale(0.105 -0.105)" fill="#1c1c1c">
+      <defs>
+       <path id="tut_nonstationary-LinLibertineO-54" d="M 2240 781  L 2240 3226  C 2240 3635 2304 3878 2534 3878  L 2675 3878  C 3155 3878 3456 3712 3565 3219  C 3635 3219 3725 3226 3782 3251  C 3738 3546 3706 3872 3699 4160  C 3699 4166 3686 4179 3680 4179  C 3462 4160 2752 4128 2246 4128  L 1696 4128  C 1203 4128 448 4160 205 4179  C 192 4179 179 4166 179 4160  C 154 3872 90 3539 19 3232  C 83 3206 160 3200 237 3200  C 365 3712 659 3878 1082 3878  L 1395 3878  C 1632 3878 1696 3635 1696 3245  L 1696 781  C 1696 250 1587 218 1075 198  C 1037 160 1037 26 1075 -13  C 1389 -6 1709 0 1971 0  C 2214 0 2541 -6 2861 -13  C 2899 26 2899 160 2861 198  C 2349 218 2240 250 2240 781  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#tut_nonstationary-LinLibertineO-54" />
+      <use xlink:href="#tut_nonstationary-LinLibertineO-69" transform="translate(59.699997 0)" />
+      <use xlink:href="#tut_nonstationary-LinLibertineO-6d" transform="translate(86.799988 0)" />
+      <use xlink:href="#tut_nonstationary-LinLibertineO-65" transform="translate(165.799973 0)" />
+      <use xlink:href="#tut_nonstationary-LinLibertineO-20" transform="translate(210.499969 0)" />
+      <use xlink:href="#tut_nonstationary-LinLibertineO-20" transform="translate(235.499954 0)" />
+      <use xlink:href="#tut_nonstationary-LinLibertineO-74" transform="translate(260.499939 0)" />
+      <use xlink:href="#tut_nonstationary-LinLibertineO-20" transform="translate(292.09993 0)" />
+      <use xlink:href="#tut_nonstationary-LinLibertineO-28" transform="translate(317.099915 0)" />
+      <use xlink:href="#tut_nonstationary-LinLibertineO-73" transform="translate(346.899902 0)" />
+      <use xlink:href="#tut_nonstationary-LinLibertineO-29" transform="translate(385.899887 0)" />
+     </g>
+    </g>
+   </g>
+   <g id="tut_nonstationary-matplotlib.axis_4">
+    <g id="tut_nonstationary-ytick_6">
+     <g id="tut_nonstationary-line2d_20">
+      <g>
+       <use xlink:href="#tut_nonstationary-mb9e8cd3398" x="253.510078" y="170.331635" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_nonstationary-text_19">
+      <g transform="translate(237.320078 173.646987) scale(0.095 -0.095)" fill="#1c1c1c">
+       <defs>
+        <path id="tut_nonstationary-LinLibertineO-2212" d="M 2963 1446  C 3046 1446 3136 1594 3136 1658  C 3136 1709 3110 1766 3046 1766  L 544 1766  C 467 1766 384 1645 384 1549  C 384 1498 422 1446 480 1446  L 2963 1446  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#tut_nonstationary-LinLibertineO-2212" />
+       <use xlink:href="#tut_nonstationary-LinLibertineO-32" transform="translate(54.999985 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_nonstationary-ytick_7">
+     <g id="tut_nonstationary-line2d_21">
+      <g>
+       <use xlink:href="#tut_nonstationary-mb9e8cd3398" x="253.510078" y="140.442793" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_nonstationary-text_20">
+      <g transform="translate(237.320078 143.758145) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#tut_nonstationary-LinLibertineO-2212" transform="translate(0 0.203125)" />
+       <use xlink:href="#tut_nonstationary-LinLibertineO-31" transform="translate(54.999985 0.203125)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_nonstationary-ytick_8">
+     <g id="tut_nonstationary-line2d_22">
+      <g>
+       <use xlink:href="#tut_nonstationary-mb9e8cd3398" x="253.510078" y="110.553951" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_nonstationary-text_21">
+      <g transform="translate(242.545078 113.869302) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#tut_nonstationary-LinLibertineO-30" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_nonstationary-ytick_9">
+     <g id="tut_nonstationary-line2d_23">
+      <g>
+       <use xlink:href="#tut_nonstationary-mb9e8cd3398" x="253.510078" y="80.665109" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_nonstationary-text_22">
+      <g transform="translate(242.545078 83.98046) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#tut_nonstationary-LinLibertineO-31" transform="translate(0 0.203125)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_nonstationary-ytick_10">
+     <g id="tut_nonstationary-line2d_24">
+      <g>
+       <use xlink:href="#tut_nonstationary-mb9e8cd3398" x="253.510078" y="50.776267" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_nonstationary-text_23">
+      <g transform="translate(242.545078 54.091618) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#tut_nonstationary-LinLibertineO-32" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_nonstationary-text_24">
+     <g transform="translate(230.862422 130.793521) rotate(-90) scale(0.105 -0.105)" fill="#1c1c1c">
+      <defs>
+       <path id="tut_nonstationary-LinLibertineO-45" d="M 1798 2310  L 1216 2310  L 1216 3462  C 1216 3744 1293 3872 1638 3872  L 2118 3872  C 2598 3872 2701 3616 2842 3174  C 2918 3162 2989 3174 3053 3206  C 3021 3469 2925 4083 2912 4134  C 2912 4147 2906 4154 2886 4154  C 2778 4134 2726 4128 2573 4128  L 941 4128  C 742 4128 371 4134 115 4141  C 77 4102 77 3968 115 3930  C 563 3910 672 3878 672 3347  L 672 781  C 672 250 563 218 115 198  C 77 160 77 26 115 -13  C 352 -6 736 0 947 0  L 2323 0  C 2630 0 3142 -13 3142 -13  C 3232 307 3328 730 3379 1056  C 3309 1088 3238 1107 3155 1088  C 3027 627 2803 250 2317 250  L 1574 250  C 1306 250 1216 352 1216 653  L 1216 2067  L 1798 2067  C 2342 2067 2362 1920 2381 1632  C 2419 1594 2554 1594 2592 1632  C 2586 1798 2579 1971 2579 2195  C 2579 2374 2586 2592 2592 2746  C 2554 2784 2419 2784 2381 2746  C 2362 2394 2342 2310 1798 2310  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#tut_nonstationary-LinLibertineO-45" />
+      <use xlink:href="#tut_nonstationary-LinLibertineO-6c" transform="translate(55.699997 0)" />
+      <use xlink:href="#tut_nonstationary-LinLibertineO-65" transform="translate(82.099991 0)" />
+      <use xlink:href="#tut_nonstationary-LinLibertineO-76" transform="translate(126.799988 0)" />
+      <use xlink:href="#tut_nonstationary-LinLibertineO-61" transform="translate(176.499985 0)" />
+      <use xlink:href="#tut_nonstationary-LinLibertineO-74" transform="translate(222.199982 0)" />
+      <use xlink:href="#tut_nonstationary-LinLibertineO-69" transform="translate(253.799973 0)" />
+      <use xlink:href="#tut_nonstationary-LinLibertineO-6f" transform="translate(280.899963 0)" />
+      <use xlink:href="#tut_nonstationary-LinLibertineO-6e" transform="translate(331.299957 0)" />
+     </g>
+    </g>
+   </g>
+   <g id="tut_nonstationary-line2d_25">
+    <path d="M 253.510078 59.847443  L 253.730968 60.848431  L 253.951858 63.760397  L 254.393638 74.789238  L 255.056308 100.711539  L 256.160757 146.032826  L 256.602537 156.787588  L 256.823427 159.566225  L 257.044317 160.452961  L 257.265207 159.419151  L 257.486097 156.510526  L 257.927877 145.608846  L 258.590546 120.172101  L 259.694996 76.057097  L 260.136776 65.6905  L 260.357666 63.042173  L 260.578556 62.231417  L 260.799446 63.280392  L 261.020336 66.139261  L 261.462116 76.743824  L 262.124785 101.3056  L 263.229235 143.555279  L 263.671015 153.384316  L 263.891905 155.865922  L 264.112795 156.591611  L 264.333685 155.545714  L 264.554574 152.781102  L 264.996354 142.632197  L 265.659024 119.301177  L 266.763474 79.50418  L 267.205254 70.341439  L 267.426144 68.056559  L 267.647033 67.421754  L 267.867923 68.446451  L 268.088813 71.075925  L 268.530593 80.628144  L 269.193263 102.419917  L 270.297713 139.27113  L 270.739492 147.664443  L 270.960382 149.730154  L 271.181272 150.27175  L 271.402162 149.285561  L 271.623052 146.826911  L 272.064832 137.989478  L 272.727502 117.986288  L 273.831951 84.460757  L 274.273731 76.910435  L 274.494621 75.077915  L 274.715511 74.628271  L 274.936401 75.560123  L 275.157291 77.818827  L 275.599071 85.850845  L 276.261741 103.884847  L 277.1453 128.984879  L 277.58708 137.715336  L 278.02886 142.093037  L 278.24975 142.455519  L 278.47064 141.591744  L 278.69153 139.554425  L 279.13331 132.3875  L 279.795979 116.427614  L 280.679539 94.397639  L 281.121319 86.800723  L 281.563099 83.037303  L 281.783989 82.753843  L 282.004879 83.538416  L 282.225769 85.34142  L 282.667549 91.616818  L 283.330218 105.477367  L 284.213778 124.452904  L 284.655558 130.941234  L 285.097338 134.117252  L 285.318228 134.332869  L 285.539118 133.635577  L 285.980897 129.716448  L 286.643567 119.096759  L 287.968907 95.769093  L 288.410687 91.66256  L 288.631577 90.72298  L 288.852466 90.561423  L 289.073356 91.166706  L 289.515136 94.489342  L 290.177806 103.411824  L 291.282256 120.332953  L 291.724036 124.846793  L 292.165815 127.017041  L 292.386705 127.140399  L 292.607595 126.628314  L 293.049375 123.858353  L 293.712045 116.460483  L 294.816495 102.479212  L 295.258274 98.755398  L 295.700054 96.964869  L 295.920944 96.862379  L 296.141834 97.283656  L 296.583614 99.566  L 297.246284 105.670444  L 298.571623 118.985265  L 299.013403 121.33186  L 299.234293 121.873345  L 299.455183 121.973098  L 299.676073 121.636748  L 300.117853 119.758225  L 300.780523 114.666316  L 302.105862 103.357834  L 302.547642 101.305281  L 302.768532 100.812701  L 302.989422 100.697448  L 303.210312 100.958016  L 303.431202 101.579029  L 303.872982 103.776743  L 304.535651 108.717678  L 305.640101 117.050519  L 306.081881 118.979138  L 306.302771 119.469248  L 306.523661 119.617641  L 306.744551 119.420798  L 306.965441 118.887869  L 307.40722 116.910852  L 308.06989 112.303481  L 309.17434 104.1944  L 309.61612 102.214842  L 309.83701 101.680677  L 310.0579 101.482775  L 310.278789 101.630398  L 310.499679 102.120126  L 310.941459 104.049458  L 311.604129 108.734315  L 312.708579 117.344281  L 313.150359 119.547692  L 313.371248 120.170749  L 313.592138 120.432625  L 313.813028 120.317824  L 314.033918 119.824755  L 314.475698 117.768262  L 315.138368 112.597849  L 316.463707 101.321823  L 316.905487 99.436656  L 317.126377 99.0988  L 317.347267 99.198437  L 317.568157 99.741262  L 318.009937 102.094872  L 318.672607 108.140254  L 319.997946 121.580354  L 320.439726 123.871053  L 320.660616 124.293975  L 320.881506 124.191261  L 321.102396 123.554178  L 321.544176 120.744911  L 322.206846 113.468772  L 323.532185 97.201975  L 323.973965 94.42227  L 324.194855 93.908464  L 324.415745 94.032378  L 324.636635 94.804598  L 325.078415 98.210552  L 325.741084 107.025937  L 327.066424 126.673426  L 327.508204 130.00682  L 327.729094 130.613836  L 327.949984 130.451414  L 328.170874 129.508369  L 328.612653 125.38763  L 329.275323 114.783661  L 330.600663 91.331404  L 331.042443 87.400914  L 331.263333 86.701946  L 331.484222 86.918706  L 331.705112 88.061696  L 332.146892 92.987851  L 332.809562 105.561007  L 334.134902 133.095894  L 334.576681 137.643938  L 334.797571 138.430067  L 335.018461 138.14523  L 335.239351 136.780856  L 335.681131 130.989607  L 336.343801 116.342335  L 337.448251 88.666461  L 337.89003 81.483106  L 338.11092 79.441526  L 338.33181 78.576375  L 338.5527 78.940414  L 338.77359 80.539103  L 339.21537 87.221878  L 339.87804 103.968487  L 340.982489 135.309444  L 341.424269 143.357081  L 341.645159 145.619723  L 341.866049 146.552717  L 342.086939 146.101397  L 342.307829 144.264468  L 342.749609 136.697993  L 343.412279 117.907501  L 344.516728 83.069603  L 344.958508 74.217963  L 345.179398 71.75585  L 345.400288 70.768795  L 345.621178 71.312123  L 345.842068 73.382064  L 346.283848 81.790449  L 346.946517 102.490824  L 348.050967 140.523136  L 348.492747 150.087604  L 348.713637 152.719934  L 348.934527 153.745187  L 349.155417 153.10866  L 349.376307 150.819893  L 349.818086 141.643737  L 350.480756 119.240876  L 351.585206 78.439437  L 352.026986 68.28071  L 352.247876 65.51396  L 352.468766 64.467839  L 352.689656 65.195173  L 352.910545 67.680174  L 353.352325 77.520452  L 354.014995 101.352978  L 355.119445 144.391842  L 355.561225 155.003421  L 355.782114 157.863629  L 356.003004 158.912488  L 356.223894 158.100227  L 356.444784 155.449127  L 356.886564 145.073895  L 357.549234 120.139466  L 358.653684 75.480862  L 359.095463 64.575242  L 359.316353 61.666129  L 359.537243 60.63277  L 359.758133 61.520813  L 359.979023 64.301494  L 360.420803 75.061953  L 361.083473 100.728176  L 362.187922 146.326588  L 362.629702 157.356142  L 362.850592 160.267727  L 363.071482 161.267945  L 363.292372 160.316176  L 363.513262 157.447412  L 363.955042 146.466256  L 364.617712 120.466469  L 365.722161 74.644296  L 366.163941 63.665681  L 366.384831 60.798153  L 366.605721 59.847443  L 366.826611 60.848431  L 367.047501 63.760397  L 367.489281 74.789238  L 368.15195 100.711539  L 369.2564 146.032826  L 369.69818 156.787588  L 369.91907 159.566225  L 370.13996 160.452961  L 370.36085 159.419151  L 370.58174 156.510526  L 371.023519 145.608846  L 371.686189 120.172101  L 372.790639 76.057097  L 373.232419 65.6905  L 373.453309 63.042173  L 373.674199 62.231417  L 373.895089 63.280392  L 374.115978 66.139261  L 374.557758 76.743824  L 375.220428 101.3056  L 376.324878 143.555279  L 376.766658 153.384316  L 376.987548 155.865922  L 377.208437 156.591611  L 377.429327 155.545714  L 377.650217 152.781102  L 378.091997 142.632197  L 378.754667 119.301177  L 379.859117 79.50418  L 380.300896 70.341439  L 380.521786 68.056559  L 380.742676 67.421754  L 380.963566 68.446451  L 381.184456 71.075925  L 381.626236 80.628144  L 382.288906 102.419917  L 383.393355 139.27113  L 383.835135 147.664443  L 384.056025 149.730154  L 384.276915 150.27175  L 384.497805 149.285561  L 384.718695 146.826911  L 385.160475 137.989478  L 385.823145 117.986288  L 386.927594 84.460757  L 387.369374 76.910435  L 387.590264 75.077915  L 387.811154 74.628271  L 388.032044 75.560123  L 388.252934 77.818827  L 388.694714 85.850845  L 389.357383 103.884847  L 390.240943 128.984879  L 390.682723 137.715336  L 391.124503 142.093037  L 391.345393 142.455519  L 391.566283 141.591744  L 391.787173 139.554425  L 392.228952 132.3875  L 392.891622 116.427614  L 393.775182 94.397639  L 394.216962 86.800723  L 394.658742 83.037303  L 394.879632 82.753843  L 395.100522 83.538416  L 395.321411 85.34142  L 395.763191 91.616818  L 396.425861 105.477367  L 397.309421 124.452904  L 397.751201 130.941234  L 398.192981 134.117252  L 398.41387 134.332869  L 398.63476 133.635577  L 399.07654 129.716448  L 399.73921 119.096759  L 401.06455 95.769093  L 401.506329 91.66256  L 401.727219 90.72298  L 401.948109 90.561423  L 402.168999 91.166706  L 402.610779 94.489342  L 403.273449 103.411824  L 404.377899 120.332953  L 404.819678 124.846793  L 405.261458 127.017041  L 405.482348 127.140399  L 405.703238 126.628314  L 406.145018 123.858353  L 406.807688 116.460483  L 407.912137 102.479212  L 408.353917 98.755398  L 408.795697 96.964869  L 409.016587 96.862379  L 409.237477 97.283656  L 409.679257 99.566  L 410.341927 105.670444  L 411.667266 118.985265  L 412.109046 121.33186  L 412.329936 121.873345  L 412.550826 121.973098  L 412.771716 121.636748  L 413.213496 119.758225  L 413.876165 114.666316  L 415.201505 103.357834  L 415.643285 101.305281  L 415.864175 100.812701  L 416.085065 100.697448  L 416.305955 100.958016  L 416.526845 101.579029  L 416.968624 103.776743  L 417.631294 108.717678  L 418.735744 117.050519  L 419.177524 118.979138  L 419.398414 119.469248  L 419.619303 119.617641  L 419.840193 119.420798  L 420.061083 118.887869  L 420.502863 116.910852  L 421.165533 112.303481  L 422.269983 104.1944  L 422.711762 102.214842  L 422.932652 101.680677  L 423.153542 101.482775  L 423.374432 101.630398  L 423.595322 102.120126  L 424.037102 104.049458  L 424.699772 108.734315  L 425.804221 117.344281  L 426.246001 119.547692  L 426.466891 120.170749  L 426.687781 120.432625  L 426.908671 120.317824  L 427.129561 119.824755  L 427.571341 117.768262  L 428.234011 112.597849  L 429.55935 101.321823  L 430.00113 99.436656  L 430.22202 99.0988  L 430.22202 99.0988  " clip-path="url(#tut_nonstationary-pafe8bfbfe6)" fill="none" stroke="#c7cdd4" stroke-width="0.9" stroke-linecap="square" />
+   </g>
+   <g id="tut_nonstationary-line2d_26">
+    <path d="M 253.510078 59.847443  L 255.277198 60.152418  L 257.265207 60.731426  L 259.253216 61.553346  L 261.241226 62.608164  L 263.450125 64.037609  L 265.879914 65.897914  L 268.530593 68.232469  L 271.402162 71.063544  L 274.936401 74.874554  L 280.458649 81.216741  L 286.422677 87.990573  L 289.956916 91.673167  L 292.828485 94.359808  L 295.479164 96.532493  L 297.908954 98.223401  L 300.117853 99.484065  L 302.105862 100.377104  L 304.093871 101.029933  L 306.081881 101.434594  L 307.849 101.581899  L 309.61612 101.527765  L 311.383239 101.272711  L 313.371248 100.748749  L 315.359258 99.980045  L 317.347267 98.975969  L 319.556166 97.599249  L 321.765066 95.967824  L 324.194855 93.908464  L 327.066424 91.167224  L 330.379773 87.677615  L 335.018461 82.422127  L 343.412279 72.860896  L 346.725627 69.439543  L 349.597197 66.777336  L 352.247876 64.631575  L 354.677665 62.968522  L 356.886564 61.735378  L 358.874573 60.868543  L 360.862583 60.242951  L 362.850592 59.866225  L 364.617712 59.744061  L 366.384831 59.823379  L 368.15195 60.103414  L 370.13996 60.654941  L 372.127969 61.450313  L 374.115978 62.479837  L 376.324878 63.883025  L 378.754667 65.717147  L 381.405346 68.026905  L 384.276915 70.836152  L 387.811154 74.628271  L 393.112512 80.703297  L 399.51832 87.990573  L 403.052559 91.673167  L 405.924128 94.359808  L 408.574807 96.532493  L 411.004596 98.223401  L 413.213496 99.484065  L 415.201505 100.377104  L 417.189514 101.029933  L 419.177524 101.434594  L 420.944643 101.581899  L 422.711762 101.527765  L 424.478882 101.272711  L 426.466891 100.748749  L 428.454901 99.980045  L 430.22202 99.0988  L 430.22202 99.0988  " clip-path="url(#tut_nonstationary-pafe8bfbfe6)" fill="none" stroke="#17365d" stroke-width="1.45" stroke-linecap="square" />
+   </g>
+   <g id="tut_nonstationary-line2d_27">
+    <path d="M 253.510078 161.260459  L 255.277198 160.955484  L 257.265207 160.376476  L 259.253216 159.554556  L 261.241226 158.499738  L 263.450125 157.070293  L 265.879914 155.209988  L 268.530593 152.875433  L 271.402162 150.044358  L 274.936401 146.233348  L 280.458649 139.891161  L 286.422677 133.117329  L 289.956916 129.434735  L 292.828485 126.748094  L 295.479164 124.575409  L 297.908954 122.884501  L 300.117853 121.623837  L 302.105862 120.730797  L 304.093871 120.077969  L 306.081881 119.673308  L 307.849 119.526003  L 309.61612 119.580137  L 311.383239 119.83519  L 313.371248 120.359153  L 315.359258 121.127856  L 317.347267 122.131933  L 319.556166 123.508653  L 321.765066 125.140078  L 324.194855 127.199438  L 327.066424 129.940678  L 330.379773 133.430287  L 335.018461 138.685775  L 343.412279 148.247006  L 346.725627 151.668359  L 349.597197 154.330566  L 352.247876 156.476327  L 354.677665 158.13938  L 356.886564 159.372524  L 358.874573 160.239358  L 360.862583 160.864951  L 362.850592 161.241677  L 364.617712 161.363841  L 366.384831 161.284523  L 368.15195 161.004488  L 370.13996 160.452961  L 372.127969 159.657589  L 374.115978 158.628065  L 376.324878 157.224877  L 378.754667 155.390754  L 381.405346 153.080997  L 384.276915 150.27175  L 387.811154 146.47963  L 393.112512 140.404605  L 399.51832 133.117329  L 403.052559 129.434735  L 405.924128 126.748094  L 408.574807 124.575409  L 411.004596 122.884501  L 413.213496 121.623837  L 415.201505 120.730797  L 417.189514 120.077969  L 419.177524 119.673308  L 420.944643 119.526003  L 422.711762 119.580137  L 424.478882 119.83519  L 426.466891 120.359153  L 428.454901 121.127856  L 430.22202 122.009102  L 430.22202 122.009102  " clip-path="url(#tut_nonstationary-pafe8bfbfe6)" fill="none" stroke="#17365d" stroke-width="1.45" stroke-linecap="square" />
+   </g>
+   <g id="tut_nonstationary-patch_6">
+    <path d="M 253.510078 170.331635  L 253.510078 50.776267  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="tut_nonstationary-patch_7">
+    <path d="M 253.510078 170.331635  L 430.22202 170.331635  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="tut_nonstationary-text_25">
+    <g transform="translate(253.510078 46.776267) scale(0.11 -0.11)" fill="#1c1c1c">
+     <defs>
+      <path id="tut_nonstationary-LinLibertineO-57" d="M 5184 3616  L 4179 832  L 4160 845  L 3283 3546  C 3168 3885 3398 3910 3616 3930  C 3654 3968 3654 4102 3616 4141  C 3354 4134 3072 4128 2816 4128  C 2605 4128 2381 4134 2176 4141  C 2138 4102 2138 3968 2176 3930  C 2515 3910 2656 3706 2714 3546  L 2861 3123  C 2880 3046 2906 2982 2906 2925  C 2906 2854 2893 2803 2848 2701  L 2016 819  L 1990 826  L 1056 3661  C 979 3885 1152 3917 1376 3930  C 1414 3968 1414 4102 1376 4141  C 1165 4134 883 4128 634 4128  C 410 4128 224 4134 38 4141  C 0 4102 0 3968 38 3930  C 326 3910 371 3898 493 3558  L 1696 96  C 1728 -6 1760 -77 1837 -77  C 1920 -77 1952 -13 2003 96  L 2957 2240  C 3008 2368 3034 2400 3066 2400  C 3091 2400 3117 2330 3155 2221  L 3891 96  C 3923 -13 3962 -77 4038 -77  C 4109 -77 4154 -6 4186 90  L 5472 3539  C 5549 3757 5670 3910 6022 3930  C 6061 3968 6061 4102 6022 4141  C 5837 4134 5632 4128 5466 4128  C 5299 4128 5018 4134 4762 4141  C 4723 4102 4723 3968 4762 3930  C 5024 3910 5280 3885 5184 3616  z " transform="scale(0.015625)" />
+      <path id="tut_nonstationary-LinLibertineO-67" d="M 2042 1786  C 2042 1190 1741 1069 1504 1069  C 966 1069 909 1523 909 1933  C 909 2381 1069 2611 1421 2611  C 1824 2611 2042 2317 2042 1786  z M 845 -64  C 915 -83 1018 -96 1101 -96  C 1299 -96 1478 -77 1568 -77  C 1888 -77 2157 -83 2342 -186  C 2592 -326 2669 -416 2669 -582  C 2669 -1043 1990 -1286 1414 -1286  C 1184 -1286 646 -1101 646 -666  C 646 -448 659 -288 845 -64  z M 2842 2477  C 2963 2477 3078 2592 3078 2720  C 3078 2854 2957 2957 2784 2957  C 2618 2957 2310 2848 2144 2630  C 2067 2682 1856 2810 1478 2810  C 909 2810 384 2426 384 1837  C 384 1491 538 1293 717 1120  C 538 966 435 691 435 474  C 435 243 563 64 730 -19  C 384 -224 205 -518 205 -794  C 205 -1350 730 -1523 1222 -1523  C 2086 -1523 3021 -1107 3021 -416  C 3021 -211 2925 -51 2739 102  C 2490 307 2042 314 1805 314  C 1690 314 1530 301 1376 282  C 1280 275 1216 269 1184 269  C 998 269 774 358 774 634  C 774 762 813 896 890 1005  C 1043 915 1222 870 1472 870  C 2035 870 2554 1222 2554 1850  C 2554 2150 2464 2323 2278 2515  C 2323 2579 2451 2669 2534 2669  C 2579 2669 2624 2650 2662 2592  C 2688 2541 2771 2477 2842 2477  z " transform="scale(0.015625)" />
+      <path id="tut_nonstationary-LinLibertineO-48" d="M 3955 781  L 3955 3347  C 3955 3878 4064 3910 4512 3930  C 4550 3968 4550 4102 4512 4141  C 4250 4134 3923 4128 3680 4128  C 3437 4128 3136 4134 2854 4141  C 2816 4102 2816 3968 2854 3930  C 3302 3910 3411 3878 3411 3347  L 3411 2323  L 1222 2323  L 1222 3347  C 1222 3878 1331 3910 1779 3930  C 1818 3968 1818 4102 1779 4141  C 1536 4134 1274 4128 947 4128  C 627 4128 365 4134 122 4141  C 83 4102 83 3968 122 3930  C 570 3910 678 3878 678 3347  L 678 781  C 678 250 570 218 122 198  C 83 160 83 26 122 -13  C 403 -6 710 0 954 0  C 1184 0 1498 -6 1779 -13  C 1818 26 1818 160 1779 198  C 1331 218 1222 250 1222 781  L 1222 2054  L 3411 2054  L 3411 781  C 3411 250 3302 218 2854 198  C 2816 160 2816 26 2854 -13  C 3142 -6 3443 0 3686 0  C 3923 0 4230 -6 4512 -13  C 4550 26 4550 160 4512 198  C 4064 218 3955 250 3955 781  z " transform="scale(0.015625)" />
+     </defs>
+     <use xlink:href="#tut_nonstationary-LinLibertineO-28" />
+     <use xlink:href="#tut_nonstationary-LinLibertineO-62" transform="translate(29.799988 0)" />
+     <use xlink:href="#tut_nonstationary-LinLibertineO-29" transform="translate(79.099976 0)" />
+     <use xlink:href="#tut_nonstationary-LinLibertineO-20" transform="translate(108.899963 0)" />
+     <use xlink:href="#tut_nonstationary-LinLibertineO-57" transform="translate(133.899948 0)" />
+     <use xlink:href="#tut_nonstationary-LinLibertineO-61" transform="translate(228.999939 0)" />
+     <use xlink:href="#tut_nonstationary-LinLibertineO-76" transform="translate(274.699936 0)" />
+     <use xlink:href="#tut_nonstationary-LinLibertineO-65" transform="translate(324.399933 0)" />
+     <use xlink:href="#tut_nonstationary-LinLibertineO-20" transform="translate(369.09993 0)" />
+     <use xlink:href="#tut_nonstationary-LinLibertineO-67" transform="translate(394.099915 0)" />
+     <use xlink:href="#tut_nonstationary-LinLibertineO-72" transform="translate(444.099899 0)" />
+     <use xlink:href="#tut_nonstationary-LinLibertineO-6f" transform="translate(481.299896 0)" />
+     <use xlink:href="#tut_nonstationary-LinLibertineO-75" transform="translate(531.69989 0)" />
+     <use xlink:href="#tut_nonstationary-LinLibertineO-70" transform="translate(584.799881 0)" />
+     <use xlink:href="#tut_nonstationary-LinLibertineO-20" transform="translate(636.699875 0)" />
+     <use xlink:href="#tut_nonstationary-LinLibertineO-61" transform="translate(661.69986 0)" />
+     <use xlink:href="#tut_nonstationary-LinLibertineO-6e" transform="translate(707.399857 0)" />
+     <use xlink:href="#tut_nonstationary-LinLibertineO-64" transform="translate(761.599854 0)" />
+     <use xlink:href="#tut_nonstationary-LinLibertineO-20" transform="translate(812.199844 0)" />
+     <use xlink:href="#tut_nonstationary-LinLibertineO-48" transform="translate(837.199829 0)" />
+     <use xlink:href="#tut_nonstationary-LinLibertineO-69" transform="translate(910.199814 0)" />
+     <use xlink:href="#tut_nonstationary-LinLibertineO-6c" transform="translate(937.299805 0)" />
+     <use xlink:href="#tut_nonstationary-LinLibertineO-62" transform="translate(963.699799 0)" />
+     <use xlink:href="#tut_nonstationary-LinLibertineO-65" transform="translate(1012.999786 0)" />
+     <use xlink:href="#tut_nonstationary-LinLibertineO-72" transform="translate(1057.699783 0)" />
+     <use xlink:href="#tut_nonstationary-LinLibertineO-74" transform="translate(1094.89978 0)" />
+     <use xlink:href="#tut_nonstationary-LinLibertineO-20" transform="translate(1126.499771 0)" />
+     <use xlink:href="#tut_nonstationary-LinLibertineO-65" transform="translate(1151.499756 0)" />
+     <use xlink:href="#tut_nonstationary-LinLibertineO-6e" transform="translate(1196.199753 0)" />
+     <use xlink:href="#tut_nonstationary-LinLibertineO-76" transform="translate(1250.39975 0)" />
+     <use xlink:href="#tut_nonstationary-LinLibertineO-65" transform="translate(1300.099747 0)" />
+     <use xlink:href="#tut_nonstationary-LinLibertineO-6c" transform="translate(1344.799744 0)" />
+     <use xlink:href="#tut_nonstationary-LinLibertineO-6f" transform="translate(1371.199738 0)" />
+     <use xlink:href="#tut_nonstationary-LinLibertineO-70" transform="translate(1421.599731 0)" />
+     <use xlink:href="#tut_nonstationary-LinLibertineO-65" transform="translate(1473.499725 0)" />
+    </g>
+   </g>
+  </g>
+  <g id="tut_nonstationary-legend_1">
+   <g id="tut_nonstationary-line2d_28">
+    <path d="M 40.720229 11.000703  L 52.120229 11.000703  L 63.520229 11.000703  " fill="none" stroke="#1c1c1c" stroke-width="1.2" stroke-linecap="square" />
+   </g>
+   <g id="tut_nonstationary-text_26">
+    <g transform="translate(69.220229 14.325703) scale(0.095 -0.095)" fill="#1c1c1c">
+     <defs>
+      <path id="tut_nonstationary-LinLibertineO-4d" d="M 4237 742  C 4269 224 4250 218 3834 198  C 3795 160 3795 26 3834 -13  C 4070 -6 4326 0 4518 0  C 4710 0 4998 -6 5216 -13  C 5254 26 5254 160 5216 198  C 4781 218 4755 243 4723 774  L 4531 3469  C 4506 3814 4538 3904 4973 3930  C 5011 3968 5011 4102 4973 4141  L 4134 4128  L 2778 883  C 2752 819 2733 794 2720 794  C 2707 794 2688 826 2669 877  L 1357 4128  L 429 4141  C 390 4102 390 3968 429 3930  C 870 3904 909 3891 864 3411  L 602 774  C 570 390 493 230 128 198  C 90 160 90 26 128 -13  C 320 -6 525 0 678 0  C 832 0 1088 -6 1280 -13  C 1318 26 1318 160 1280 198  C 858 230 819 422 858 787  L 1101 3354  L 1114 3354  L 2438 32  C 2451 -19 2496 -64 2534 -64  C 2573 -64 2598 -19 2624 32  L 4064 3418  L 4077 3418  L 4237 742  z " transform="scale(0.015625)" />
+      <path id="tut_nonstationary-LinLibertineO-78" d="M 1165 2291  C 1018 2502 1062 2515 1350 2547  C 1389 2586 1389 2720 1350 2758  C 1178 2752 896 2746 704 2746  C 512 2746 320 2752 154 2758  C 115 2720 115 2586 154 2547  C 371 2528 550 2419 730 2157  L 1286 1344  C 1312 1293 1312 1274 1293 1248  L 755 557  C 499 230 358 211 134 198  C 96 160 96 26 134 -13  C 262 -6 403 0 595 0  C 787 0 966 -6 1133 -13  C 1171 26 1171 160 1133 198  C 902 218 845 243 992 454  L 1395 1037  C 1446 1107 1466 1101 1510 1050  L 1882 538  C 2099 230 1997 218 1798 198  C 1760 160 1760 26 1798 -13  C 1990 -6 2202 0 2432 0  C 2675 0 2848 -6 3002 -13  C 3040 26 3040 160 3002 198  C 2707 218 2618 237 2362 602  L 1786 1414  C 1754 1446 1754 1472 1786 1510  L 2323 2195  C 2560 2496 2707 2528 2944 2547  C 2982 2586 2982 2720 2944 2758  C 2816 2752 2669 2746 2477 2746  C 2285 2746 2106 2752 1939 2758  C 1901 2720 1901 2586 1939 2547  C 2170 2522 2246 2496 2093 2285  L 1677 1702  C 1626 1638 1600 1638 1555 1715  L 1165 2291  z " transform="scale(0.015625)" />
+      <path id="tut_nonstationary-LinLibertineO-b2" d="M 467 3757  C 531 3757 621 3776 640 3891  C 646 3936 627 4019 653 4077  C 685 4154 762 4211 960 4211  C 1075 4211 1280 4166 1280 3866  C 1280 3520 1126 3373 838 3142  C 531 2906 288 2637 288 2330  L 1606 2330  C 1658 2496 1696 2701 1728 2931  C 1690 2950 1638 2963 1574 2963  C 1504 2784 1414 2534 1216 2534  L 685 2534  C 742 2746 838 2918 1107 3110  C 1466 3366 1677 3578 1677 3872  C 1677 4282 1306 4403 986 4403  C 480 4403 301 4077 301 3910  C 301 3827 390 3757 467 3757  z " transform="scale(0.015625)" />
+     </defs>
+     <use xlink:href="#tut_nonstationary-LinLibertineO-4d" />
+     <use xlink:href="#tut_nonstationary-LinLibertineO-61" transform="translate(83.899994 0)" />
+     <use xlink:href="#tut_nonstationary-LinLibertineO-73" transform="translate(129.599991 0)" />
+     <use xlink:href="#tut_nonstationary-LinLibertineO-74" transform="translate(168.599976 0)" />
+     <use xlink:href="#tut_nonstationary-LinLibertineO-65" transform="translate(200.199966 0)" />
+     <use xlink:href="#tut_nonstationary-LinLibertineO-72" transform="translate(244.899963 0)" />
+     <use xlink:href="#tut_nonstationary-LinLibertineO-20" transform="translate(282.09996 0)" />
+     <use xlink:href="#tut_nonstationary-LinLibertineO-20" transform="translate(307.099945 0)" />
+     <use xlink:href="#tut_nonstationary-LinLibertineO-65" transform="translate(332.09993 0)" />
+     <use xlink:href="#tut_nonstationary-LinLibertineO-78" transform="translate(376.799927 0)" />
+     <use xlink:href="#tut_nonstationary-LinLibertineO-70" transform="translate(425.799911 0)" />
+     <use xlink:href="#tut_nonstationary-LinLibertineO-28" transform="translate(477.699905 0)" />
+     <use xlink:href="#tut_nonstationary-LinLibertineO-2212" transform="translate(507.499893 0)" />
+     <use xlink:href="#tut_nonstationary-LinLibertineO-3be" transform="translate(562.499878 0)" />
+     <use xlink:href="#tut_nonstationary-LinLibertineO-b2" transform="translate(605.099869 0)" />
+     <use xlink:href="#tut_nonstationary-LinLibertineO-29" transform="translate(635.799866 0)" />
+    </g>
+   </g>
+   <g id="tut_nonstationary-line2d_29">
+    <g>
+     <use xlink:href="#tut_nonstationary-m891ae67078" x="52.120229" y="23.199297" fill="#ffffff" stroke="#17365d" />
+    </g>
+   </g>
+   <g id="tut_nonstationary-text_27">
+    <g transform="translate(69.220229 26.524297) scale(0.095 -0.095)" fill="#1c1c1c">
+     <use xlink:href="#tut_nonstationary-LinLibertineO-74" />
+     <use xlink:href="#tut_nonstationary-LinLibertineO-20" transform="translate(31.599991 0)" />
+     <use xlink:href="#tut_nonstationary-LinLibertineO-3d" transform="translate(56.599976 0)" />
+     <use xlink:href="#tut_nonstationary-LinLibertineO-20" transform="translate(111.59996 0)" />
+     <use xlink:href="#tut_nonstationary-LinLibertineO-31" transform="translate(136.599945 0)" />
+    </g>
+   </g>
+   <g id="tut_nonstationary-line2d_30">
+    <g>
+     <use xlink:href="#tut_nonstationary-m499ca40bdc" x="156.203119" y="11.000703" fill="#ffffff" stroke="#8e2a3f" stroke-linejoin="miter" />
+    </g>
+   </g>
+   <g id="tut_nonstationary-text_28">
+    <g transform="translate(173.303119 14.325703) scale(0.095 -0.095)" fill="#1c1c1c">
+     <use xlink:href="#tut_nonstationary-LinLibertineO-74" />
+     <use xlink:href="#tut_nonstationary-LinLibertineO-20" transform="translate(31.599991 0)" />
+     <use xlink:href="#tut_nonstationary-LinLibertineO-3d" transform="translate(56.599976 0)" />
+     <use xlink:href="#tut_nonstationary-LinLibertineO-20" transform="translate(111.59996 0)" />
+     <use xlink:href="#tut_nonstationary-LinLibertineO-32" transform="translate(136.599945 0)" />
+    </g>
+   </g>
+   <g id="tut_nonstationary-line2d_31">
+    <g>
+     <use xlink:href="#tut_nonstationary-mb34ac51de9" x="156.203119" y="23.199297" fill="#ffffff" stroke="#007f86" stroke-linejoin="miter" />
+    </g>
+   </g>
+   <g id="tut_nonstationary-text_29">
+    <g transform="translate(173.303119 26.524297) scale(0.095 -0.095)" fill="#1c1c1c">
+     <use xlink:href="#tut_nonstationary-LinLibertineO-74" />
+     <use xlink:href="#tut_nonstationary-LinLibertineO-20" transform="translate(31.599991 0)" />
+     <use xlink:href="#tut_nonstationary-LinLibertineO-3d" transform="translate(56.599976 0)" />
+     <use xlink:href="#tut_nonstationary-LinLibertineO-20" transform="translate(111.59996 0)" />
+     <use xlink:href="#tut_nonstationary-LinLibertineO-34" transform="translate(136.599945 0)" />
+    </g>
+   </g>
+   <g id="tut_nonstationary-line2d_32">
+    <g>
+     <use xlink:href="#tut_nonstationary-mb777e8fc92" x="214.447026" y="11.000703" fill="#ffffff" stroke="#b66a19" stroke-linejoin="miter" />
+    </g>
+   </g>
+   <g id="tut_nonstationary-text_30">
+    <g transform="translate(231.547026 14.325703) scale(0.095 -0.095)" fill="#1c1c1c">
+     <defs>
+      <path id="tut_nonstationary-LinLibertineO-38" d="M 1498 3680  C 1914 3680 2067 3405 2067 3110  C 2067 2765 1728 2477 1555 2349  L 1357 2470  C 954 2733 909 2944 909 3142  C 909 3437 1114 3680 1498 3680  z M 2515 3104  C 2515 3565 2157 3904 1530 3904  C 877 3904 454 3514 454 3021  C 454 2662 627 2400 1018 2157  L 1178 2054  C 992 1952 826 1843 666 1702  C 403 1472 294 1184 294 934  C 294 282 755 -64 1434 -64  C 2272 -64 2682 550 2682 1037  C 2682 1408 2522 1728 2182 1939  L 1728 2214  C 2029 2362 2515 2694 2515 3104  z M 1446 160  C 1158 160 723 358 723 934  C 723 1126 806 1574 1357 1939  L 1658 1760  C 2054 1517 2214 1216 2214 909  C 2214 269 1734 160 1446 160  z " transform="scale(0.015625)" />
+     </defs>
+     <use xlink:href="#tut_nonstationary-LinLibertineO-74" />
+     <use xlink:href="#tut_nonstationary-LinLibertineO-20" transform="translate(31.599991 0)" />
+     <use xlink:href="#tut_nonstationary-LinLibertineO-3d" transform="translate(56.599976 0)" />
+     <use xlink:href="#tut_nonstationary-LinLibertineO-20" transform="translate(111.59996 0)" />
+     <use xlink:href="#tut_nonstationary-LinLibertineO-38" transform="translate(136.599945 0)" />
+    </g>
+   </g>
+   <g id="tut_nonstationary-line2d_33">
+    <path d="M 203.047026 23.199297  L 214.447026 23.199297  L 225.847026 23.199297  " fill="none" stroke="#c7cdd4" stroke-width="0.9" stroke-linecap="square" />
+   </g>
+   <g id="tut_nonstationary-text_31">
+    <g transform="translate(231.547026 26.524297) scale(0.095 -0.095)" fill="#1c1c1c">
+     <use xlink:href="#tut_nonstationary-LinLibertineO-45" />
+     <use xlink:href="#tut_nonstationary-LinLibertineO-6c" transform="translate(55.699997 0)" />
+     <use xlink:href="#tut_nonstationary-LinLibertineO-65" transform="translate(82.099991 0)" />
+     <use xlink:href="#tut_nonstationary-LinLibertineO-76" transform="translate(126.799988 0)" />
+     <use xlink:href="#tut_nonstationary-LinLibertineO-61" transform="translate(176.499985 0)" />
+     <use xlink:href="#tut_nonstationary-LinLibertineO-74" transform="translate(222.199982 0)" />
+     <use xlink:href="#tut_nonstationary-LinLibertineO-69" transform="translate(253.799973 0)" />
+     <use xlink:href="#tut_nonstationary-LinLibertineO-6f" transform="translate(280.899963 0)" />
+     <use xlink:href="#tut_nonstationary-LinLibertineO-6e" transform="translate(331.299957 0)" />
+    </g>
+   </g>
+   <g id="tut_nonstationary-line2d_34">
+    <path d="M 280.52101 11.000703  L 291.92101 11.000703  L 303.32101 11.000703  " fill="none" stroke="#17365d" stroke-width="1.45" stroke-linecap="square" />
+   </g>
+   <g id="tut_nonstationary-text_32">
+    <g transform="translate(309.02101 14.325703) scale(0.095 -0.095)" fill="#1c1c1c">
+     <defs>
+      <path id="tut_nonstationary-LinLibertineO-b1" d="M 1600 3328  L 1600 2310  L 544 2310  C 467 2310 384 2189 384 2093  C 384 2042 422 1990 480 1990  L 1600 1990  L 1600 902  C 1600 845 1651 806 1702 806  C 1798 806 1920 890 1920 966  L 1920 1990  L 2963 1990  C 3046 1990 3136 2138 3136 2202  C 3136 2253 3110 2310 3046 2310  L 1920 2310  L 1920 3411  C 1920 3475 1862 3501 1811 3501  C 1747 3501 1600 3411 1600 3328  z M 2963 237  C 3046 237 3136 384 3136 448  C 3136 499 3110 557 3046 557  L 544 557  C 467 557 384 435 384 339  C 384 288 422 237 480 237  L 2963 237  z " transform="scale(0.015625)" />
+      <path id="tut_nonstationary-LinLibertineO-41" d="M 1683 1811  C 1542 1811 1498 1830 1517 1894  L 2176 3552  L 2214 3552  L 2816 1811  L 1683 1811  z M 992 506  L 1344 1434  C 1376 1517 1414 1542 1568 1542  L 2918 1542  L 3290 461  C 3360 237 3117 218 2816 198  C 2778 160 2778 26 2816 -13  C 3053 -6 3405 0 3654 0  C 3917 0 4160 -6 4384 -13  C 4422 26 4422 160 4384 198  C 4134 218 3917 237 3808 550  L 2490 4211  C 2394 4154 2221 4083 2138 4083  L 685 653  C 518 256 320 218 45 198  C 6 160 6 26 45 -13  C 211 -6 416 0 614 0  C 877 0 1197 -6 1434 -13  C 1472 26 1472 160 1434 198  C 1190 211 890 237 992 506  z " transform="scale(0.015625)" />
+     </defs>
+     <use xlink:href="#tut_nonstationary-LinLibertineO-48" />
+     <use xlink:href="#tut_nonstationary-LinLibertineO-69" transform="translate(72.999985 0)" />
+     <use xlink:href="#tut_nonstationary-LinLibertineO-6c" transform="translate(100.099976 0)" />
+     <use xlink:href="#tut_nonstationary-LinLibertineO-62" transform="translate(126.499969 0)" />
+     <use xlink:href="#tut_nonstationary-LinLibertineO-65" transform="translate(175.799957 0)" />
+     <use xlink:href="#tut_nonstationary-LinLibertineO-72" transform="translate(220.499954 0)" />
+     <use xlink:href="#tut_nonstationary-LinLibertineO-74" transform="translate(257.699951 0)" />
+     <use xlink:href="#tut_nonstationary-LinLibertineO-20" transform="translate(289.299942 0)" />
+     <use xlink:href="#tut_nonstationary-LinLibertineO-65" transform="translate(314.299927 0)" />
+     <use xlink:href="#tut_nonstationary-LinLibertineO-6e" transform="translate(358.999924 0)" />
+     <use xlink:href="#tut_nonstationary-LinLibertineO-76" transform="translate(413.199921 0)" />
+     <use xlink:href="#tut_nonstationary-LinLibertineO-65" transform="translate(462.899918 0)" />
+     <use xlink:href="#tut_nonstationary-LinLibertineO-6c" transform="translate(507.599915 0)" />
+     <use xlink:href="#tut_nonstationary-LinLibertineO-6f" transform="translate(533.999908 0)" />
+     <use xlink:href="#tut_nonstationary-LinLibertineO-70" transform="translate(584.399902 0)" />
+     <use xlink:href="#tut_nonstationary-LinLibertineO-65" transform="translate(636.299896 0)" />
+     <use xlink:href="#tut_nonstationary-LinLibertineO-20" transform="translate(680.999893 0)" />
+     <use xlink:href="#tut_nonstationary-LinLibertineO-20" transform="translate(705.999878 0)" />
+     <use xlink:href="#tut_nonstationary-LinLibertineO-b1" transform="translate(730.999863 0)" />
+     <use xlink:href="#tut_nonstationary-LinLibertineO-41" transform="translate(785.999847 0)" />
+     <use xlink:href="#tut_nonstationary-LinLibertineO-28" transform="translate(855.499832 0)" />
+     <use xlink:href="#tut_nonstationary-LinLibertineO-74" transform="translate(885.29982 0)" />
+     <use xlink:href="#tut_nonstationary-LinLibertineO-29" transform="translate(916.899811 0)" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="tut_nonstationary-p6138a2e1fe">
+   <rect x="40.821328" y="50.776267" width="176.711942" height="119.555368" />
+  </clipPath>
+  <clipPath id="tut_nonstationary-pafe8bfbfe6">
+   <rect x="253.510078" y="50.776267" width="176.711942" height="119.555368" />
+  </clipPath>
+ </defs>
+</svg>
