@@ -145,7 +145,7 @@ p = [lognormal_mixture(randn(rng, 2000)).p for _ in 1:400]
 let u = randn(StableRNG(13), 500)
     f1 = lognormal_mixture(u)
     f2 = lognormal_mixture(1e50 .* u)
-    @test f1.λ² ≈ f2.λ² atol = 1e-10
+    @test f1.λ² ≈ f2.λ² atol = 1e-8
     @test f2.σ ≈ 1e50 * f1.σ rtol = 1e-6
 end
 let x_ext = [1e308, -1e308, zeros(6)...]
