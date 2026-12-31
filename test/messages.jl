@@ -125,3 +125,25 @@ end
 for c in (-1.0, NaN, Inf), to in (4.0, Inf)
     @test refused(() -> fit_waits([1, 2, 3], :exponential; unfinished = [c], to), "unfinished waits")
 end
+
+# Wave-zero and phase-singularity argument validation messages.
+zc = [complex(i - 2.3, j - 1.7) for i in 1:4, j in 1:4]
+@test refused(() -> analytic_field(zc), "give a real array to lift with analytic_field")
+@test refused(() -> analytic_field(ones(4, 4); dim = 3), "dim must lie between 1 and 2")
+@test refused(() -> phase_singularities(ones(4, 4)), "lift a real field with analytic_field first")
+@test refused(() -> phase_singularities(zc; method = :newton), "method is :bilinear, :triangulation or :plaquette")
+@test refused(() -> phase_singularities(zc; dy = 1.0, dt = 1.0), "give either dy or dt")
+@test refused(() -> phase_singularities(zc; periodic = :yes), "periodic must be a Bool or a pair")
+@test refused(() -> track_singularities(zc), "three-dimensional array")
+@test refused(() -> winding_number(ones(5)), "give a complex wave vector or matrix")
+@test refused(() -> winding_number([0.0im, 1.0 + 0im, 2.0 + 0im]), "the wave vanishes at a sample")
+@test refused(() -> winding_statistics([1, 2], [-1.0, 1.0]), "weights must be finite and nonnegative")
+@test refused(() -> charged_persistence(ones(4, 4)), "lift a real field with analytic_field first")
+@test refused(() -> protected_zeros((; foo = 1)), "result of charged_persistence")
+@test refused(() -> zero_density_cutoff(2.0, 0.5; ratio = 1.0), "ratio must exceed 1")
+@test refused(() -> zero_density_cutoff(2.0, 0.5; sided = :left), "sided is :both or :positive")
+@test refused(() -> gaussian_charge_correlation(s -> 2*exp(-s^2), s -> 0.0, s -> -1.0, [1.0]), "f(0) = 1")
+@test refused(() -> singularity_correlations((; x = [1.0], y = [1.0], charge = [1]), [2.0, 1.0]; periodic = false, area = 1.0), "strictly increasing")
+@test refused(() -> local_spectral_decomposition(zc; tiles = (10, 10)), "too many tiles")
+@test refused(() -> euler_characteristic_curve(zc, [-1.0]), "levels must be finite and nonnegative")
+@test refused(() -> fourth_order_topology(fill(1.0 + 0im, 6, 6)), "spectral covariance is singular")

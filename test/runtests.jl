@@ -5,6 +5,7 @@ using Test
 const groups = ["signals", "waits", "laws", "surrogates", "spectra", "scales", "variance", "cascades",
                 "higher_order", "dispersion", "spatial2d", "benchmarks_wt",
                 "rpa", "multifractal", "nonstationary", "clustering",
+                "singularities", "wave_zeros",
                 "precision", "messages", "readers"]
 @testset "WaveTurbulence" begin
     for group in (isempty(ARGS) ? groups : ARGS)

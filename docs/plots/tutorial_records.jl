@@ -114,3 +114,74 @@ let rw = TutNonstationary.nst_rw
     write_table("return_curves", "level,mean_wait,scaled_wait,survival",
                 ((s.level, s.mean_wait, t, p) for s in rw.results for (t,p) in zip(s.times, s.survival)))
 end
+
+let s = TutSingularities
+    # Tracked 2D vortex-antivortex pair through 48 periodic frames (2 -> 0 -> 2).
+    tr = s.sng_tr
+    mov = s.sng_movie
+    nx, ny, nt = size(mov)
+    rows_tr = Tuple{Int,Float64,Float64,Int,Float64,Float64,Float64,Float64}[]
+    for k in 1:nt
+        sf = phase_singularities(mov[:, :, k]; length = (2π, 2π), periodic = (true, true))
+        ip = findfirst(==(1), sf.charge)
+        im_idx = findfirst(==(-1), sf.charge)
+        xp = isnothing(ip) ? NaN : sf.x[ip]
+        yp = isnothing(ip) ? NaN : sf.y[ip]
+        xn = isnothing(im_idx) ? NaN : sf.x[im_idx]
+        yn = isnothing(im_idx) ? NaN : sf.y[im_idx]
+        push!(rows_tr, (k, tr.times[k], s.sng_a_seq[k], sf.count, xp, yp, xn, yn))
+    end
+    write_table("vortex_tracks", "frame,time,a,count,x_pos,y_pos,x_neg,y_neg", rows_tr)
+    # 32x32 stride-2 modulus frames on [0, 2π)^2 (rows: x varying fastest).
+    idx2 = 1:2:nx
+    write_table("vortex_movie", join(("x$(i)" for i in 0:length(idx2)-1), ','),
+                (abs.(mov[idx2, j, k]) for k in 1:nt for j in idx2))
+
+    # Space-time crest winding steps and cumulative signed singularities.
+    w = s.sng_w.winding
+    st = s.sng_st
+    nt_w = length(w)
+    q_cum = zeros(Int, nt_w)
+    for j in 1:nt_w-1
+        q_step = sum(st.charge[i] for i in eachindex(st.charge) if st.cell_y[i] == j; init = 0)
+        q_cum[j + 1] = q_cum[j] - q_step
+    end
+    @assert all(j -> w[j] - w[1] == q_cum[j], 1:nt_w)
+    write_table("winding_steps", "step,time,winding,cum_neg_charge",
+                ((j, (j - 1) * 0.08, w[j], w[1] + q_cum[j]) for j in 1:nt_w))
+
+    # Continuous Gaussian probe winding variance across T in [0.2, 10.0].
+    Ts = collect(range(0.2, 10.0; length = 40))
+    wp = winding_statistics(s.sng_rg, s.sng_drg, Ts; spectral_variance = 1.0)
+    slope_exact = sqrt(π) * 2.6123753486854883 / 2
+    write_table("probe_variance", "T,variance,asymptote",
+                ((Ts[i], wp.variance[i], slope_exact * Ts[i]) for i in eachindex(Ts)))
+end
+
+let z = TutZeros
+    dh, dr = z.wzr_d_hom, z.wzr_d_rev
+    write_table("local_decomp", "case,carrier_spread,shape_mixing,power_bw_cov,net_gap",
+                [(1, dh.carrier_spread, dh.shape_mixing, dh.power_bandwidth_cov,
+                  dh.global_bandwidth - dh.area_bandwidth),
+                 (2, dr.carrier_spread, dr.shape_mixing, dr.power_bandwidth_cov,
+                  dr.global_bandwidth - dr.area_bandwidth)])
+    fg, fr = z.wzr_fo_g, z.wzr_fo_r
+    write_table("radial_trap", "term,delta",
+                [(1, fr.intensity_term - fg.intensity_term),
+                 (2, fr.mixed_term - fg.mixed_term),
+                 (3, fr.gradient_norm_term - fg.gradient_norm_term),
+                 (4, fr.jacobian_term - fg.jacobian_term),
+                 (5, fr.zero_ratio - fg.zero_ratio)])
+
+    # 48x48 stride-2 normalised amplitude field and 42-frame excursion Euler sweep.
+    amp = abs.(z.wzr_ψg) ./ z.wzr_s
+    idx2 = 1:2:size(amp, 1)
+    write_table("excursion_field", join(("x$(i)" for i in 0:length(idx2)-1), ','),
+                (amp[idx2, j] for j in idx2))
+    q_sw = collect(range(0.22, 3.0; length = 42))
+    ec_sw = euler_characteristic_curve(z.wzr_ψg, q_sw; length = (24.0, 24.0),
+                                       periodic = (true, true))
+    write_table("excursion_curve", "Q,euler,gaussian_bulk,betti0",
+                ((q_sw[i], ec_sw.euler[i], ec_sw.gaussian_bulk[i], ec_sw.betti0[i])
+                 for i in eachindex(q_sw)))
+end

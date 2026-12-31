@@ -126,3 +126,32 @@ hilbert_envelope
 groupiness_factor
 rescaled_waits
 ```
+
+## Phase singularities, winding and protection
+
+See [singularities](@manual) for analytic lifting, bilinear and triangulated zero detection, periodic vortex tracking, exact crest conservation, Gaussian winding variance and topological protection, following [Nye1974](@cite), [Freund1994a](@cite), [Marple1999](@cite), [Berry2000](@cite), [Edelsbrunner2010](@cite), [Wang2013i](@cite) and [Buckley2017](@cite).
+
+```@docs
+analytic_field
+phase_singularities
+track_singularities
+winding_number
+winding_statistics
+charged_persistence
+protected_zeros
+```
+
+## Wave-zero density, screening and excursion topology
+
+See [zeros](@manual) for anisotropic Kac–Rice zero density, dispersion-versus-broadening splitting, ultraviolet cutoff scaling, Berry–Dennis and anisotropic charge screening, slow-spectrum Minkowski decomposition, excursion Euler curves with coherent offsets and fourth-order non-Gaussian topology, following [Berry1978](@cite), [Adler1981](@cite), [Worsley1994](@cite), [Majda1997](@cite), [Berry2000](@cite), [Dennis2003](@cite), [Foltin2003](@cite), [Wilkinson2004](@cite), [Taylor2006a](@cite), [Adler2007](@cite), [Azais2008](@cite), [Matsubara2010](@cite), [Horn2012](@cite) and [Gay2012](@cite).
+
+```@docs
+gaussian_complex_field
+zero_density_gaussian
+zero_density_cutoff
+gaussian_charge_correlation
+singularity_correlations
+local_spectral_decomposition
+euler_characteristic_curve
+fourth_order_topology
+```

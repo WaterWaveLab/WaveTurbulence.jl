@@ -29,7 +29,7 @@ Start Julia with `julia --project=@turbulence`.
 
 ## Try a tutorial
 
-Ten tutorials cover all 60 public tools on synthetic data:
+Twelve tutorials cover all 75 public tools on synthetic data:
 [waves](docs/src/gauge.md), [crests](docs/src/travel.md),
 [nonlinearity](docs/src/tutorial-surrogates.md),
 [waits](docs/src/tutorial-laws.md),
@@ -37,9 +37,11 @@ Ten tutorials cover all 60 public tools on synthetic data:
 [cascades](docs/src/tutorial-cascades.md),
 [coupling](docs/src/tutorial-coupling.md),
 [two-dimensional benchmarks](docs/src/tutorial-spatial2d.md),
-[random phases](docs/src/tutorial-rpa.md), and
-[decay and groups](docs/src/tutorial-nonstationary.md). Run the first
-two below (or all ten via `make tutorials`).
+[random phases](docs/src/tutorial-rpa.md),
+[decay and groups](docs/src/tutorial-nonstationary.md),
+[phase singularities](docs/src/tutorial-singularities.md), and
+[wave zeros](docs/src/tutorial-zeros.md). Run the first two below
+(or all twelve via `make tutorials`).
 
 ```sh
 julia --project=@turbulence -e '
@@ -127,7 +129,9 @@ use `bicoherence`, `tricoherence`, `dispersion_ridge`, `bound_free_split`,
 `turbulence_timescales`, `isotropic_spectrum`, `directional_distribution`,
 `space_time_spectrum_2d`, `kz_slopes`, `mode_amplitude_pdf`,
 `multifractal_spectrum`, `wavelet_intermittency`, `decay_exponent`,
-`cascade_front`, `burstiness`, and `groupiness_factor`.
+`cascade_front`, `burstiness`, `groupiness_factor`, `phase_singularities`,
+`track_singularities`, `protected_zeros`, `zero_density_gaussian`,
+`gaussian_charge_correlation`, and `fourth_order_topology`.
 
 Real signals have one-sided frequency densities per unit angular frequency.
 Give the last frequency half weight for even segment lengths. For transforms

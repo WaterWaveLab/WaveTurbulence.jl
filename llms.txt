@@ -34,6 +34,8 @@ Use `variance_time` to choose a window for measuring the variance and `variance_
 - [Two-dimensional spectra and wave-turbulence benchmarks tutorial](docs/examples/tut_spatial2d.jl)
 - [Random phases, multifractality, and wavelet bursts tutorial](docs/examples/tut_rpa.jl)
 - [Free decay, cascade fronts, and wave clustering tutorial](docs/examples/tut_nonstationary.jl)
+- [Phase singularities, crest conservation, and protected zeros tutorial](docs/examples/tut_singularities.jl)
+- [Wave-zero density, charge screening, and fourth-order topology tutorial](docs/examples/tut_zeros.jl)
 - [Questions and examples](README.md)
 - [Conventions, choices and tests](AGENTS.md)
 - [Measurements behind the defaults](docs/README.md)

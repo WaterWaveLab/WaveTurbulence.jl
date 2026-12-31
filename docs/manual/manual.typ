@@ -8,7 +8,7 @@
 
   Even the most asymmetric of the random seas falls short. With independent uniform phases and no ties, each record has one chance in forty of having the largest skewness in a test chosen in advance.
 
-  WaveTurbulence helps you choose a comparison and measure its uncertainty. We start with one gauge, then ask how fluctuations depend on frequency, scale and time. With the gains of the modes we can ask how much energy crosses a chosen scale, test three-wave and four-wave phase locking, separate bound harmonics from free dispersion ridges, measure two-dimensional spectra against Kolmogorov--Zakharov and Phillips benchmarks, check random-phase Gaussianity and multifractality, track free decay and cascade fronts, and compare laws for extreme wave waits and wave groups.
+  WaveTurbulence helps you choose a comparison and measure its uncertainty. We start with one gauge, then ask how fluctuations depend on frequency, scale and time. With the gains of the modes we can ask how much energy crosses a chosen scale, test three-wave and four-wave phase locking, separate bound harmonics from free dispersion ridges, measure two-dimensional spectra against Kolmogorov--Zakharov and Phillips benchmarks, check random-phase Gaussianity and multifractality, track free decay and cascade fronts, compare laws for extreme wave waits and wave groups, and locate, track, protect and statistically model phase singularities and amplitude excursion topology.
 ],verso:[
   #text(size:20pt,fill:navy)[Reproduce the comparison]
 
@@ -34,7 +34,7 @@
   To try your own data, replace the assignment to `x` by a real vector of equally spaced elevations with no gaps. Check the join between the last and first observations as explained in @join-ends. A distorted gauge can change skewness too.
 
 ],guide:[
-  *Ten guided tutorials.* Start with @tutorials: count bursts at a gauge (@tutorial-gauge), track a moving crest and diagnose aliasing (@tutorial-travel), test a wave gauge for nonlinearity without endpoint false alarms (@tutorial-surrogates), choose among five waiting-time laws (@tutorial-laws), separate persistent roughness from wandering variance (@tutorial-intermittency), diagnose dual wave-turbulence cascades (@tutorial-cascades), measure phase locking, bound harmonics and timescale regimes (@tutorial-coupling), compare two-dimensional spectra with Kolmogorov--Zakharov and Phillips benchmarks (@tutorial-spatial2d), test random-phase Gaussianity, multifractality and wavelet bursts (@tutorial-rpa), and track free decay, cascade fronts and wave clustering (@tutorial-nonstationary).
+  *Twelve guided tutorials.* Start with @tutorials: count bursts at a gauge (@tutorial-gauge), track a moving crest and diagnose aliasing (@tutorial-travel), test a wave gauge for nonlinearity without endpoint false alarms (@tutorial-surrogates), choose among five waiting-time laws (@tutorial-laws), separate persistent roughness from wandering variance (@tutorial-intermittency), diagnose dual wave-turbulence cascades (@tutorial-cascades), measure phase locking, bound harmonics and timescale regimes (@tutorial-coupling), compare two-dimensional spectra with Kolmogorov--Zakharov and Phillips benchmarks (@tutorial-spatial2d), test random-phase Gaussianity, multifractality and wavelet bursts (@tutorial-rpa), track free decay, cascade fronts and wave clustering (@tutorial-nonstationary), locate, track and protect phase singularities with exact winding statistics (@tutorial-singularities), and predict wave-zero density, charge screening, slow-spectrum reversals and fourth-order excursion topology (@tutorial-zeros).
 ])
 #include "surrogates.typ"
 #include "spectra.typ"
@@ -48,6 +48,8 @@
 #include "spatial2d.typ"
 #include "rpa.typ"
 #include "nonstationary.typ"
+#include "singularities.typ"
+#include "zeros.typ"
 #include "tutorials.typ"
 #pagebreak(weak:true)
 = Calls and sources <calls>

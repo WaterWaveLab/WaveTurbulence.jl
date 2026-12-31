@@ -530,6 +530,142 @@ def nonstationary():
          'distinct after rescaling. Their largest vertical gap is 0.156.')
 
 
+def singularities():
+    # Animated 2D vortex-antivortex pair annihilation and re-creation (48 periodic frames).
+    frame, times, a_seq, counts, xp, yp, xn, yn = data('vortex_tracks')
+    nframes = len(frame)
+    Z = data('vortex_movie').T.reshape(nframes, 32, 32)
+    grid = np.arange(32) * (2*np.pi / 32)
+    # Shift x into [-pi, pi) so annihilation at x = 0 sits cleanly in the centre of the panel.
+    Z_sh = np.roll(np.roll(Z, 16, axis=1), 16, axis=2)
+    x_sh = grid - np.pi
+    def wrap_pi(v):
+        return (v + np.pi) % (2*np.pi) - np.pi
+    xp_s, yp_s = wrap_pi(xp), wrap_pi(yp)
+    xn_s, yn_s = wrap_pi(xn), wrap_pi(yn)
+
+    cmap_v = plt.get_cmap(hs.DENSITY_COLORMAP, 16)
+    def draw_vortex(axes, i, small):
+        fld, traj = axes
+        fld.pcolormesh(x_sh, x_sh, Z_sh[i].T, cmap=cmap_v, vmin=0, vmax=2.6,
+                       shading='nearest', edgecolors='face', linewidth=.08, antialiased=False)
+        if counts[i] == 2:
+            fld.plot(xp_s[i], yp_s[i], 'o', color=hs.NAVY, mfc='white', ms=5.5, mew=1.35, zorder=6)
+            fld.plot(xn_s[i], yn_s[i], 's', color=hs.WINE, mfc='white', ms=5.5, mew=1.35, zorder=6)
+        fld.set_aspect('equal')
+        ticks = [-np.pi, 0, np.pi]
+        tlabels = ['−π', '0', 'π']
+        fld.set(xlim=(-np.pi, np.pi), ylim=(-np.pi, np.pi),
+                xticks=ticks, xticklabels=tlabels, yticks=ticks, yticklabels=tlabels,
+                xlabel='x', ylabel='y')
+        traj.axhline(0, color=hs.MIST, lw=.8)
+        traj.plot(times, xp_s, **pen(0), lw=1.4)
+        traj.plot(times, xn_s, **pen(1), lw=1.4)
+        cursor(traj, times[i])
+        if counts[i] == 2:
+            dot(traj, times[i], xp_s[i], 0, 4.8)
+            dot(traj, times[i], xn_s[i], 1, 4.8)
+        traj.set(xlim=(0, times[-1]), ylim=(-1.5, 1.5),
+                 xticks=[0, 4, 8, 12] if small else [0, 3, 6, 9, 12],
+                 yticks=[-1, 0, 1], xlabel='Time  t', ylabel='Position  x')
+
+    movie('vortex_tracks', 'Two opposite-charge singularities approach, annihilate into a '
+          'zero-free saddle, and re-nucleate across one periodic cycle with zero net charge.',
+          nframes, (0, 14, 38), lambda i: f't = {times[i]:.2f}, N = {int(counts[i])}',
+          draw_vortex, [key('Charge +1', 0, True), key('Charge −1', 1, True)],
+          rows=2, periodic=True, field=True)
+
+    # Static 2-panel figure: space-time crest winding steps + Gaussian probe winding variance.
+    _, tw, wind, qcum = data('winding_steps')
+    Tp, v_pr, v_as = data('probe_variance')
+    fig, (a, b) = plot(cols=2, height=2.55)
+    a.step(tw, wind, where='post', **pen(0), lw=1.5)
+    a.plot(tw[::4], qcum[::4], 'o', color=hs.WINE, mfc='white', ms=4.2, mew=1.1)
+    a.set(xlim=(0, tw[-1]), ylim=(min(wind) - 0.8, max(wind) + 0.8),
+          xlabel='Time  t', ylabel='Crest winding  W(t)',
+          title='(a) Crest conservation',
+          xticks=[0, 1, 2, 3], yticks=np.arange(int(min(wind)), int(max(wind)) + 1))
+    b.plot(Tp, v_as, color=hs.SLATE, ls=':', lw=1.2)
+    b.plot(Tp, v_pr, **pen(0), lw=1.55)
+    b.set(xlim=(0, 10), ylim=(0, 24), xlabel='Horizon  T', ylabel='Winding variance  Var Δ(T)',
+          title='(b) Gaussian probe variance',
+          xticks=[0, 2, 4, 6, 8, 10], yticks=[0, 8, 16, 24])
+    legend(fig, [key('Winding W(t) / exact Var Δ(T)', 0),
+                 Line2D([], [], color=hs.WINE, ls='none', marker='o', mfc='white', ms=4.8, mew=1.1,
+                        label=r'$W(0) - \sum q_z$'),
+                 Line2D([], [], color=hs.SLATE, ls=':', lw=1.2, label='Asymptote (√π ζ(3/2)/2) T')])
+    save(fig, 'winding_steps', 'Spatial crest winding jumps balance signed singularities on '
+         'every step on the left, while Gaussian probe variance tracks its linear asymptote on the right.')
+
+
+def zeros():
+    # Static 2-panel figure: slow-spectrum Minkowski decomposition + radial flatness cancellation.
+    cases, cs, sm, pb, gap = data('local_decomp')
+    terms, deltas = data('radial_trap')
+    fig, (a, b) = plot(cols=2, height=2.70)
+    x_pos = np.arange(4)
+    w_bar = 0.34
+    hom_vals = [cs[0], sm[0], pb[0], gap[0]]
+    rev_vals = [cs[1], sm[1], pb[1], gap[1]]
+    a.axhline(0, color=hs.INK, lw=0.7)
+    a.bar(x_pos - w_bar/2, hom_vals, width=w_bar, color=hs.NAVY, label='Homogeneous')
+    a.bar(x_pos + w_bar/2, rev_vals, width=w_bar, color=hs.WINE, label='Two-patch')
+    a.set(xticks=x_pos, xticklabels=['Carrier', 'Shape', 'Cov', 'Net'],
+          ylim=(-0.10, 0.06), ylabel='Bandwidth gap  Δd',
+          title='(a) Minkowski decomposition',
+          yticks=[-0.08, -0.04, 0, 0.04])
+    a.legend(loc='lower left', frameon=False, fontsize=8.0, handlelength=1.2)
+
+    t_pos = np.arange(5)
+    cols_bar = [hs.WINE, hs.TEAL, hs.OCHRE, hs.PLUM, hs.NAVY]
+    b.axhline(0, color=hs.INK, lw=0.7)
+    b.bar(t_pos, deltas, width=0.58, color=cols_bar)
+    b.set(xticks=t_pos, xticklabels=['Int.', 'Mixed', 'Grad.', 'Jac.', 'Net'],
+          ylim=(-0.28, 0.26), ylabel=r'Shift in  $\rho / \rho_G$',
+          title='(b) Radial flatness cancellation',
+          yticks=[-0.2, -0.1, 0, 0.1, 0.2])
+    legend(fig, [Patch(fc=hs.WINE, label='Intensity'),
+                 Patch(fc=hs.TEAL, label='Mixed'),
+                 Patch(fc=hs.OCHRE, label='Gradient'),
+                 Patch(fc=hs.PLUM, label='Jacobian'),
+                 Patch(fc=hs.NAVY, label='Net shift')])
+    save(fig, 'local_decomp', 'Negative power-bandwidth covariance turns the net bandwidth gap '
+         'negative on the two-patch field on the left, while mixed and gradient cumulants cancel '
+         'the radial intensity shift on the right.')
+
+    # Animated excursion sweep A_Q = {|ψ| >= Q s} beside live Euler characteristic curve.
+    amp = data('excursion_field').T
+    q_sw, e_sw, g_sw, b0_sw = data('excursion_curve')
+    nframes = len(q_sw)
+    grid = np.arange(amp.shape[0]) * (24.0 / amp.shape[0])
+
+    cmap_e = plt.get_cmap(hs.DENSITY_COLORMAP, 16)
+    def draw_sweep(axes, i, small):
+        fld, crv = axes
+        Q = q_sw[i]
+        mask = np.where(amp >= Q, amp, np.nan)
+        fld.set_facecolor(hs.PAPER)
+        fld.pcolormesh(grid, grid, mask.T, cmap=cmap_e, vmin=0, vmax=3.5,
+                       shading='nearest', edgecolors='face', linewidth=.08, antialiased=False)
+        fld.set_aspect('equal')
+        ticks = [0, 12, 24]
+        fld.set(xlim=(0, 24), ylim=(0, 24), xticks=ticks, yticks=ticks, xlabel='x', ylabel='y')
+        crv.axhline(0, color=hs.MIST, lw=.8)
+        crv.plot(q_sw, g_sw, **pen(0), lw=1.45)
+        crv.plot(q_sw, e_sw, **pen(1), lw=1.45)
+        cursor(crv, Q)
+        dot(crv, Q, e_sw[i], 1, 5.2)
+        crv.set(xlim=(0, 3.1), ylim=(-104, 62),
+                xticks=[0, 1, 2, 3], yticks=[-80, -40, 0, 40],
+                xlabel='Threshold  Q', ylabel=r'$\chi(A_Q)$')
+
+    movie('excursion_sweep', 'Sweeping Q turns dark zero holes near Q = 0 into connected '
+          'ridges around Q = 1 and isolated bright crests above Q = 2 beside the Euler curve.',
+          nframes, (0, 13, 30), lambda i: f'Q = {q_sw[i]:.2f}',
+          draw_sweep, [key('Gaussian', 0), key('Empirical', 1, True)],
+          rows=2, periodic=False, field=True)
+
+
 if __name__ == '__main__':
     gauge()
     travel()
@@ -541,3 +677,5 @@ if __name__ == '__main__':
     spatial2d()
     rpa()
     nonstationary()
+    singularities()
+    zeros()

@@ -468,6 +468,61 @@ def new_tutorials():
     f.legend(handles, labels, loc='outside upper center', ncol=4)
     save(f, 'tut_nonstationary', 'Four evolving spectra collapse onto a single Gaussian master curve on the left, while the Hilbert envelope bounds the modulated wave group on the right.')
 
+    # Tutorial 11: three-wave charged modulus landscape and protected-zero Lipschitz envelope.
+    x3, t3, a3 = np.loadtxt(docs/'data/tut_singularities_3w.csv', delimiter=',', skiprows=2).T
+    qp, rbase, rpert, rlo, rhi = np.loadtxt(docs/'data/tut_singularities_prot.csv', delimiter=',', skiprows=2).T
+    f, (a, b) = pair(2.85)
+    hs.panel(a, '(a) Three-wave modulus and pass')
+    xu, tu = np.unique(x3), np.unique(t3)
+    Z3 = a3.reshape(len(tu), len(xu))
+    mesh = a.pcolormesh(xu, tu, Z3, shading='nearest', vmin=0, vmax=2.4,
+                        cmap=hs.DENSITY_COLORMAP, linewidth=0, rasterized=True)
+    a.contour(xu, tu, Z3, levels=[0.4], colors=[hs.WINE], linewidths=1.2, linestyles='--')
+    # Exact analytical zero locations of 1 + 0.8 cis(x) + 0.6 cis(t) = 0:
+    # cos(x) = -0.8, cos(t) = -0.6 => (acos(-0.8), 2pi - acos(-0.6)) and conjugate.
+    x_z = np.arccos(-0.8)
+    t_z = np.arccos(-0.6)
+    a.plot(x_z, 2*np.pi - t_z, 'o', color=hs.NAVY, mfc='white', ms=5.5, mew=1.4, label='Charge +1')
+    a.plot(2*np.pi - x_z, t_z, 's', color=hs.WINE, mfc='white', ms=5.5, mew=1.4, label='Charge −1')
+    a.set(xlim=(0, 2*np.pi), ylim=(0, 2*np.pi), xlabel='Space  x', ylabel='Phase  t',
+          xticks=[0, np.pi, 2*np.pi], yticks=[0, np.pi, 2*np.pi])
+    a.set_xticklabels(['0', 'π', '2π'])
+    a.set_yticklabels(['0', 'π', '2π'])
+    a.set_aspect('equal')
+    hs.colorbar(f, mesh, [a], '|ψ| / s', ticks=[0, 0.8, 1.6, 2.4])
+    hs.panel(b, '(b) Lipschitz stability envelope')
+    b.fill_between(qp, rlo, rhi, step='post', color=hs.SAND, alpha=0.9, label=r'Bounds $R_f(Q \pm \delta)$')
+    b.step(qp, rbase, where='post', color=hs.NAVY, lw=1.5, label=r'Original $R_f(Q)$')
+    b.step(qp, rpert, where='post', color=hs.WINE, ls='--', lw=1.45, label=r'Perturbed $R_g(Q)$')
+    b.set(xlim=(0.05, 0.95), ylim=(-0.3, 9.6), xlabel='Perturbation budget  Q',
+          ylabel='Protected zeros', xticks=[0.1, 0.3, 0.5, 0.7, 0.9], yticks=[0, 3, 6, 9])
+    handles = a.get_legend_handles_labels()[0] + b.get_legend_handles_labels()[0]
+    labels = a.get_legend_handles_labels()[1] + b.get_legend_handles_labels()[1]
+    f.legend(handles, labels, loc='outside upper center', ncol=5)
+    save(f, 'tut_singularities', 'The three-wave modulus holds two opposite-charge zeros joined across the dashed saddle pass contour at 0.4 on the left, while the perturbed protection curve remains inside the shaded Lipschitz envelope on the right.')
+
+    # Tutorial 12: empirical vs exact Berry-Dennis screening and excursion Euler curve.
+    rs, semp, sex, slim = np.loadtxt(docs/'data/tut_zeros_screen.csv', delimiter=',', skiprows=2).T
+    qe, eemp, egau, eoff, e4 = np.loadtxt(docs/'data/tut_zeros_euler.csv', delimiter=',', skiprows=2).T
+    f, (a, b) = pair(2.85)
+    hs.panel(a, '(a) Topological charge screening')
+    a.axhline(slim[0], color=hs.SLATE, ls=':', lw=1.1, label='Limit −1/(2π)')
+    a.plot(rs, sex, color=hs.NAVY, lw=1.5, label='Berry–Dennis exact')
+    a.plot(rs, semp, 'o', color=hs.WINE, mfc='white', ms=4.8, mew=1.25, label='20-run empirical')
+    a.set(xlim=(0.2, 4.2), ylim=(-0.185, 0.015), xlabel='Radius  R',
+          ylabel='Screening integral', xticks=[1, 2, 3, 4], yticks=[-0.16, -0.12, -0.08, -0.04, 0.0])
+    hs.panel(b, '(b) Excursion Euler characteristic')
+    b.axhline(0, color=hs.MIST, lw=0.8)
+    b.plot(qe, egau, color=hs.NAVY, lw=1.5, label='Gaussian h = 0')
+    b.plot(qe, eoff, color=hs.TEAL, ls='-.', lw=1.35, label='Offset h = 1.2')
+    b.plot(qe[2:], eemp[2:], 'o', color=hs.WINE, mfc='white', ms=3.8, mew=1.05, markevery=2, label=r'Empirical $\chi(A_Q)$')
+    b.set(xlim=(0, 3.5), ylim=(-105, 65), xlabel='Threshold  Q = |ψ| / s',
+          ylabel=r'Euler characteristic  $\chi(A_Q)$', xticks=[0, 1, 2, 3], yticks=[-90, -45, 0, 45])
+    handles = a.get_legend_handles_labels()[0] + b.get_legend_handles_labels()[0]
+    labels = a.get_legend_handles_labels()[1] + b.get_legend_handles_labels()[1]
+    f.legend(handles, labels, loc='outside upper center', ncol=3)
+    save(f, 'tut_zeros', 'Empirical topological charge screening tracks the exact Berry-Dennis integral to -1/(2pi) on the left, while the excursion Euler characteristic matches both the zero-offset and coherent-offset kinematic curves on the right.')
+
 
 if __name__ == '__main__':
     numbers = crests()

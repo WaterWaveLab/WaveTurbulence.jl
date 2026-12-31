@@ -1,9 +1,9 @@
 // Dr. Denys Dutykh (WaterWaveLab, https://waterwavelab.org)
 #import "/WaterWaveDocs/manual.typ": *
 #pagebreak(weak:true)
-= Ten tutorials <tutorials>
+= Twelve tutorials <tutorials>
 
-Start Julia as on page two. Ten guided tutorials (accompanied by the two sampling exercises in @sampling, which continue the sessions of @tutorial-gauge and @tutorial-travel) walk through every diagnostic family in the library; run any tutorial in one session from start to finish.
+Start Julia as on page two. Twelve guided tutorials (accompanied by the two sampling exercises in @sampling, which continue the sessions of @tutorial-gauge and @tutorial-travel) walk through every diagnostic family in the library; run any tutorial in one session from start to finish.
 
 == How many high waves passed the gauge? <tutorial-gauge>
 
@@ -409,4 +409,82 @@ The discrete analytic signal recovers exact constant envelope `2.0`, carrier fre
 
 #drawing("return_curves", placement:none, width:98%, caption:[The left panel shows the first 240 seconds of waiting time. The right panel shows four mean waits at each level. The ochre segment marks the largest remaining gap, 0.156. All three samples come from one record.]) <fig-return_curves>
 
-Mean waiting times lengthen from `45.1` to `73.5` while the maximum pairwise Kolmogorov–Smirnov distance across rescaled distributions stays low (`0.156`). Test `virtual_origin = true` before declaring viscous decay, prefer `B_n` on short event records, and pair #name("groupiness_factor") with #name("rescaled_waits") to link continuous wave modulation to extreme-event clustering. See @nonstat-clustering.
+Mean waiting times lengthen from `45.1` to `73.5` while the maximum pairwise Kolmogorov--Smirnov distance across rescaled distributions stays low (`0.156`). Test `virtual_origin = true` before declaring viscous decay, prefer `B_n` on short event records, and pair #name("groupiness_factor") with #name("rescaled_waits") to link continuous wave modulation to extreme-event clustering. See @nonstat-clustering.
+
+#pagebreak(weak:true)
+== Phase singularities, crest conservation and protected zeros <tutorial-singularities>
+
+*Predict three-wave singularities and saddle pass height by hand.* Build the canonical three-wave torus $ψ(x, t) = 1 + 0.8 e^(i x) + 0.6 e^(i t)$ and test both strict and violated triangle inequalities with #name("phase_singularities"), #name("charged_persistence"), and #name("protected_zeros"), following @Nye1974 (pp. 170--175, Eq. (39)) and @Wang2013i (Sections 2--3).
+
+#example("tut_singularities-1")
+
+The detector locates two opposite-charge zeros, recovers exact pass height `0.4` and protected counts `[2, 2, 0]`, and confirms zero singularities when the dominant amplitude rises to $1.5$.
+
+*Lift a real wave, verify crest conservation and track vortex annihilation.* Lift a real dispersive space--time record with #name("analytic_field") (@Marple1999; @Percival2020a, p. 562), verify exact step-by-step crest balance between #name("winding_number") and triangulated #name("phase_singularities"), and track a two-dimensional vortex--antivortex pair through annihilation and re-nucleation with #name("track_singularities") (@Freund1994a, p. 5165; @Berry2000, p. 2061).
+
+#example("tut_singularities-2")
+
+#animation("vortex_tracks", placement:none, width:98%, caption:[The two opposite-charge singularities approach, annihilate into a vortex-free saddle, and re-nucleate over one periodic cycle while net topological charge stays zero on every frame. (Animated on the online tutorial page.)]) <fig-vortex_tracks>
+
+Spatial Hilbert lifting reproduces the real wave identically, every time step satisfies exact crest conservation, and the periodic trajectory records one annihilation and one creation event.
+
+*Catch sub-cell dipoles missed by plaquettes and test modulation invariance.* Contrast `:plaquette` against `:bilinear` on a single coarse cell containing an exact opposite-charge dipole, and confirm exact invariance of `:triangulation` zeros under strictly positive amplitude modulation.
+
+#example("tut_singularities-3")
+
+The plaquette method returns `0` hits on the dipole cell whereas `:bilinear` resolves both opposite-charge roots, and smooth positive modulation preserves every triangulated singularity identically.
+
+*Measure charged persistence and verify the Lipschitz stability envelope.* Perturb a normalised Gaussian wave field by $norm(g - f)_∞ lt.eq.slant 0.08$ and verify the Lipschitz sandwich $R_f (Q + δ) lt.eq.slant R_g (Q) lt.eq.slant R_f (Q - δ)$ and ordered cost bound $abs(b_j (f) - b_j (g)) lt.eq.slant δ$ using #name("protected_zeros") (@Edelsbrunner2010; @Wang2013i).
+
+#example("tut_singularities-4")
+
+#drawing("tut_singularities", placement:none, width:98%, caption:[The left panel shows the three-wave modulus with its opposite-charge zeros and saddle pass contour at 0.4, while the right panel confirms that the perturbed protection curve lies inside the shifted Lipschitz envelope across all budgets.]) <fig-tut_singularities>
+
+The perturbed protection curve stays strictly inside the shifted bounds at every level, with maximum ordered cost shift `0.0224` well below $δ = 0.08$. See @sing-detection and @sing-protection.
+
+*Evaluate exact Gaussian winding variance on a circle and a temporal probe.* Compute spatial circle winding statistics alongside a Gaussian temporal probe and its corrected short-time constant $3/2$ with #name("winding_statistics"), following @Buckley2017 (Theorems 1--4 and Proposition 4.1, pp. 585--588 and 598--599).
+
+#example("tut_singularities-5")
+
+#drawing("winding_steps", placement:none, width:98%, caption:[Space--time crest winding steps balance signed phase singularities on the left, while the exact Gaussian probe variance approaches its linear asymptotic slope on the right.]) <fig-winding_steps>
+
+The circle variance matches `0.85736`, the lattice spectrum reports `multiplicity = 3`, the probe variance at $T = 4$ matches `8.4382`, and the short-time constant equals `1.5`. Lift real records along periodic axes with #name("analytic_field"), choose `:bilinear` for tight cell pairs, use `:triangulation` to match #name("winding_number") and #name("charged_persistence"), and report #name("protected_zeros") whenever measurement noise is present. See @sing-winding.
+
+#pagebreak(weak:true)
+== Wave-zero density, charge screening and fourth-order topology <tutorial-zeros>
+
+*Separate dispersion curvature from broadening and check ultraviolet cutoffs.* Evaluate #name("zero_density_gaussian") (@Berry1978, pp. 28 and 34; @Azais2008, Theorem 6.2) on a broadened triad and compare cutoff scaling laws across deep-water, inverse-cascade, convergent, and affine regimes with #name("zero_density_cutoff") (@Majda1997, Eq. (2.3)).
+
+#example("tut_zeros-1")
+
+The mixed triad attributes `4.1` per cent of its spectral area to dispersion curvature, the unidirectional deep-water $k^(-5/2)$ law recovers exponent `0.25` and constant `1.5`, the two-sided $k^(-1)$ law recovers `0.7071`, and the affine branch yields zero density.
+
+*Measure topological charge screening against the exact Berry--Dennis law.* Confirm exact agreement between isotropic and general four-by-four anisotropic charge correlations in #name("gaussian_charge_correlation") (@Berry2000, Eqs. (2.23)--(2.24) and (4.47); @Dennis2003, Eqs. (4.7)--(4.9); @Foltin2003, Eq. (59); @Wilkinson2004, pp. 6764--6766), and average empirical #name("singularity_correlations") over twenty synthetic Gaussian tori.
+
+#example("tut_zeros-2")
+
+The anisotropic and isotropic formulas match to $3.0 times 10^(-16)$, the empirical screening integral at radius $4$ (`-0.1605`) approaches $-1/(2 π) approx -0.1592$, and `92.5` per cent of nearest neighbours carry opposite charge.
+
+*Catch the unguarded time-join trap and the radial flatness trap.* Compare wrapped versus guarded #name("zero_density_gaussian") on a time-sliced wave, and apply the zero-preserving radial map $ψ_"rad" = (1 + h abs(G)^2) G$ to expose the fourth-order cancellation inside #name("fourth_order_topology") (@Matsubara2003; @Matsubara2010; @Pogosyan2009; @Gay2012).
+
+#example("tut_zeros-3")
+
+Periodic wrapping across the open time slice inflates density from `0.1642` to `0.224` whereas `guard = 4` restores `0.166`. On the radially sharpened field, flatness climbs by `+0.417` and the naive intensity term rises by `+0.209`, yet the full four-term ratio moves by only `-0.032`.
+
+*Diagnose slow-spectrum modulation and the local-exceeds-global reversal.* Compare a homogeneous field against a two-patch sea placing an energetic narrowband patch beside a quiet broadband patch using #name("local_spectral_decomposition") (@Horn2012, Theorem 7.8.21, p. 510).
+
+#example("tut_zeros-4")
+
+#drawing("local_decomp", placement:none, width:98%, caption:[The three-term Minkowski decomposition on the left shows negative power--bandwidth covariance reversing the density ratio above one on the two-patch field, while the right panel displays the four cumulant terms cancelling the radial flatness trap.]) <fig-local_decomp>
+
+The homogeneous field stays below one (`0.9771`), whereas negative power--bandwidth covariance (`-0.0751`) lifts the two-patch ratio to `1.0732`. See @zeros-slow.
+
+*Trace excursion Euler curves, fourth-order consistency and coherent offsets.* Sweep thresholds $Q in [0, 3.5]$ with #name("euler_characteristic_curve") (@Adler1981, Theorem 7.3.1; @Worsley1994, Corollary 3.6; @Adler2007, Theorem 15.10.1; @Fedele2012e), confirm exact $-e_4 (0) \/ ρ_G = "zero_ratio"$ in #name("fourth_order_topology"), and test noncentral-$χ^2$ coherent-offset suppression at $h = 1.2$ (@Taylor2006a, Lemma 5.1).
+
+#example("tut_zeros-5")
+
+#animation("excursion_sweep", placement:none, width:98%, caption:[Sweeping the amplitude threshold Q transforms dark zero holes near Q = 0 into connected ridges around Q = 1 and isolated extreme crests above Q = 2 while the marker traces the Euler characteristic curve below (and beside it on the online page).]) <fig-excursion_sweep>
+
+#drawing("tut_zeros", placement:none, width:98%, caption:[Empirical topological charge screening matches the exact Berry--Dennis integral on the left, while the excursion Euler characteristic curve tracks the exact Gaussian and coherent-offset kinematic curves on the right.]) <fig-tut_zeros>
+
+The Euler characteristic climbs from `-93.0` dark holes at $Q = 0.2$ to `+48.0` bright peaks, while adding a coherent offset $h = 1.2$ lifts the empirical $Q = 0.2$ Euler value to `-62.0` and suppresses the exact Gaussian zero density by $exp(-0.72) = 0.4868$. Always trim non-periodic boundaries with `guard`, inspect all four cumulants in #name("fourth_order_topology") before linking flatness to zero density, check #name("local_spectral_decomposition") on modulated fields, and pair #name("euler_characteristic_curve") with #name("singularity_correlations"). See @zeros-density, @zeros-screening, and @zeros-topology.

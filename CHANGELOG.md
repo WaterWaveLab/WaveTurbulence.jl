@@ -2,6 +2,13 @@
 
 # Changelog
 
+## 0.2.0
+
+- Complete the wave-zero statistics and phase-singularity tracking milestone with fifteen new generic-precision functions (`Float32`, `Float64`, `Double64`, and `BigFloat`, zero new dependencies, 75 exports in total).
+- Lift real wave fields with `analytic_field`, locate isolated zeros and signed topological charges with `phase_singularities` (`:bilinear`, `:triangulation`, and `:plaquette`), track moving vortex creation and annihilation across periodic or open movies with `track_singularities`, measure exact crest conservation with `winding_number`, evaluate exact Gaussian circle and probe winding variance with `winding_statistics`, and quantify perturbation-resistant topological structure with `charged_persistence` and `protected_zeros`.
+- Synthesise proper complex Gaussian fields with `gaussian_complex_field`, compute anisotropic Kac–Rice zero densities and dispersion-versus-broadening splits with `zero_density_gaussian`, evaluate continuum and integer-lattice ultraviolet cutoff laws with `zero_density_cutoff`, compute isotropic Berry–Dennis and general four-by-four anisotropic charge correlations with `gaussian_charge_correlation`, measure empirical screening and sub-Poissonian charge fluctuations with `singularity_correlations`, decompose slow-spectrum modulation via Minkowski's determinant inequality with `local_spectral_decomposition`, trace amplitude excursion Euler curves with coherent offsets using `euler_characteristic_curve`, and compute four-term fourth-order non-Gaussian zero density and Euler curves with `fourth_order_topology`.
+- Add two mathematical manual chapters with full proofs and literature corrections, two new progressive five-act tutorials ([phase singularities](docs/examples/tut_singularities.jl) and [wave zeros](docs/examples/tut_zeros.jl)), four new static illustrations (`tut_singularities`, `winding_steps`, `tut_zeros`, `local_decomp`), and two synchronized animations (`vortex_tracks` and `excursion_sweep`).
+
 ## 0.1.1
 
 - Add eleven new static SVG illustrations (`gauge_clock`, `travel_gauge`, `sensor_crests`, `return_curves`, `variance_blocks`, `shell_exchange`, `phase_offsets`, `plane_fields`, `phase_sectors`, `decay_laws`, and `wait_order`) and ten synchronized animations (`gauge_count`, `travel_alias`, `sensor_join`, `wait_clusters`, `variance_scan`, `cascade_fill`, `locked_scan`, `plane_rotation`, `packet_scan`, and `decay_front`) as looping GIFs for the online documentation paired with multi-panel static key-frame SVG montages in the Typst manual across all ten tutorials.

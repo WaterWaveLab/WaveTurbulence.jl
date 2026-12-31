@@ -612,5 +612,139 @@
       "Wave-energy groupiness factor",
       "1"
     ]
+  ],
+  "singularities": [
+    [
+      "ψ",
+      "Complex wave field (analytic envelope or lifted wave)",
+      "m"
+    ],
+    [
+      "q_z",
+      "Topological charge of a phase singularity (+1 or −1)",
+      "1"
+    ],
+    [
+      "J_ψ",
+      "Real Jacobian determinant of complex wave gradient",
+      "m²/(m s)"
+    ],
+    [
+      "s",
+      "Quadrature root-mean-square wave amplitude scale",
+      "m"
+    ],
+    [
+      "W",
+      "Spatial crest winding number along a periodic slice",
+      "turns"
+    ],
+    [
+      "Δ",
+      "Unwrapped phase increment of a temporal probe",
+      "rad"
+    ],
+    [
+      "r",
+      "Normalised complex two-point correlation function",
+      "1"
+    ],
+    [
+      "H",
+      "Nonnegative winding variance kernel",
+      "rad²/s²"
+    ],
+    [
+      "Q_z",
+      "Screening level at which a singularity meets zero net charge",
+      "1"
+    ],
+    [
+      "B_z",
+      "Boundary-contact level of a singularity on a non-periodic domain",
+      "1"
+    ],
+    [
+      "R_f",
+      "Protected-zero count surviving perturbations up to level Q",
+      "1"
+    ],
+    [
+      "b_j",
+      "Ordered protection (annihilation) cost of singularity j",
+      "1"
+    ],
+    [
+      "Y",
+      "Three-wave saddle pass height (b + c − a)/s",
+      "1"
+    ]
+  ],
+  "zeros": [
+    [
+      "C",
+      "Centred two-by-two spectral covariance matrix",
+      "1/m², 1/(m s), 1/s²"
+    ],
+    [
+      "d",
+      "Spectral bandwidth area √(det C)",
+      "rad²/(m s)"
+    ],
+    [
+      "ρ_G",
+      "Gaussian phase-singularity density d / (2π)",
+      "1/(m s)"
+    ],
+    [
+      "Γ_k",
+      "Conditional frequency broadening width at wavenumber k",
+      "rad/s"
+    ],
+    [
+      "R",
+      "Upper-to-lower wavenumber cutoff ratio K / k₀",
+      "1"
+    ],
+    [
+      "G",
+      "Signed topological charge pair correlation function",
+      "1/(m² s²)"
+    ],
+    [
+      "g",
+      "Normalised signed charge correlation G / ρ²",
+      "1"
+    ],
+    [
+      "A_Q",
+      "Upper amplitude excursion set at normalised level Q",
+      "1"
+    ],
+    [
+      "χ",
+      "Euler characteristic V − E + F of an excursion set",
+      "1"
+    ],
+    [
+      "β_0",
+      "Number of connected bright components in the excursion set",
+      "1"
+    ],
+    [
+      "F",
+      "One-point intensity flatness of the squared wave envelope",
+      "1"
+    ],
+    [
+      "e_4",
+      "Fourth-order non-Gaussian Euler characteristic density",
+      "1/(m s)"
+    ],
+    [
+      "h",
+      "Coherent carrier offset amplitude in quadrature units",
+      "1"
+    ]
   ]
 }

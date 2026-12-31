@@ -9,7 +9,7 @@ export OPENBLAS_NUM_THREADS = 1
 export MKL_NUM_THREADS = 1
 export JULIA_NUM_THREADS = 1
 TABLES = tapers bars slopes exponents surrogates ends mixtures windows
-PAGES = index gauge travel tutorial-surrogates tutorial-laws tutorial-intermittency tutorial-cascades tutorial-coupling tutorial-spatial2d tutorial-rpa tutorial-nonstationary spectra slopes scales variance waits cascades laws coupling spatial2d rpa nonstationary reference
+PAGES = index gauge travel tutorial-surrogates tutorial-laws tutorial-intermittency tutorial-cascades tutorial-coupling tutorial-spatial2d tutorial-rpa tutorial-nonstationary tutorial-singularities tutorial-zeros spectra slopes scales variance waits cascades laws coupling spatial2d rpa nonstationary singularities zeros reference
 .NOTPARALLEL:
 .PHONY: test tutorials measure docs check records figures $(TABLES)
 test:
@@ -25,6 +25,8 @@ tutorials:
 	$(JULIA) --startup-file=no --project=. docs/examples/tut_spatial2d.jl
 	$(JULIA) --startup-file=no --project=. docs/examples/tut_rpa.jl
 	$(JULIA) --startup-file=no --project=. docs/examples/tut_nonstationary.jl
+	$(JULIA) --startup-file=no --project=. docs/examples/tut_singularities.jl
+	$(JULIA) --startup-file=no --project=. docs/examples/tut_zeros.jl
 docs check:
 	$(JULIA) --startup-file=no -O0 --project="$(TOOL)" "$(TOOL)/build.jl" $@ $(PAGES)
 records:

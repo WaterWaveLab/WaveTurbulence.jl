@@ -204,4 +204,38 @@ let ks = TutNonstationary.nst_k, S = TutNonstationary.nst_S,
                 ((tg[i], grp[i], env[i]) for i in eachindex(tg) if tg[i] <= 40.0))
 end
 
+module TutSingularities
+include("examples/tut_singularities.jl")
+end
+let u = TutSingularities.sng_u, ψ = TutSingularities.sng_ψ3
+    s = sqrt(sum(abs2, ψ) / (2 * length(ψ)))
+    write_table("tut_singularities_3w", "x,t,amp",
+                ((u[i], u[j], abs(ψ[i, j]) / s)
+                 for j in eachindex(u) for i in eachindex(u)))
+    qs = TutSingularities.sng_qs
+    pf = TutSingularities.sng_pf.counts
+    pg = TutSingularities.sng_pg.counts
+    plo = TutSingularities.sng_pf_lo.counts
+    phi = TutSingularities.sng_pf_hi.counts
+    write_table("tut_singularities_prot", "Q,base,perturbed,lower_bound,upper_bound",
+                ((qs[i], pf[i], pg[i], phi[i], plo[i]) for i in eachindex(qs)))
+end
+
+module TutZeros
+include("examples/tut_zeros.jl")
+end
+let rs = TutZeros.wzr_radii, emp = TutZeros.wzr_scr_emp,
+    ex = TutZeros.wzr_gc.screening_integral
+    lim = -inv(2π)
+    write_table("tut_zeros_screen", "radius,empirical,exact,limit",
+                ((rs[i], emp[i], ex[i], lim) for i in eachindex(rs)))
+    qs = TutZeros.wzr_Qs
+    ec = TutZeros.wzr_ec
+    eco = TutZeros.wzr_ec_off
+    fo = TutZeros.wzr_fo_full
+    write_table("tut_zeros_euler", "Q,empirical,gaussian,offset_h12,fourth_order",
+                ((qs[i], ec.euler[i], ec.gaussian_bulk[i], eco.gaussian_bulk[i],
+                  fo.euler_density[i] * ec.area) for i in eachindex(qs)))
+end
+
 include("plots/tutorial_records.jl")

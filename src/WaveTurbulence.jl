@@ -63,6 +63,11 @@ export mode_amplitude_pdf, phase_uniformity, mode_cumulants
 export extended_self_similarity, multifractal_spectrum, wavelet_intermittency
 export decay_exponent, cascade_front, self_similar_collapse
 export burstiness, fano_factor, hilbert_envelope, groupiness_factor, rescaled_waits
+export analytic_field, phase_singularities, track_singularities
+export winding_number, winding_statistics, charged_persistence, protected_zeros
+export gaussian_complex_field, zero_density_gaussian, zero_density_cutoff
+export gaussian_charge_correlation, singularity_correlations
+export local_spectral_decomposition, euler_characteristic_curve, fourth_order_topology
 
 include("signals.jl")
 include("waits.jl")
@@ -80,5 +85,7 @@ include("rpa.jl")
 include("multifractal.jl")
 include("nonstationary.jl")
 include("clustering.jl")
+include("singularities.jl")
+include("wave_zeros.jl")
 
 end

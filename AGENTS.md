@@ -10,8 +10,8 @@ to positive frequencies. Weight the last frequency by one half for even
 segment lengths. The integral averages the centred, tapered segment powers
 with zero frequency omitted. Complex fields keep both signs and the mean.
 
-For guided checks with expected outputs and assertions, run the ten progressive
-tutorials: [counting high waves](docs/src/gauge.md),
+For guided checks with expected outputs and assertions, run the twelve
+progressive tutorials: [counting high waves](docs/src/gauge.md),
 [tracking a moving crest](docs/src/travel.md),
 [testing a gauge for nonlinearity](docs/src/tutorial-surrogates.md),
 [choosing a waiting-time law](docs/src/tutorial-laws.md),
@@ -19,8 +19,10 @@ tutorials: [counting high waves](docs/src/gauge.md),
 [dual wave-turbulence cascades](docs/src/tutorial-cascades.md),
 [phase locking and timescales](docs/src/tutorial-coupling.md),
 [two-dimensional spectra and benchmarks](docs/src/tutorial-spatial2d.md),
-[random phases, multifractality, and wavelets](docs/src/tutorial-rpa.md), and
-[free decay, cascade fronts, and clustering](docs/src/tutorial-nonstationary.md).
+[random phases, multifractality, and wavelets](docs/src/tutorial-rpa.md),
+[free decay, cascade fronts, and clustering](docs/src/tutorial-nonstationary.md),
+[phase singularities and protected zeros](docs/src/tutorial-singularities.md),
+and [wave-zero density and excursion topology](docs/src/tutorial-zeros.md).
 
 ## Test one question at a time
 
@@ -90,7 +92,8 @@ julia --project=test test/runtests.jl
 Name one or more groups to run a part. They are `signals`, `waits`, `laws`,
 `surrogates`, `spectra`, `scales`, `variance`, `cascades`, `higher_order`,
 `dispersion`, `spatial2d`, `benchmarks_wt`, `rpa`, `multifractal`,
-`nonstationary`, `clustering`, `precision`, `messages` and `readers`. Each
+`nonstationary`, `clustering`, `singularities`, `wave_zeros`, `precision`,
+`messages` and `readers`. Each
 compares the library with exact values, with sums and integrals written in the
 test, or with draws of a known law. The draws have fixed seeds. Limits for them
 follow from the variance of the mean and leave five standard deviations.
