@@ -8,9 +8,11 @@ random seas. When do the high waves come? How do the
 fluctuations change with scale? Does the variance wander? Where do action and
 energy go?
 
-Every function takes plain arrays, so the numbers may come from a gauge, a file
-or a solver. The estimates carry their errors, and the laws fitted to a record
-can be compared with each other.
+Every function takes plain arrays from a gauge, file or solver. Estimates carry
+their errors, and fitted laws can be compared directly. See the
+[online documentation](https://waterwavelab.org/docs/WaveTurbulence/),
+[API reference](https://waterwavelab.org/docs/WaveTurbulence/reference.html)
+and [mathematical manual](https://waterwavelab.org/docs/WaveTurbulence/manual.pdf).
 
 ## Install WaveTurbulence
 
@@ -30,18 +32,19 @@ Start Julia with `julia --project=@turbulence`.
 ## Try a tutorial
 
 Twelve tutorials cover all 75 public tools on synthetic data:
-[waves](docs/src/gauge.md), [crests](docs/src/travel.md),
-[nonlinearity](docs/src/tutorial-surrogates.md),
-[waits](docs/src/tutorial-laws.md),
-[intermittency](docs/src/tutorial-intermittency.md),
-[cascades](docs/src/tutorial-cascades.md),
-[coupling](docs/src/tutorial-coupling.md),
-[two-dimensional benchmarks](docs/src/tutorial-spatial2d.md),
-[random phases](docs/src/tutorial-rpa.md),
-[decay and groups](docs/src/tutorial-nonstationary.md),
-[phase singularities](docs/src/tutorial-singularities.md), and
-[wave zeros](docs/src/tutorial-zeros.md). Run the first two below
-(or all twelve via `make tutorials`).
+[waves](https://waterwavelab.org/docs/WaveTurbulence/gauge.html),
+[crests](https://waterwavelab.org/docs/WaveTurbulence/travel.html),
+[nonlinearity](https://waterwavelab.org/docs/WaveTurbulence/tutorial-surrogates.html),
+[waits](https://waterwavelab.org/docs/WaveTurbulence/tutorial-laws.html),
+[intermittency](https://waterwavelab.org/docs/WaveTurbulence/tutorial-intermittency.html),
+[cascades](https://waterwavelab.org/docs/WaveTurbulence/tutorial-cascades.html),
+[coupling](https://waterwavelab.org/docs/WaveTurbulence/tutorial-coupling.html),
+[two-dimensional benchmarks](https://waterwavelab.org/docs/WaveTurbulence/tutorial-spatial2d.html),
+[random phases](https://waterwavelab.org/docs/WaveTurbulence/tutorial-rpa.html),
+[decay and groups](https://waterwavelab.org/docs/WaveTurbulence/tutorial-nonstationary.html),
+[phase singularities](https://waterwavelab.org/docs/WaveTurbulence/tutorial-singularities.html), and
+[wave zeros](https://waterwavelab.org/docs/WaveTurbulence/tutorial-zeros.html).
+Run the first two below (or all twelve via `make tutorials`).
 
 ```sh
 julia --project=@turbulence -e '
@@ -120,24 +123,22 @@ the increments wanders. For the time over which it wanders use
 
 ## From a record to a field
 
-`spectrum` spreads the variance of a record over the angular frequencies, and
-`power_law` finds a slope with its error. For the snapshots of a field take
-`wavenumber_spectrum`, or `space_time_spectrum` to see the dispersion relation
-and the waves that leave it. `cumulative_flux` sums modal exchanges into fluxes, and `cascade_slopes`
-predicts one-dimensional slopes. For higher-order and two-dimensional fields,
-use `bicoherence`, `tricoherence`, `dispersion_ridge`, `bound_free_split`,
-`turbulence_timescales`, `isotropic_spectrum`, `directional_distribution`,
-`space_time_spectrum_2d`, `kz_slopes`, `mode_amplitude_pdf`,
-`multifractal_spectrum`, `wavelet_intermittency`, `decay_exponent`,
-`cascade_front`, `burstiness`, `groupiness_factor`, `phase_singularities`,
-`track_singularities`, `protected_zeros`, `zero_density_gaussian`,
-`gaussian_charge_correlation`, and `fourth_order_topology`.
+The function `spectrum` spreads variance over angular frequencies, and
+`power_law` finds a slope with its error. For field snapshots take
+`wavenumber_spectrum` or `space_time_spectrum`. The call `cumulative_flux`
+sums modal exchanges into fluxes, and `cascade_slopes` predicts
+one-dimensional slopes. Higher-order spectra, two-dimensional fields,
+random-phase tests, wavelets, decay fronts, clustering, phase singularities
+and wave-zero topology live in the
+[API reference](https://waterwavelab.org/docs/WaveTurbulence/reference.html).
 
 Real signals have one-sided frequency densities per unit angular frequency.
 Give the last frequency half weight for even segment lengths. For transforms
-beyond `Float64` load GenericFFT as well. See the [manual](docs/manual/manual.typ),
-[worked examples](docs/src/index.md) and [build instructions](docs/README.md)
-for conventions and measurements behind the defaults.
+beyond `Float64` load GenericFFT as well. See the
+[mathematical manual](https://waterwavelab.org/docs/WaveTurbulence/manual.pdf),
+[online documentation](https://waterwavelab.org/docs/WaveTurbulence/), and
+[build instructions](docs/README.md) for conventions and measurements behind
+the defaults.
 
 ## Checks and licence
 
